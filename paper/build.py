@@ -75,7 +75,8 @@ def make():
     pieces=doc.split('\n## ')
     intro=pieces[0].split('\n\n')
     title=intro[0][2:]
-    assert intro[1]=='**Kevin T.N**'
+    author, role = intro[1].split('<br>\n')
+    assert author == '**Kevin T.N**' and role == 'Epistemologist, Viet Nam'
     tex=[r"""\documentclass{article}
 \usepackage[preprint,nonatbib]{neurips_2026}
 \usepackage[T1]{fontenc}
@@ -83,7 +84,7 @@ def make():
 \usepackage[hidelinks]{hyperref}
 \hypersetup{pdfauthor={Kevin T.N},pdfcreator={Kevin T.N},pdftitle={"""+title+r"""},pdfsubject={"""+intro[2]+r"""}}
 \title{"""+title+r"""\\[3pt]\normalfont\normalsize\itshape """+intro[2]+r"""}
-\author{Kevin T.N}
+\author{Kevin T.N\\[2pt]\normalfont """+inline(role)+r"""}
 \date{}
 \begin{document}
 \maketitle

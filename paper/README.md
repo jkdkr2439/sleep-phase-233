@@ -1,6 +1,8 @@
 # Manuscript and verification
 
-**Kevin T.N** · [Read the PDF](../output/pdf/sleep-eeg-mri-phase.pdf) · [First page](../output/preview/first-page.png) · [Edit the Markdown](manuscript.md) · [Generated LaTeX](sleep-eeg-mri-phase.tex)
+**Kevin T.N**  ·  Epistemologist, Viet Nam
+
+[Read the PDF](../output/pdf/sleep-eeg-mri-phase.pdf) · [First page](../output/preview/first-page.png) · [Edit the Markdown](manuscript.md) · [Generated LaTeX](sleep-eeg-mri-phase.tex)
 
 The manuscript covers the completed experiments through C127. Its 30 steps separate measured data, simulation, algebra, held-out predictions and post hoc decompositions. Appendix A maps sections to primary evidence. Appendices B and C detail the complex mixture, solver and gates. The bibliography lists eleven sources.
 

@@ -1,6 +1,7 @@
 # What can MRI phase reveal about sleep?
 
-**Kevin T.N**
+**Kevin T.N**<br>
+Epistemologist, Viet Nam
 
 Separating EEG prediction, image reconstruction and physical source identification
 

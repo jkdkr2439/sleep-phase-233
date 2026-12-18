@@ -1,6 +1,8 @@
 # What can MRI phase reveal about sleep?
 
-**Kevin T.N** · [Read the paper](output/pdf/sleep-eeg-mri-phase.pdf) · [Preview](output/preview/first-page.png) · [Markdown](paper/manuscript.md) · [LaTeX](paper/sleep-eeg-mri-phase.tex) · [Build and verify](paper/README.md) · [Provenance](provenance/README.md)
+**Kevin T.N**  ·  Epistemologist, Viet Nam
+
+[Read the paper](output/pdf/sleep-eeg-mri-phase.pdf) · [Preview](output/preview/first-page.png) · [Markdown](paper/manuscript.md) · [LaTeX](paper/sleep-eeg-mri-phase.tex) · [Build and verify](paper/README.md) · [Provenance](provenance/README.md)
 
 Can an association between frontal EEG and MRI phase identify the physical source of the signal? This repository follows that question through eight stages of secondary analysis using [OpenNeuro ds005127](https://doi.org/10.18112/openneuro.ds005127.v2.0.3). The [original conjecture](https://conjectures.claude.com/genome-gazing/233) concerns a magnetic field prediction. This study uses different response operators. It leaves source attribution open.
 

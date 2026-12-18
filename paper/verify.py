@@ -73,6 +73,7 @@ def check():
         txt='\n'.join(p.get_text() for p in d)
         assert not re.search(r'(?i)([a-z]:[\\/](users|projects|work)|/(?:home|users)/|[\\$]|�)',txt)
         assert 'Kevin T.N' in d[0].get_text() and txt.count('Kevin T.N')==1
+        assert re.search(r'Kevin T\.N\s+Epistemologist, Viet Nam\s+Abstract',d[0].get_text())
         assert '??' not in txt and '?.' not in txt
         assert [e[1] for e in d.get_toc() if e[0]==1]==list(groups.values())+[
             'Reproducibility and evidence map','From chemistry to a measurable contrast',
