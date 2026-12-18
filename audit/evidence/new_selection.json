@@ -1,0 +1,214 @@
+{
+  "eligible_candidates": [
+    {
+      "subject": "00047",
+      "stamp": "20160630T0000",
+      "stage_file": {
+        "file": "20160630T0000.txt",
+        "group": "stage",
+        "source_path": "derivatives/sleep_scoring_mr/sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0000.txt",
+        "method": "annex_sha256",
+        "remote_bytes": 857,
+        "remote_sha256": "411f87422d2e51d51287cbf65630bcc1cb186697b57665e2e99106919d0c0fca",
+        "local_bytes": 857,
+        "local_sha256": "411f87422d2e51d51287cbf65630bcc1cb186697b57665e2e99106919d0c0fca",
+        "full_match": true
+      },
+      "full_epochs": 33,
+      "bytes": 1407359993,
+      "complete": true
+    },
+    {
+      "subject": "00047",
+      "stamp": "20160630T0031",
+      "stage_file": {
+        "file": "20160630T0031.txt",
+        "group": "stage",
+        "source_path": "derivatives/sleep_scoring_mr/sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0031.txt",
+        "method": "annex_sha256",
+        "remote_bytes": 833,
+        "remote_sha256": "b4d72456fba74842f32a3b83433fe59e9671d9023812efe3ffe3f998e4c9f198",
+        "local_bytes": 833,
+        "local_sha256": "b4d72456fba74842f32a3b83433fe59e9671d9023812efe3ffe3f998e4c9f198",
+        "full_match": true
+      },
+      "full_epochs": 38,
+      "bytes": 1543170019,
+      "complete": true
+    },
+    {
+      "subject": "00047",
+      "stamp": "20160630T0124",
+      "stage_file": {
+        "file": "20160630T0124.txt",
+        "group": "stage",
+        "source_path": "derivatives/sleep_scoring_mr/sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0124.txt",
+        "method": "annex_sha256",
+        "remote_bytes": 749,
+        "remote_sha256": "843a187333e685a36f409feafc1ca92b42378aff5e83b8729a9f59a844e95a2c",
+        "local_bytes": 749,
+        "local_sha256": "843a187333e685a36f409feafc1ca92b42378aff5e83b8729a9f59a844e95a2c",
+        "full_match": true
+      },
+      "full_epochs": 50,
+      "bytes": 1499029057,
+      "complete": true
+    },
+    {
+      "subject": "00047",
+      "stamp": "20160630T0600",
+      "stage_file": {
+        "file": "20160630T0600.txt",
+        "group": "stage",
+        "source_path": "derivatives/sleep_scoring_mr/sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0600.txt",
+        "method": "annex_sha256",
+        "remote_bytes": 245,
+        "remote_sha256": "664df9d6e070db7628978a62a6973db391a1a18ea65400633cde97cda50a3161",
+        "local_bytes": 245,
+        "local_sha256": "664df9d6e070db7628978a62a6973db391a1a18ea65400633cde97cda50a3161",
+        "full_match": true
+      },
+      "full_epochs": 6,
+      "bytes": 282481744,
+      "complete": true
+    },
+    {
+      "subject": "00056",
+      "stamp": "20160921T2250",
+      "stage_file": {
+        "file": "20160921T2250.txt",
+        "group": "stage",
+        "source_path": "derivatives/sleep_scoring_mr/sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160921T2250.txt",
+        "method": "annex_sha256",
+        "remote_bytes": 377,
+        "remote_sha256": "6a0a238d197546d03b2cc9d506543fafa8a49c8f2ec5a6d56c6f2885c374014e",
+        "local_bytes": 377,
+        "local_sha256": "6a0a238d197546d03b2cc9d506543fafa8a49c8f2ec5a6d56c6f2885c374014e",
+        "full_match": true
+      },
+      "full_epochs": 2,
+      "bytes": 544245239,
+      "complete": true
+    },
+    {
+      "subject": "00056",
+      "stamp": "20160921T2305",
+      "stage_file": {
+        "file": "20160921T2305.txt",
+        "group": "stage",
+        "source_path": "derivatives/sleep_scoring_mr/sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160921T2305.txt",
+        "method": "annex_sha256",
+        "remote_bytes": 701,
+        "remote_sha256": "86b283bcdd262b68a9295af0b6a629fedff4412a96489cdcfd58c040192cf8fa",
+        "local_bytes": 701,
+        "local_sha256": "86b283bcdd262b68a9295af0b6a629fedff4412a96489cdcfd58c040192cf8fa",
+        "full_match": true
+      },
+      "full_epochs": 26,
+      "bytes": 1350094158,
+      "complete": true
+    },
+    {
+      "subject": "00056",
+      "stamp": "20160921T2336",
+      "stage_file": {
+        "file": "20160921T2336.txt",
+        "group": "stage",
+        "source_path": "derivatives/sleep_scoring_mr/sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160921T2336.txt",
+        "method": "annex_sha256",
+        "remote_bytes": 197,
+        "remote_sha256": "c0c241c9c51429a3f8b7c9b8937ee8ffe04b907f4cf2ac1c4efa3caf769782bb",
+        "local_bytes": 197,
+        "local_sha256": "c0c241c9c51429a3f8b7c9b8937ee8ffe04b907f4cf2ac1c4efa3caf769782bb",
+        "full_match": true
+      },
+      "full_epochs": 6,
+      "bytes": 282591714,
+      "complete": true
+    },
+    {
+      "subject": "00056",
+      "stamp": "20160921T2345",
+      "stage_file": {
+        "file": "20160921T2345.txt",
+        "group": "stage",
+        "source_path": "derivatives/sleep_scoring_mr/sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160921T2345.txt",
+        "method": "annex_sha256",
+        "remote_bytes": 701,
+        "remote_sha256": "f1ceb3d55ca3ad3637cee276681eb654d07207f0d148e64e37215d80966f954f",
+        "local_bytes": 701,
+        "local_sha256": "f1ceb3d55ca3ad3637cee276681eb654d07207f0d148e64e37215d80966f954f",
+        "full_match": true
+      },
+      "full_epochs": 26,
+      "bytes": 1360589967,
+      "complete": true
+    },
+    {
+      "subject": "00056",
+      "stamp": "20160922T0015",
+      "stage_file": {
+        "file": "20160922T0015.txt",
+        "group": "stage",
+        "source_path": "derivatives/sleep_scoring_mr/sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160922T0015.txt",
+        "method": "annex_sha256",
+        "remote_bytes": 425,
+        "remote_sha256": "3e557340b5f727f481501d056dfa2d22cb294cb65f2e4c7796d0fb58ff26840d",
+        "local_bytes": 425,
+        "local_sha256": "3e557340b5f727f481501d056dfa2d22cb294cb65f2e4c7796d0fb58ff26840d",
+        "full_match": true
+      },
+      "full_epochs": 26,
+      "bytes": 745676496,
+      "complete": true
+    },
+    {
+      "subject": "00056",
+      "stamp": "20160922T0035",
+      "stage_file": {
+        "file": "20160922T0035.txt",
+        "group": "stage",
+        "source_path": "derivatives/sleep_scoring_mr/sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160922T0035.txt",
+        "method": "annex_sha256",
+        "remote_bytes": 617,
+        "remote_sha256": "f3eeb0d3e4ea65b25cc52d979cfd555adf12d007de2399064ef55b9e5be08ade",
+        "local_bytes": 617,
+        "local_sha256": "f3eeb0d3e4ea65b25cc52d979cfd555adf12d007de2399064ef55b9e5be08ade",
+        "full_match": true
+      },
+      "full_epochs": 35,
+      "bytes": 1130342472,
+      "complete": true
+    },
+    {
+      "subject": "00056",
+      "stamp": "20160922T0222",
+      "stage_file": {
+        "file": "20160922T0222.txt",
+        "group": "stage",
+        "source_path": "derivatives/sleep_scoring_mr/sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160922T0222.txt",
+        "method": "annex_sha256",
+        "remote_bytes": 3425,
+        "remote_sha256": "d99891d98cd6699ecd68254613a3dee3814a4735166338a6b36fd549a859f9b8",
+        "local_bytes": 3425,
+        "local_sha256": "d99891d98cd6699ecd68254613a3dee3814a4735166338a6b36fd549a859f9b8",
+        "full_match": true
+      },
+      "full_epochs": 148,
+      "bytes": 7234399074,
+      "complete": true
+    }
+  ],
+  "selected": {
+    "E": [
+      "00047",
+      "20160630T0000",
+      1407359993
+    ],
+    "F": [
+      "00056",
+      "20160922T0015",
+      745676496
+    ]
+  }
+}

@@ -1,0 +1,386 @@
+{
+  "D0": {
+    "accounting": [],
+    "after_hash": "abb7750652d3d41ee256bde1cce0fe7950d83d7e8da5df1aa0408a6c32954786",
+    "applied_events": [
+      {
+        "kind": "replace",
+        "law": "angle_encoding@1",
+        "provenance": "WORLD",
+        "target": "data",
+        "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no calibrated source model\",\"no upstream response code\"],\"inputs\":{\"run_D.json\":\"cd7f51b1bef6512e1c6f17d9151ee72c61abac84341c58ca746a6379ee37b108\",\"trace_D.json\":\"6f3bbef4063af5e0d1e3385a9385c05f5863a477db42a08492b572a4b6b6e075\"},\"obs\":{\"brightness\":-2.7088155324500903e-05,\"canonical\":-0.0007302531679537433,\"linear\":-0.002153996024878814,\"moved_increment_cut\":-0.0007302531679537435,\"shift\":0.0,\"sine\":-0.0007516289248587394}}"
+      }
+    ],
+    "before_hash": "cdd5d13b1afba67fc4912f02c327c0aa34aca1875164609cb6c22d40babeac1d",
+    "domain": "phase_audit",
+    "dt": 1.0,
+    "emitted_observation": {
+      "actor": "alice",
+      "channel": "signal",
+      "delivered_revision": 1,
+      "frame": "counterfactual/fixed-reconstruction",
+      "provenance": "counterfactual",
+      "readings_json": "{\"brightness\":-2.7088155324500903e-05,\"canonical\":-0.0007302531679537433,\"linear\":-0.002153996024878814,\"moved_increment_cut\":-0.0007302531679537435,\"shift\":0.0,\"sine\":-0.0007516289248587394}",
+      "sampled_revision": 1,
+      "uncertainty": "uncalibrated",
+      "virtual_time": 1.0
+    },
+    "exogenous_events": [],
+    "intent": {
+      "actor": "alice",
+      "expected_revision": null,
+      "kind": "measure",
+      "params_json": "{\"offset\":0,\"run\":\"D\"}"
+    },
+    "law_versions": [
+      [
+        "angle_encoding",
+        "1"
+      ]
+    ],
+    "previous_receipt_hash": "cc6fe474f3a729a5f9f77c329e8859141c0e64725d62deea5eb1818ed7f99940",
+    "receipt_hash": "9655b10b05fb1f03a424a9590a4df23cdc3e2c6988d84add50f1825acca910cb",
+    "seed": 233,
+    "sequence": 1,
+    "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+    "uncertainty": [
+      "no calibrated source model",
+      "no upstream response code"
+    ],
+    "validation": {
+      "accepted": true,
+      "reason": "accepted"
+    },
+    "verifier": {
+      "checks": [
+        "identity",
+        "clock",
+        "resource bounds",
+        "accounting"
+      ],
+      "ok": true
+    },
+    "virtual_time": 1.0,
+    "wall_time": "2026-12-18T08:28:48.278979+00:00"
+  },
+  "D-1": {
+    "accounting": [],
+    "after_hash": "8b0fb367253f8cc008cb72d99d78d392fb26ecf5035f6bfc665e4605c3d87a19",
+    "applied_events": [
+      {
+        "kind": "replace",
+        "law": "angle_encoding@1",
+        "provenance": "WORLD",
+        "target": "data",
+        "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no calibrated source model\",\"no upstream response code\"],\"inputs\":{\"run_D.json\":\"cd7f51b1bef6512e1c6f17d9151ee72c61abac84341c58ca746a6379ee37b108\",\"trace_D.json\":\"6f3bbef4063af5e0d1e3385a9385c05f5863a477db42a08492b572a4b6b6e075\"},\"obs\":{\"brightness\":-2.7088155324500903e-05,\"canonical\":-0.000730253167953744,\"linear\":-0.0021354944675289374,\"moved_increment_cut\":-0.0007301734307374932,\"shift\":1.8501557349876383e-05,\"sine\":-0.0007516289248587394}}"
+      }
+    ],
+    "before_hash": "cdd5d13b1afba67fc4912f02c327c0aa34aca1875164609cb6c22d40babeac1d",
+    "domain": "phase_audit",
+    "dt": 1.0,
+    "emitted_observation": {
+      "actor": "alice",
+      "channel": "signal",
+      "delivered_revision": 1,
+      "frame": "counterfactual/fixed-reconstruction",
+      "provenance": "counterfactual",
+      "readings_json": "{\"brightness\":-2.7088155324500903e-05,\"canonical\":-0.000730253167953744,\"linear\":-0.0021354944675289374,\"moved_increment_cut\":-0.0007301734307374932,\"shift\":1.8501557349876383e-05,\"sine\":-0.0007516289248587394}",
+      "sampled_revision": 1,
+      "uncertainty": "uncalibrated",
+      "virtual_time": 1.0
+    },
+    "exogenous_events": [],
+    "intent": {
+      "actor": "alice",
+      "expected_revision": null,
+      "kind": "measure",
+      "params_json": "{\"offset\":-1,\"run\":\"D\"}"
+    },
+    "law_versions": [
+      [
+        "angle_encoding",
+        "1"
+      ]
+    ],
+    "previous_receipt_hash": "cc6fe474f3a729a5f9f77c329e8859141c0e64725d62deea5eb1818ed7f99940",
+    "receipt_hash": "fc5d191678a126414d0f2da1afc84dea4f739ca16cbc197f954bdcad7309f1f8",
+    "seed": 233,
+    "sequence": 1,
+    "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+    "uncertainty": [
+      "no calibrated source model",
+      "no upstream response code"
+    ],
+    "validation": {
+      "accepted": true,
+      "reason": "accepted"
+    },
+    "verifier": {
+      "checks": [
+        "identity",
+        "clock",
+        "resource bounds",
+        "accounting"
+      ],
+      "ok": true
+    },
+    "virtual_time": 1.0,
+    "wall_time": "2026-12-18T08:28:48.289126+00:00"
+  },
+  "E0": {
+    "accounting": [],
+    "after_hash": "00971afade95401e7d5c3d5b27531de31a0aadf5d66a17b5bb6784c3d263c07e",
+    "applied_events": [
+      {
+        "kind": "replace",
+        "law": "angle_encoding@1",
+        "provenance": "WORLD",
+        "target": "data",
+        "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no calibrated source model\",\"no upstream response code\"],\"inputs\":{\"run_E.json\":\"36982b0a7440c816d7cb53a5ec75b0673041c2dc8b441d81636cfb1fa1ae6c59\",\"trace_E.json\":\"fb7a756a83ed4cfb3f294a52e6543c5e35ea9e47238513c9f50505065f8fe7b1\"},\"obs\":{\"brightness\":7.947658312275665e-05,\"canonical\":-0.0005848225488728146,\"linear\":0.0005114087084442133,\"moved_increment_cut\":-0.0005848225488728146,\"shift\":0.0,\"sine\":-0.0005812411688943945}}"
+      }
+    ],
+    "before_hash": "cdd5d13b1afba67fc4912f02c327c0aa34aca1875164609cb6c22d40babeac1d",
+    "domain": "phase_audit",
+    "dt": 1.0,
+    "emitted_observation": {
+      "actor": "alice",
+      "channel": "signal",
+      "delivered_revision": 1,
+      "frame": "counterfactual/fixed-reconstruction",
+      "provenance": "counterfactual",
+      "readings_json": "{\"brightness\":7.947658312275665e-05,\"canonical\":-0.0005848225488728146,\"linear\":0.0005114087084442133,\"moved_increment_cut\":-0.0005848225488728146,\"shift\":0.0,\"sine\":-0.0005812411688943945}",
+      "sampled_revision": 1,
+      "uncertainty": "uncalibrated",
+      "virtual_time": 1.0
+    },
+    "exogenous_events": [],
+    "intent": {
+      "actor": "alice",
+      "expected_revision": null,
+      "kind": "measure",
+      "params_json": "{\"offset\":0,\"run\":\"E\"}"
+    },
+    "law_versions": [
+      [
+        "angle_encoding",
+        "1"
+      ]
+    ],
+    "previous_receipt_hash": "cc6fe474f3a729a5f9f77c329e8859141c0e64725d62deea5eb1818ed7f99940",
+    "receipt_hash": "a397f9e894cac8f496093168c75566aad655fd800df8c6f5fe056fe85d6e4269",
+    "seed": 233,
+    "sequence": 1,
+    "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+    "uncertainty": [
+      "no calibrated source model",
+      "no upstream response code"
+    ],
+    "validation": {
+      "accepted": true,
+      "reason": "accepted"
+    },
+    "verifier": {
+      "checks": [
+        "identity",
+        "clock",
+        "resource bounds",
+        "accounting"
+      ],
+      "ok": true
+    },
+    "virtual_time": 1.0,
+    "wall_time": "2026-12-18T08:28:48.297211+00:00"
+  },
+  "E-1": {
+    "accounting": [],
+    "after_hash": "e7d2a58c47e735b8ceaad08f4ffcce1d7b85d0fb516b2c1395128d380b866c02",
+    "applied_events": [
+      {
+        "kind": "replace",
+        "law": "angle_encoding@1",
+        "provenance": "WORLD",
+        "target": "data",
+        "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no calibrated source model\",\"no upstream response code\"],\"inputs\":{\"run_E.json\":\"36982b0a7440c816d7cb53a5ec75b0673041c2dc8b441d81636cfb1fa1ae6c59\",\"trace_E.json\":\"fb7a756a83ed4cfb3f294a52e6543c5e35ea9e47238513c9f50505065f8fe7b1\"},\"obs\":{\"brightness\":7.947658312275665e-05,\"canonical\":-0.0005848225488728146,\"linear\":-0.0013693242093533024,\"moved_increment_cut\":-0.0005845010658893936,\"shift\":-0.0018807329177975157,\"sine\":-0.0005812411688943945}}"
+      }
+    ],
+    "before_hash": "cdd5d13b1afba67fc4912f02c327c0aa34aca1875164609cb6c22d40babeac1d",
+    "domain": "phase_audit",
+    "dt": 1.0,
+    "emitted_observation": {
+      "actor": "alice",
+      "channel": "signal",
+      "delivered_revision": 1,
+      "frame": "counterfactual/fixed-reconstruction",
+      "provenance": "counterfactual",
+      "readings_json": "{\"brightness\":7.947658312275665e-05,\"canonical\":-0.0005848225488728146,\"linear\":-0.0013693242093533024,\"moved_increment_cut\":-0.0005845010658893936,\"shift\":-0.0018807329177975157,\"sine\":-0.0005812411688943945}",
+      "sampled_revision": 1,
+      "uncertainty": "uncalibrated",
+      "virtual_time": 1.0
+    },
+    "exogenous_events": [],
+    "intent": {
+      "actor": "alice",
+      "expected_revision": null,
+      "kind": "measure",
+      "params_json": "{\"offset\":-1,\"run\":\"E\"}"
+    },
+    "law_versions": [
+      [
+        "angle_encoding",
+        "1"
+      ]
+    ],
+    "previous_receipt_hash": "cc6fe474f3a729a5f9f77c329e8859141c0e64725d62deea5eb1818ed7f99940",
+    "receipt_hash": "7c790a631c7b4ec932a1bd6a208efc892cf9ff6395c964ddd2f3e37736822433",
+    "seed": 233,
+    "sequence": 1,
+    "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+    "uncertainty": [
+      "no calibrated source model",
+      "no upstream response code"
+    ],
+    "validation": {
+      "accepted": true,
+      "reason": "accepted"
+    },
+    "verifier": {
+      "checks": [
+        "identity",
+        "clock",
+        "resource bounds",
+        "accounting"
+      ],
+      "ok": true
+    },
+    "virtual_time": 1.0,
+    "wall_time": "2026-12-18T08:28:48.305297+00:00"
+  },
+  "F0": {
+    "accounting": [],
+    "after_hash": "c85a015a3d9461e658a97bd3c0431ded9edd8bb010dbfd6d7361aa433d313f4e",
+    "applied_events": [
+      {
+        "kind": "replace",
+        "law": "angle_encoding@1",
+        "provenance": "WORLD",
+        "target": "data",
+        "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no calibrated source model\",\"no upstream response code\"],\"inputs\":{\"run_F.json\":\"5bd21c31ea806a9d8ca5506eba1f915d4bc83e948f370dd7ea361d6a75f9bc30\",\"trace_F.json\":\"8457387440f21155b21950f7a02ddc75543451fc448f2606ef7310260ab32db0\"},\"obs\":{\"brightness\":1.1457436995025318e-06,\"canonical\":0.00040193740969724,\"linear\":0.00045634637387301284,\"moved_increment_cut\":0.00040193740969724,\"shift\":0.0,\"sine\":0.0002187106901174217}}"
+      }
+    ],
+    "before_hash": "cdd5d13b1afba67fc4912f02c327c0aa34aca1875164609cb6c22d40babeac1d",
+    "domain": "phase_audit",
+    "dt": 1.0,
+    "emitted_observation": {
+      "actor": "alice",
+      "channel": "signal",
+      "delivered_revision": 1,
+      "frame": "counterfactual/fixed-reconstruction",
+      "provenance": "counterfactual",
+      "readings_json": "{\"brightness\":1.1457436995025318e-06,\"canonical\":0.00040193740969724,\"linear\":0.00045634637387301284,\"moved_increment_cut\":0.00040193740969724,\"shift\":0.0,\"sine\":0.0002187106901174217}",
+      "sampled_revision": 1,
+      "uncertainty": "uncalibrated",
+      "virtual_time": 1.0
+    },
+    "exogenous_events": [],
+    "intent": {
+      "actor": "alice",
+      "expected_revision": null,
+      "kind": "measure",
+      "params_json": "{\"offset\":0,\"run\":\"F\"}"
+    },
+    "law_versions": [
+      [
+        "angle_encoding",
+        "1"
+      ]
+    ],
+    "previous_receipt_hash": "cc6fe474f3a729a5f9f77c329e8859141c0e64725d62deea5eb1818ed7f99940",
+    "receipt_hash": "90940bdf764db201c52f14cd0e9e3cd647cc94dfd3f118fc7bf1ec46f3b8620c",
+    "seed": 233,
+    "sequence": 1,
+    "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+    "uncertainty": [
+      "no calibrated source model",
+      "no upstream response code"
+    ],
+    "validation": {
+      "accepted": true,
+      "reason": "accepted"
+    },
+    "verifier": {
+      "checks": [
+        "identity",
+        "clock",
+        "resource bounds",
+        "accounting"
+      ],
+      "ok": true
+    },
+    "virtual_time": 1.0,
+    "wall_time": "2026-12-18T08:28:48.319014+00:00"
+  },
+  "F-1": {
+    "accounting": [],
+    "after_hash": "a154fcb6f88b66461a0be592061613aebb2f603fd7039f951a9c0e025aea81f3",
+    "applied_events": [
+      {
+        "kind": "replace",
+        "law": "angle_encoding@1",
+        "provenance": "WORLD",
+        "target": "data",
+        "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no calibrated source model\",\"no upstream response code\"],\"inputs\":{\"run_F.json\":\"5bd21c31ea806a9d8ca5506eba1f915d4bc83e948f370dd7ea361d6a75f9bc30\",\"trace_F.json\":\"8457387440f21155b21950f7a02ddc75543451fc448f2606ef7310260ab32db0\"},\"obs\":{\"brightness\":1.1457436995025318e-06,\"canonical\":0.00040193740969723984,\"linear\":0.00044526896849071874,\"moved_increment_cut\":0.0004013742523231402,\"shift\":-1.1077405382294101e-05,\"sine\":0.0002187106901174217}}"
+      }
+    ],
+    "before_hash": "cdd5d13b1afba67fc4912f02c327c0aa34aca1875164609cb6c22d40babeac1d",
+    "domain": "phase_audit",
+    "dt": 1.0,
+    "emitted_observation": {
+      "actor": "alice",
+      "channel": "signal",
+      "delivered_revision": 1,
+      "frame": "counterfactual/fixed-reconstruction",
+      "provenance": "counterfactual",
+      "readings_json": "{\"brightness\":1.1457436995025318e-06,\"canonical\":0.00040193740969723984,\"linear\":0.00044526896849071874,\"moved_increment_cut\":0.0004013742523231402,\"shift\":-1.1077405382294101e-05,\"sine\":0.0002187106901174217}",
+      "sampled_revision": 1,
+      "uncertainty": "uncalibrated",
+      "virtual_time": 1.0
+    },
+    "exogenous_events": [],
+    "intent": {
+      "actor": "alice",
+      "expected_revision": null,
+      "kind": "measure",
+      "params_json": "{\"offset\":-1,\"run\":\"F\"}"
+    },
+    "law_versions": [
+      [
+        "angle_encoding",
+        "1"
+      ]
+    ],
+    "previous_receipt_hash": "cc6fe474f3a729a5f9f77c329e8859141c0e64725d62deea5eb1818ed7f99940",
+    "receipt_hash": "e761456bbe250d7ae0d6b84b1f0149a3298821b5ba41c27e294ecf9910aea6e4",
+    "seed": 233,
+    "sequence": 1,
+    "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+    "uncertainty": [
+      "no calibrated source model",
+      "no upstream response code"
+    ],
+    "validation": {
+      "accepted": true,
+      "reason": "accepted"
+    },
+    "verifier": {
+      "checks": [
+        "identity",
+        "clock",
+        "resource bounds",
+        "accounting"
+      ],
+      "ok": true
+    },
+    "virtual_time": 1.0,
+    "wall_time": "2026-12-18T08:28:48.326831+00:00"
+  }
+}

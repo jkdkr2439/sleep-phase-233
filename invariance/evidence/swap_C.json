@@ -1,0 +1,33 @@
+{
+  "run": "C",
+  "start": "2026-12-18T08:30:01.684440+00:00",
+  "clock": {
+    "trigger_counts": {
+      "MRTRIGGER": 0,
+      "CRYOPUMP": 0,
+      "PULSEOX": 0,
+      "ANALOG": 505,
+      "RESPBELLOWS": 494,
+      "FINGERTWITCH1": 0,
+      "FINGERTWIRCH2": 0
+    },
+    "used": "ANALOG",
+    "eeg_count": 505,
+    "fit_n": 202,
+    "test_n": 303,
+    "scale": 1.00000558639723,
+    "offset_ms": 3660.0745834032955,
+    "late_max_ms": 0.6913553290069103,
+    "late_median_ms": 0.24703795893583447,
+    "first_interval_ms": 3000,
+    "drift_from_3s_grid_ms": -8
+  },
+  "sensor_sha256": "f99551716ba27f94ef12ccc95767f6e25aaafe071d2154b5cc375d260bd57957",
+  "planned": 5,
+  "failed": true,
+  "slice_index": 12,
+  "stage": 2,
+  "n": 10,
+  "round": 3,
+  "end": "2026-12-18T08:31:12.694331+00:00"
+}

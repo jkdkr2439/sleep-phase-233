@@ -1,0 +1,19 @@
+{
+  "files": [
+    {
+      "tag": "d2514e77f6aec06b912ec366536d9bc08a62dc92",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005127/sub-00047/ses-2/anat/sub-00047_ses-2_acq-mprage_T1w.nii.gz",
+      "size": 9619260,
+      "sha256": "1164327a0abee81ee59d5f6aaca74888411f825bd985f7b484e6509dd8e6c754",
+      "name": "E_T1w.nii.gz"
+    },
+    {
+      "tag": "d2514e77f6aec06b912ec366536d9bc08a62dc92",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds005127/sub-00047/ses-2/anat/sub-00047_ses-2_acq-t2_T2w.nii.gz",
+      "size": 5640812,
+      "sha256": "e602fe3e22531075c69808c804a2766e1b8e45fe09d10da13c2229e9b296e806",
+      "name": "E_T2w.nii.gz"
+    }
+  ],
+  "utc": "2026-12-18T09:32:24.362193+00:00"
+}

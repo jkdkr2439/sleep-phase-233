@@ -1,0 +1,320 @@
+{
+  "start": "2026-12-18T09:41:20.194937+00:00",
+  "end": "2026-12-18T09:41:21.704940+00:00",
+  "run": "F",
+  "cells": 10744,
+  "maximum_norm_vox": 0.13213322488199006,
+  "over_half_voxel": 0,
+  "frames": 260,
+  "pairs": 98,
+  "opposed": 31,
+  "matched": 6,
+  "opposite": 25,
+  "mean_response_per_voxel_left_low_high_then_ideal": [
+    -0.26297630768588254,
+    0.0915916912967844,
+    0.027633189746027787,
+    -0.028712943815640775
+  ],
+  "slices": [
+    {
+      "slice": 13,
+      "pairs": 0,
+      "opposed": 0
+    },
+    {
+      "slice": 14,
+      "pairs": 1,
+      "opposed": 1
+    },
+    {
+      "slice": 15,
+      "pairs": 1,
+      "opposed": 1
+    },
+    {
+      "slice": 16,
+      "pairs": 0,
+      "opposed": 0
+    },
+    {
+      "slice": 17,
+      "pairs": 7,
+      "opposed": 2
+    },
+    {
+      "slice": 18,
+      "pairs": 3,
+      "opposed": 0
+    },
+    {
+      "slice": 19,
+      "pairs": 1,
+      "opposed": 0
+    },
+    {
+      "slice": 20,
+      "pairs": 8,
+      "opposed": 2
+    },
+    {
+      "slice": 21,
+      "pairs": 3,
+      "opposed": 0
+    },
+    {
+      "slice": 22,
+      "pairs": 3,
+      "opposed": 0
+    },
+    {
+      "slice": 23,
+      "pairs": 5,
+      "opposed": 4
+    },
+    {
+      "slice": 24,
+      "pairs": 6,
+      "opposed": 2
+    },
+    {
+      "slice": 25,
+      "pairs": 8,
+      "opposed": 2
+    },
+    {
+      "slice": 26,
+      "pairs": 10,
+      "opposed": 4
+    },
+    {
+      "slice": 27,
+      "pairs": 13,
+      "opposed": 5
+    },
+    {
+      "slice": 28,
+      "pairs": 7,
+      "opposed": 1
+    },
+    {
+      "slice": 29,
+      "pairs": 3,
+      "opposed": 0
+    },
+    {
+      "slice": 30,
+      "pairs": 0,
+      "opposed": 0
+    },
+    {
+      "slice": 31,
+      "pairs": 2,
+      "opposed": 0
+    },
+    {
+      "slice": 32,
+      "pairs": 4,
+      "opposed": 1
+    },
+    {
+      "slice": 33,
+      "pairs": 4,
+      "opposed": 1
+    },
+    {
+      "slice": 34,
+      "pairs": 1,
+      "opposed": 1
+    },
+    {
+      "slice": 35,
+      "pairs": 3,
+      "opposed": 2
+    },
+    {
+      "slice": 36,
+      "pairs": 5,
+      "opposed": 2
+    }
+  ],
+  "scores": {
+    "A": {
+      "level": {
+        "target_energy": 4283.701414874242,
+        "prediction_energy": 3.425168573050862,
+        "cross": -1.5877255052684216,
+        "skill": -0.0015408682688920516,
+        "reverse": -5.8294810568945766e-05,
+        "correlation": -0.013107650417583884,
+        "diagnostic_gain": -0.4635466755594469,
+        "diagnostic_max": 0.00017181049946958697
+      },
+      "diff": {
+        "target_energy": 4325.496321915222,
+        "prediction_energy": 0.47494241189094705,
+        "cross": 0.1065930238117617,
+        "skill": -6.051475825819786e-05,
+        "reverse": -0.00015908658990831928,
+        "correlation": 0.0023517455566495126,
+        "diagnostic_gain": 0.22443357582526624,
+        "diagnostic_max": 5.530707163220726e-06
+      }
+    },
+    "B": {
+      "level": {
+        "target_energy": 4283.701414874242,
+        "prediction_energy": 2.0058310815413316,
+        "cross": -0.30916098716449214,
+        "skill": -0.0006125900948087798,
+        "reverse": -0.00032390425308228,
+        "correlation": -0.003335246300608667,
+        "diagnostic_gain": -0.1541311180236199,
+        "diagnostic_max": 1.1123867885723798e-05
+      },
+      "diff": {
+        "target_energy": 4325.496321915222,
+        "prediction_energy": 0.2701034363161001,
+        "cross": -0.04379145262868173,
+        "skill": -8.269255478527119e-05,
+        "reverse": -4.2196436541627e-05,
+        "correlation": -0.001281168710166359,
+        "diagnostic_gain": -0.16212845429124015,
+        "diagnostic_max": 1.6413932639093313e-06
+      }
+    },
+    "C": {
+      "level": {
+        "target_energy": 4283.701414874242,
+        "prediction_energy": 2.4697206934212765,
+        "cross": -2.300591938407656,
+        "skill": -0.0016506529950207024,
+        "reverse": 0.0004975751054900752,
+        "correlation": -0.022366914490529393,
+        "diagnostic_gain": -0.9315190760379756,
+        "diagnostic_max": 0.0005002788638266537
+      },
+      "diff": {
+        "target_energy": 4325.496321915222,
+        "prediction_energy": 0.34367367015003353,
+        "cross": -0.4426992372764951,
+        "skill": -0.0002841459229720998,
+        "reverse": 0.000125239917939196,
+        "correlation": -0.011482003364447917,
+        "diagnostic_gain": -1.2881383583538162,
+        "diagnostic_max": 0.00013183640126119327
+      }
+    },
+    "D": {
+      "level": {
+        "target_energy": 4283.701414874242,
+        "prediction_energy": 3.275000073444478,
+        "cross": -0.33743996855194086,
+        "skill": -0.0009220717384347195,
+        "reverse": -0.0006069797785887298,
+        "correlation": -0.0028489266578941626,
+        "diagnostic_gain": -0.10303510259071193,
+        "diagnostic_max": 8.116383102060005e-06
+      },
+      "diff": {
+        "target_energy": 4325.496321915222,
+        "prediction_energy": 0.4304583840842351,
+        "cross": 0.08786785789354751,
+        "skill": -5.888865677831746e-05,
+        "reverse": -0.00014014440303648725,
+        "correlation": 0.002036322124820553,
+        "diagnostic_gain": 0.20412625503968093,
+        "diagnostic_max": 4.146607796033692e-06
+      }
+    },
+    "E": {
+      "level": {
+        "target_energy": 4283.701414874242,
+        "prediction_energy": 2.6087533925769013,
+        "cross": -0.286599604939731,
+        "skill": -0.000742804480117991,
+        "reverse": -0.000475185823089679,
+        "correlation": -0.0027111246026079268,
+        "diagnostic_gain": -0.1098607502553665,
+        "diagnostic_max": 7.350196610865988e-06
+      },
+      "diff": {
+        "target_energy": 4325.496321915222,
+        "prediction_energy": 0.35305077594102596,
+        "cross": -0.036079009708039,
+        "skill": -9.83028914399428e-05,
+        "reverse": -6.493884993076948e-05,
+        "correlation": -0.000923247307718148,
+        "diagnostic_gain": -0.1021921269309593,
+        "diagnostic_max": 8.523855912088087e-07
+      }
+    },
+    "F": {
+      "level": {
+        "target_energy": 4283.701414874242,
+        "prediction_energy": 3.55215302863466,
+        "cross": -4.66449696157696,
+        "skill": -0.0030070132589217207,
+        "reverse": 0.001348562921416607,
+        "correlation": -0.037813718346860176,
+        "diagnostic_gain": -1.3131463999370125,
+        "diagnostic_max": 0.0014298772952156698
+      },
+      "diff": {
+        "target_energy": 4325.496321915222,
+        "prediction_energy": 0.47972454587564295,
+        "cross": -0.9684018401382466,
+        "skill": -0.0005586707388719169,
+        "reverse": 0.00033685825300984,
+        "correlation": -0.021258942744507705,
+        "diagnostic_gain": -2.01866226872052,
+        "diagnostic_max": 0.00045194264661425687
+      }
+    },
+    "mirror": {
+      "level": {
+        "target_energy": 4283.701414874242,
+        "prediction_energy": 3.4112146356614597,
+        "cross": -2.814232628383,
+        "skill": -0.002110249762282472,
+        "reverse": 0.0005176015801207827,
+        "correlation": -0.02328069144753482,
+        "diagnostic_gain": -0.824994299380197,
+        "diagnostic_max": 0.0005419905942753209
+      },
+      "diff": {
+        "target_energy": 4325.496321915222,
+        "prediction_energy": 0.46146043162196093,
+        "cross": -0.497810610333966,
+        "skill": -0.00033685883511391665,
+        "reverse": 0.00012349121332958573,
+        "correlation": -0.01114240503672168,
+        "diagnostic_gain": -1.078772038123052,
+        "diagnostic_max": 0.0001241531900023607
+      }
+    },
+    "template": {
+      "level": {
+        "target_energy": 4283.701414874242,
+        "prediction_energy": 1389.7925535054658,
+        "cross": 1006.1888805219376,
+        "skill": 0.14533814270448792,
+        "reverse": -0.7942127578584325,
+        "correlation": 0.4123774677899839,
+        "diagnostic_gain": 0.7239849414821177,
+        "diagnostic_max": 0.17005517594087924
+      },
+      "diff": {
+        "target_energy": 4325.496321915222,
+        "prediction_energy": 172.73383031742372,
+        "cross": 188.58409578843236,
+        "skill": 0.047262636711461255,
+        "reverse": -0.1271303871207098,
+        "correlation": 0.2181716863559364,
+        "diagnostic_gain": 1.091761211118178,
+        "diagnostic_max": 0.04759888472739307
+      }
+    }
+  },
+  "code": "cc23dc20f4189125fc14f1b256740ece43122674db57586a98a938db6d58bd64"
+}

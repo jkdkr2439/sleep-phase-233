@@ -1,0 +1,21 @@
+A {'circular': 0.00148, 'unwrapped': -1e-05, 'min_resultant': 0.61871, 'near_wrap': 0.00132, 'increments': -0.02735, 'plane_removed_increments': -0.02854}
+B {'circular': 0.02195, 'unwrapped': 0.02888, 'min_resultant': 0.6934, 'near_wrap': 0.00668, 'increments': 0.01235, 'plane_removed_increments': 0.04023}
+C {'circular': -0.02223, 'unwrapped': -0.02038, 'min_resultant': 0.80581, 'near_wrap': 1e-05, 'increments': -0.03689, 'plane_removed_increments': -0.03333}
+D {'circular': -0.02977, 'unwrapped': -0.0309, 'min_resultant': 0.50198, 'near_wrap': 0.08447, 'increments': -0.04836, 'plane_removed_increments': -0.07015}
+test_circular_cache (test_study.Tests.test_circular_cache) ... ok
+test_corruption (test_study.Tests.test_corruption) ... ok
+test_exact_shifts (test_study.Tests.test_exact_shifts) ... ok
+test_gradient_removal (test_study.Tests.test_gradient_removal) ... ok
+test_identical_signal (test_study.Tests.test_identical_signal) ... ok
+test_inputs_and_endpoints (test_study.Tests.test_inputs_and_endpoints) ... ok
+test_invalid_mri (test_study.Tests.test_invalid_mri) ... ok
+test_invalid_sync (test_study.Tests.test_invalid_sync) ... ok
+test_lag_lock (test_study.Tests.test_lag_lock) ... ok
+test_nominal_time (test_study.Tests.test_nominal_time) ... ok
+test_pete_replay (test_study.Tests.test_pete_replay) ... ok
+test_segments (test_study.Tests.test_segments) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.312s
+
+OK

@@ -1,0 +1,7 @@
+# C97 · Boundary challenge after C96
+
+The periodic idealization leaves a gap. Does an impenetrable boundary alone rule out a velocity twin of the C90 point-source comparator on actual sampled supports? Test all six C91 masks, with the response and EEG outcomes withheld from construction. Use the spatial template before and after C90 plane removal. This is a conditional shape test with arbitrary scale, not prediction of the measured response.
+
+Use staggered faces and a rectangular box whose footprint spans the sampled cells. Put each supported z template on one internal horizontal face, zero outside observations. Seal the top and bottom. Each slab has a connected graph of transverse neighbors. Net flux per horizontal face must vanish. Measure the relative least change to the supported entries that ensures feasibility (per-face mean removal). Solve for minimum squared transverse face speed by the graph Laplacian, check divergence and gradient optimality. Repeat with an impermeable divider between the two signs of horizontal u using registered left/right labels and separate rectangular boxes. A fixed divider in scanner rows will also be tested if the median origins differ. Changing lateral connectivity changes feasibility. Test a constant as an impossible control.
+
+Report all errors, numbers of cells, transverse costs, conditional normalized amplitudes and checks. No interpretation of the box as measured anatomy. No use of MRI outcomes to set amplitudes or couplings. Retain C88–C96 outcomes. In particular, the disjoint-channel failure stands.

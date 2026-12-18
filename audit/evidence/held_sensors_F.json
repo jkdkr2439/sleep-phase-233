@@ -1,0 +1,85 @@
+{
+  "clock": {
+    "trigger_counts": {
+      "MRTRIGGER": 0,
+      "CRYOPUMP": 0,
+      "PULSEOX": 0,
+      "ANALOG": 286,
+      "RESPBELLOWS": 0,
+      "FINGERTWITCH1": 0,
+      "FINGERTWIRCH2": 0
+    },
+    "used": "ANALOG",
+    "eeg_count": 286,
+    "fit_n": 114,
+    "test_n": 172,
+    "scale": 1.0000056229680123,
+    "offset_ms": 3406.4405741651412,
+    "late_max_ms": 0.853181321057491,
+    "late_median_ms": 0.29283567826496437,
+    "first_interval_ms": 3000,
+    "drift_from_3s_grid_ms": -5
+  },
+  "headers": {
+    "complex": {
+      "axis": 0,
+      "order": 5,
+      "duration_s": 0.05999999865889549,
+      "slice_start": 0,
+      "slice_end": 49,
+      "repetition_s": 3.0
+    },
+    "magnitude": {
+      "axis": 3,
+      "order": 5,
+      "duration_s": 0.05999999865889549,
+      "slice_start": 0,
+      "slice_end": 49,
+      "repetition_s": 3.0
+    },
+    "same_sform": true,
+    "volumes": 285
+  },
+  "variants": {
+    "C9_rounded": {
+      "phase_r": -0.01865685656126134,
+      "magnitude_r": -0.015661525011329613,
+      "corr_to_echo": 0.9903432324586638,
+      "opposite_sign": 262,
+      "ties": 0,
+      "samples": 6760
+    },
+    "midpoint": {
+      "phase_r": -0.018596996606662596,
+      "magnitude_r": -0.015640347198094623,
+      "corr_to_echo": 0.9911663068890355,
+      "opposite_sign": 244,
+      "ties": 0,
+      "samples": 6760
+    },
+    "echo": {
+      "phase_r": -0.021493764980882093,
+      "magnitude_r": -0.015860322325942283,
+      "corr_to_echo": 1.0,
+      "opposite_sign": 0,
+      "ties": 0,
+      "samples": 6760
+    },
+    "echo_interval_mean": {
+      "phase_r": -0.018631007998936112,
+      "magnitude_r": -0.015696677151559,
+      "corr_to_echo": 0.9911840037898831,
+      "opposite_sign": 243,
+      "ties": 0,
+      "samples": 6760
+    },
+    "volume_only": {
+      "phase_r": -0.00553792370665707,
+      "magnitude_r": -0.01589946882614071,
+      "corr_to_echo": -0.13022569385831376,
+      "opposite_sign": 3559,
+      "ties": 0,
+      "samples": 6760
+    }
+  }
+}

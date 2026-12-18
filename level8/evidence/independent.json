@@ -1,0 +1,93 @@
+{
+  "start": "2026-12-18T11:55:05.490049+00:00",
+  "end": "2026-12-18T11:55:27.899858+00:00",
+  "code": "340ce2f1f7a1be6ac0e31afa29c253eb1dbd51308d43ece2ec65be7fe5ce38ca",
+  "source": "bff52e60336a04231a2ebad2873f7d3d08e81a99aa0d9adc87bc51fee1a27057",
+  "shifts": "9ac8074a2c551d8391f07eb3dfcfea92a8ebaea0d6ec46bc43c64d4e604abf64",
+  "rows": [
+    {
+      "person": "N",
+      "ranks": {
+        "plain": {
+          "n": 178,
+          "rank": 37,
+          "ties_including_self": 1
+        },
+        "local": {
+          "n": 178,
+          "rank": 158,
+          "ties_including_self": 1
+        },
+        "motion": {
+          "n": 178,
+          "rank": 4,
+          "ties_including_self": 1
+        },
+        "transport": {
+          "n": 178,
+          "rank": 1,
+          "ties_including_self": 1
+        }
+      },
+      "max_skill_error": 1.3322676295501878e-15,
+      "max_beta_error": 6.776263578034403e-20,
+      "observed_error": 1.6263032587282567e-19
+    },
+    {
+      "person": "O",
+      "ranks": {
+        "plain": {
+          "n": 234,
+          "rank": 12,
+          "ties_including_self": 1
+        },
+        "local": {
+          "n": 234,
+          "rank": 43,
+          "ties_including_self": 1
+        },
+        "motion": {
+          "n": 234,
+          "rank": 9,
+          "ties_including_self": 1
+        },
+        "transport": {
+          "n": 234,
+          "rank": 1,
+          "ties_including_self": 1
+        }
+      },
+      "max_skill_error": 4.9960036108132044e-15,
+      "max_beta_error": 8.131516293641283e-20,
+      "observed_error": 1.8973538018496328e-19
+    },
+    {
+      "person": "P",
+      "ranks": {
+        "plain": {
+          "n": 138,
+          "rank": 1,
+          "ties_including_self": 1
+        },
+        "local": {
+          "n": 138,
+          "rank": 103,
+          "ties_including_self": 1
+        },
+        "motion": {
+          "n": 138,
+          "rank": 14,
+          "ties_including_self": 1
+        },
+        "transport": {
+          "n": 138,
+          "rank": 1,
+          "ties_including_self": 1
+        }
+      },
+      "max_skill_error": 2.7200464103316335e-15,
+      "max_beta_error": 8.131516293641283e-20,
+      "observed_error": 3.7947076036992655e-19
+    }
+  ]
+}

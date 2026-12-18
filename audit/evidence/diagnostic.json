@@ -1,0 +1,38 @@
+{
+  "A": {
+    "phase_change_corr": -0.007343043852339677,
+    "predicted_over_baseline_component": -0.007650125538033287,
+    "residual_component": 0.00030708168569361133,
+    "recomputed_skill": 0.12249653363919766
+  },
+  "B": {
+    "phase_change_corr": -0.011633349543916758,
+    "predicted_over_baseline_component": -0.011682149775287514,
+    "residual_component": 4.88002313707579e-05,
+    "recomputed_skill": 0.008636286879143196
+  },
+  "C": {
+    "phase_change_corr": -0.037482160542124984,
+    "predicted_over_baseline_component": 0.011468325574215451,
+    "residual_component": -0.04895048611634044,
+    "recomputed_skill": 0.2314065201951957
+  },
+  "D": {
+    "phase_change_corr": -0.11709312974471092,
+    "predicted_over_baseline_component": -0.010214435343752751,
+    "residual_component": -0.1068786944009582,
+    "recomputed_skill": 0.0013245446746152911
+  },
+  "E": {
+    "phase_change_corr": -0.0018641106934951482,
+    "predicted_over_baseline_component": 0.007311527165146677,
+    "residual_component": -0.009175637858641821,
+    "recomputed_skill": -0.003959152845194325
+  },
+  "F": {
+    "phase_change_corr": 0.0110375280880117,
+    "predicted_over_baseline_component": -0.002991771406171837,
+    "residual_component": 0.01402929949418353,
+    "recomputed_skill": 0.07306573955524731
+  }
+}

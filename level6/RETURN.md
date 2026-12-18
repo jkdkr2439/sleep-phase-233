@@ -1,0 +1,3 @@
+# C99 · Follow-up to C98
+
+Keep four boxes, identical cuts, measured footprint and face lattice extents. Instead of forcing unobserved z faces to zero, allow (a) one unused return face per slab interface per compartment, (b) all unused faces on each interface. If none is free and the template sum is nonzero, flag impossibility. No box expansion. Preserve the C90 deplaned target without adding a plane. For n free returns, the minimum axial L2 cost of carrying flux −s is |s|/sqrt(n) by equal distribution. Quantify the speed burden as well as the exact fit. Restore transverse flow by C98. This only changes support assumptions. Independently check the C98 projection with a different linear solve.

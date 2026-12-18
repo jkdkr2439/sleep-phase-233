@@ -1,0 +1,894 @@
+{
+  "start": "2026-12-18T11:44:24.201990+00:00",
+  "end": "2026-12-18T11:44:30.302415+00:00",
+  "used": [
+    "00003",
+    "00006",
+    "00014",
+    "00029",
+    "00047",
+    "00053",
+    "00056",
+    "00060",
+    "00063",
+    "00065",
+    "00078",
+    "00105"
+  ],
+  "tag": "d2514e77f6aec06b912ec366536d9bc08a62dc92",
+  "rows": [
+    {
+      "k": "M",
+      "sub": "00002",
+      "t": "20160531T2257",
+      "ses": 1,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00002/ses-1/sub-00002_ses-1_task-sleep_acq-20160531T2257.txt",
+        "size": 649,
+        "sha": "7e0daa174fe196361689055e8296a08d77b086866aa0b3bb35efb7d5146f348d"
+      },
+      "size": 1320361834,
+      "paths": {
+        "image": "sub-00002/ses-1/func-complex/sub-00002_ses-1_task-sleep_acq-20160531T2257_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00002/ses-1/sub-00002_ses-1_task-sleep_acq-20160531T2257.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00002/ses-1/sub-00002_ses-1_task-sleep_acq-20160531T2257_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00002/ses-1/sub-00002_ses-1_task-sleep_acq-20160531T2257_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00002/ses-1/sub-00002_ses-1_task-sleep_acq-20160531T2257_eeg.vmrk",
+        "t1": "sub-00002/ses-0/anat/sub-00002_ses-0_acq-mprage_T1w.nii.gz",
+        "t2": "sub-00002/ses-0/anat/sub-00002_ses-0_acq-t2_T2w.nii.gz"
+      },
+      "exclusion": "ValueError"
+    },
+    {
+      "k": "M",
+      "sub": "00002",
+      "t": "20160531T2330",
+      "ses": 1,
+      "missing": [
+        "dat",
+        "vhdr",
+        "vmrk"
+      ]
+    },
+    {
+      "k": "N",
+      "sub": "00040",
+      "t": "20160816T2255",
+      "ses": 1,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160816T2255.txt",
+        "size": 329,
+        "sha": "8c36172f2b65d8b8c4a74d0216d60233f195ae2dc0a7abe042ceab8b974d6d17"
+      },
+      "size": 528658396,
+      "paths": {
+        "image": "sub-00040/ses-1/func-complex/sub-00040_ses-1_task-sleep_acq-20160816T2255_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160816T2255.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160816T2255_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160816T2255_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160816T2255_eeg.vmrk",
+        "t1": "sub-00040/ses-0/anat/sub-00040_ses-0_acq-t13dsag_T1w.nii.gz",
+        "t2": "sub-00040/ses-0/anat/sub-00040_ses-0_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 202,
+      "eligible": 0,
+      "pairs": 0
+    },
+    {
+      "k": "N",
+      "sub": "00040",
+      "t": "20160816T2312",
+      "ses": 1,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160816T2312.txt",
+        "size": 1241,
+        "sha": "cbc87905ea1ce4b215108de6b5c14b4cf2beea8dd5cc2ccdb826a1a3fd207148"
+      },
+      "size": 2562162613,
+      "paths": {
+        "image": "sub-00040/ses-1/func-complex/sub-00040_ses-1_task-sleep_acq-20160816T2312_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160816T2312.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160816T2312_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160816T2312_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160816T2312_eeg.vmrk",
+        "t1": "sub-00040/ses-0/anat/sub-00040_ses-0_acq-t13dsag_T1w.nii.gz",
+        "t2": "sub-00040/ses-0/anat/sub-00040_ses-0_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 979,
+      "eligible": 0,
+      "pairs": 0
+    },
+    {
+      "k": "N",
+      "sub": "00040",
+      "t": "20160817T0020",
+      "ses": 1,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0020.txt",
+        "size": 329,
+        "sha": "070be659de077233339b39c5ed010d0d85ec8097a6d2e47c8937a40531a6ca70"
+      },
+      "size": 392592681,
+      "paths": {
+        "image": "sub-00040/ses-1/func-complex/sub-00040_ses-1_task-sleep_acq-20160817T0020_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0020.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0020_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0020_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0020_eeg.vmrk",
+        "t1": "sub-00040/ses-0/anat/sub-00040_ses-0_acq-t13dsag_T1w.nii.gz",
+        "t2": "sub-00040/ses-0/anat/sub-00040_ses-0_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 150,
+      "eligible": 0,
+      "pairs": 0
+    },
+    {
+      "k": "N",
+      "sub": "00040",
+      "t": "20160817T0205",
+      "ses": 1,
+      "missing": [
+        "dat",
+        "vhdr",
+        "vmrk"
+      ]
+    },
+    {
+      "k": "N",
+      "sub": "00040",
+      "t": "20160817T0324",
+      "ses": 1,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0324.txt",
+        "size": 533,
+        "sha": "62c2711f09bcce1954a239e0c9d7df33fecc75585253dccfff21d04f90ece001"
+      },
+      "size": 897590389,
+      "paths": {
+        "image": "sub-00040/ses-1/func-complex/sub-00040_ses-1_task-sleep_acq-20160817T0324_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0324.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0324_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0324_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0324_eeg.vmrk",
+        "t1": "sub-00040/ses-0/anat/sub-00040_ses-0_acq-t13dsag_T1w.nii.gz",
+        "t2": "sub-00040/ses-0/anat/sub-00040_ses-0_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 343,
+      "eligible": 48,
+      "pairs": 46
+    },
+    {
+      "k": "N",
+      "sub": "00040",
+      "t": "20160817T0347",
+      "ses": 1,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0347.txt",
+        "size": 689,
+        "sha": "df89acd1754d087a4cf2ed18a9fa33ace58b43c1a5057ec0bce32daee6731bd1"
+      },
+      "size": 1271837454,
+      "paths": {
+        "image": "sub-00040/ses-1/func-complex/sub-00040_ses-1_task-sleep_acq-20160817T0347_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0347.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0347_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0347_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0347_eeg.vmrk",
+        "t1": "sub-00040/ses-0/anat/sub-00040_ses-0_acq-t13dsag_T1w.nii.gz",
+        "t2": "sub-00040/ses-0/anat/sub-00040_ses-0_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 486,
+      "eligible": 344,
+      "pairs": 338
+    },
+    {
+      "k": "N",
+      "sub": "00040",
+      "t": "20160817T0416",
+      "ses": 1,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0416.txt",
+        "size": 617,
+        "sha": "009beecc645093dc9dde5cf28c267fec544f03419e99cc4849556abd86e46cd8"
+      },
+      "size": 1214221393,
+      "paths": {
+        "image": "sub-00040/ses-1/func-complex/sub-00040_ses-1_task-sleep_acq-20160817T0416_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0416.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0416_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0416_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0416_eeg.vmrk",
+        "t1": "sub-00040/ses-0/anat/sub-00040_ses-0_acq-t13dsag_T1w.nii.gz",
+        "t2": "sub-00040/ses-0/anat/sub-00040_ses-0_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 464,
+      "eligible": 184,
+      "pairs": 178
+    },
+    {
+      "k": "N",
+      "sub": "00040",
+      "t": "20160817T0445",
+      "ses": 1,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0445.txt",
+        "size": 389,
+        "sha": "291b7088dc13b3470939e476b2eefd3e8cdf740a371cfd192ee774d72db79886"
+      },
+      "size": 711822398,
+      "paths": {
+        "image": "sub-00040/ses-1/func-complex/sub-00040_ses-1_task-sleep_acq-20160817T0445_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0445.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0445_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0445_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0445_eeg.vmrk",
+        "t1": "sub-00040/ses-0/anat/sub-00040_ses-0_acq-t13dsag_T1w.nii.gz",
+        "t2": "sub-00040/ses-0/anat/sub-00040_ses-0_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 272,
+      "eligible": 0,
+      "pairs": 0
+    },
+    {
+      "k": "N",
+      "sub": "00040",
+      "t": "20160817T0520",
+      "ses": 1,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0520.txt",
+        "size": 2405,
+        "sha": "5841fc80be59af5fadeac04f3decfc03a8f6e0e4c744b2a6b9ca55190d66200b"
+      },
+      "size": 5004991194,
+      "paths": {
+        "image": "sub-00040/ses-1/func-complex/sub-00040_ses-1_task-sleep_acq-20160817T0520_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0520.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0520_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0520_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0520_eeg.vmrk",
+        "t1": "sub-00040/ses-0/anat/sub-00040_ses-0_acq-t13dsag_T1w.nii.gz",
+        "t2": "sub-00040/ses-0/anat/sub-00040_ses-0_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 1912,
+      "eligible": 68,
+      "pairs": 66
+    },
+    {
+      "k": "O",
+      "sub": "00067",
+      "t": "20161011T2255",
+      "ses": 1,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2255.txt",
+        "size": 413,
+        "sha": "dec6b9f110d889f7e62381beda9638d179122a499972672efe7d25221da359e6"
+      },
+      "size": 745766683,
+      "paths": {
+        "image": "sub-00067/ses-1/func-complex/sub-00067_ses-1_task-sleep_acq-20161011T2255_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2255.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2255_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2255_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2255_eeg.vmrk",
+        "t1": "sub-00067/ses-0/anat/sub-00067_ses-0_acq-t13dsag_T1w.nii.gz",
+        "t2": "sub-00067/ses-0/anat/sub-00067_ses-0_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 285,
+      "eligible": 0,
+      "pairs": 0
+    },
+    {
+      "k": "O",
+      "sub": "00067",
+      "t": "20161011T2312",
+      "ses": 1,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2312.txt",
+        "size": 365,
+        "sha": "279f8faa5399c6e53b0c5f507ad9d1df28d61c2c208b7d6b61bea118e0314dd0"
+      },
+      "size": 638436667,
+      "paths": {
+        "image": "sub-00067/ses-1/func-complex/sub-00067_ses-1_task-sleep_acq-20161011T2312_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2312.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2312_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2312_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2312_eeg.vmrk",
+        "t1": "sub-00067/ses-0/anat/sub-00067_ses-0_acq-t13dsag_T1w.nii.gz",
+        "t2": "sub-00067/ses-0/anat/sub-00067_ses-0_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 244,
+      "eligible": 0,
+      "pairs": 0
+    },
+    {
+      "k": "O",
+      "sub": "00067",
+      "t": "20161011T2340",
+      "ses": 1,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2340.txt",
+        "size": 629,
+        "sha": "f582f01c99c526df31e67237beb30f1fae6ad357439a37fd05622b722f0b4239"
+      },
+      "size": 1051961387,
+      "paths": {
+        "image": "sub-00067/ses-1/func-complex/sub-00067_ses-1_task-sleep_acq-20161011T2340_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2340.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2340_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2340_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2340_eeg.vmrk",
+        "t1": "sub-00067/ses-0/anat/sub-00067_ses-0_acq-t13dsag_T1w.nii.gz",
+        "t2": "sub-00067/ses-0/anat/sub-00067_ses-0_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 402,
+      "eligible": 237,
+      "pairs": 234
+    },
+    {
+      "k": "O",
+      "sub": "00067",
+      "t": "20161012T0010",
+      "ses": 1,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161012T0010.txt",
+        "size": 221,
+        "sha": "3dcad469553d4076a19389553faa527c2977710ca188819d7cf2dea7702fc472"
+      },
+      "size": 329702906,
+      "paths": {
+        "image": "sub-00067/ses-1/func-complex/sub-00067_ses-1_task-sleep_acq-20161012T0010_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161012T0010.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161012T0010_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161012T0010_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161012T0010_eeg.vmrk",
+        "t1": "sub-00067/ses-0/anat/sub-00067_ses-0_acq-t13dsag_T1w.nii.gz",
+        "t2": "sub-00067/ses-0/anat/sub-00067_ses-0_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 126,
+      "eligible": 0,
+      "pairs": 0
+    },
+    {
+      "k": "O",
+      "sub": "00067",
+      "t": "20161012T0025",
+      "ses": 1,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161012T0025.txt",
+        "size": 3277,
+        "sha": "b7f28e7cba15847980bd221018d10cddbc27345910eac2aec37d4e5491d196b1"
+      },
+      "size": 7047260152,
+      "paths": {
+        "image": "sub-00067/ses-1/func-complex/sub-00067_ses-1_task-sleep_acq-20161012T0025_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161012T0025.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161012T0025_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161012T0025_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161012T0025_eeg.vmrk",
+        "t1": "sub-00067/ses-0/anat/sub-00067_ses-0_acq-t13dsag_T1w.nii.gz",
+        "t2": "sub-00067/ses-0/anat/sub-00067_ses-0_acq-t2_T2w.nii.gz"
+      },
+      "exclusion": "ValueError"
+    },
+    {
+      "k": "O",
+      "sub": "00067",
+      "t": "20161012T0311",
+      "ses": 1,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161012T0311.txt",
+        "size": 677,
+        "sha": "028c2b508737e196b51504358e4ec690d4ca79cd0059f292195618c77e16c59a"
+      },
+      "size": 1245594898,
+      "paths": {
+        "image": "sub-00067/ses-1/func-complex/sub-00067_ses-1_task-sleep_acq-20161012T0311_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161012T0311.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161012T0311_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161012T0311_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161012T0311_eeg.vmrk",
+        "t1": "sub-00067/ses-0/anat/sub-00067_ses-0_acq-t13dsag_T1w.nii.gz",
+        "t2": "sub-00067/ses-0/anat/sub-00067_ses-0_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 476,
+      "eligible": 39,
+      "pairs": 38
+    },
+    {
+      "k": "O",
+      "sub": "00067",
+      "t": "20161012T0342",
+      "ses": 1,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161012T0342.txt",
+        "size": 1637,
+        "sha": "1931c3d648cdc2b7c98b195e6960d3089eb61d561055f20b871c236b001cd5f1"
+      },
+      "size": 3440804026,
+      "paths": {
+        "image": "sub-00067/ses-1/func-complex/sub-00067_ses-1_task-sleep_acq-20161012T0342_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161012T0342.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161012T0342_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161012T0342_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161012T0342_eeg.vmrk",
+        "t1": "sub-00067/ses-0/anat/sub-00067_ses-0_acq-t13dsag_T1w.nii.gz",
+        "t2": "sub-00067/ses-0/anat/sub-00067_ses-0_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 1315,
+      "eligible": 244,
+      "pairs": 238
+    },
+    {
+      "k": "P",
+      "sub": "00086",
+      "t": "20170207T2335",
+      "ses": 1,
+      "missing": [
+        "image"
+      ]
+    },
+    {
+      "k": "P",
+      "sub": "00086",
+      "t": "20170207T2350",
+      "ses": 1,
+      "missing": [
+        "image"
+      ]
+    },
+    {
+      "k": "P",
+      "sub": "00086",
+      "t": "20170208T0010",
+      "ses": 1,
+      "missing": [
+        "image"
+      ]
+    },
+    {
+      "k": "P",
+      "sub": "00086",
+      "t": "20170208T0035",
+      "ses": 1,
+      "missing": [
+        "image"
+      ]
+    },
+    {
+      "k": "P",
+      "sub": "00086",
+      "t": "20170208T0154",
+      "ses": 1,
+      "missing": [
+        "image"
+      ]
+    },
+    {
+      "k": "P",
+      "sub": "00086",
+      "t": "20170208T0230",
+      "ses": 1,
+      "missing": [
+        "image"
+      ]
+    },
+    {
+      "k": "P",
+      "sub": "00086",
+      "t": "20170208T0355",
+      "ses": 1,
+      "missing": [
+        "image"
+      ]
+    },
+    {
+      "k": "P",
+      "sub": "00086",
+      "t": "20170208T0618",
+      "ses": 1,
+      "missing": [
+        "image"
+      ]
+    },
+    {
+      "k": "P",
+      "sub": "00086",
+      "t": "20170208T2238",
+      "ses": 2,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2238.txt",
+        "size": 425,
+        "sha": "907150a36b5e0b2d83bf24736b2f02ce04d9070f0bf57199a7b069358b093f17"
+      },
+      "size": 719521614,
+      "paths": {
+        "image": "sub-00086/ses-2/func-complex/sub-00086_ses-2_task-sleep_acq-20170208T2238_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2238.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2238_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2238_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2238_eeg.vmrk",
+        "t1": "sub-00086/ses-2/anat/sub-00086_ses-2_acq-mprage_T1w.nii.gz",
+        "t2": "sub-00086/ses-2/anat/sub-00086_ses-2_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 275,
+      "eligible": 228,
+      "pairs": 226
+    },
+    {
+      "k": "P",
+      "sub": "00086",
+      "t": "20170208T2305",
+      "ses": 2,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2305.txt",
+        "size": 373,
+        "sha": "dfdaa3371e2d226d3a532daaab60c5b412d5ba174dc8c4d629d0cf54cf789f45"
+      },
+      "size": 714213004,
+      "paths": {
+        "image": "sub-00086/ses-2/func-complex/sub-00086_ses-2_task-sleep_acq-20170208T2305_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2305.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2305_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2305_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2305_eeg.vmrk",
+        "t1": "sub-00086/ses-2/anat/sub-00086_ses-2_acq-mprage_T1w.nii.gz",
+        "t2": "sub-00086/ses-2/anat/sub-00086_ses-2_acq-t2_T2w.nii.gz"
+      },
+      "exclusion": "ValueError"
+    },
+    {
+      "k": "P",
+      "sub": "00086",
+      "t": "20170208T2324",
+      "ses": 2,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2324.txt",
+        "size": 461,
+        "sha": "f316e31ec87c882e2b26f076db60101b9155e98b7bc07ac38973612c95d61794"
+      },
+      "size": 889472075,
+      "paths": {
+        "image": "sub-00086/ses-2/func-complex/sub-00086_ses-2_task-sleep_acq-20170208T2324_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2324.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2324_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2324_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2324_eeg.vmrk",
+        "t1": "sub-00086/ses-2/anat/sub-00086_ses-2_acq-mprage_T1w.nii.gz",
+        "t2": "sub-00086/ses-2/anat/sub-00086_ses-2_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 340,
+      "eligible": 299,
+      "pairs": 298
+    },
+    {
+      "k": "P",
+      "sub": "00086",
+      "t": "20170208T2347",
+      "ses": 2,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2347.txt",
+        "size": 245,
+        "sha": "46d24daaa5d2f4924c78abb5330df55b317f507b916cabfbc13daced3922c355"
+      },
+      "size": 436886744,
+      "paths": {
+        "image": "sub-00086/ses-2/func-complex/sub-00086_ses-2_task-sleep_acq-20170208T2347_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2347.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2347_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2347_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2347_eeg.vmrk",
+        "t1": "sub-00086/ses-2/anat/sub-00086_ses-2_acq-mprage_T1w.nii.gz",
+        "t2": "sub-00086/ses-2/anat/sub-00086_ses-2_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 167,
+      "eligible": 139,
+      "pairs": 138
+    },
+    {
+      "k": "P",
+      "sub": "00086",
+      "t": "20170209T0000",
+      "ses": 2,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0000.txt",
+        "size": 449,
+        "sha": "bbdff59a2072e312dbf203e962cb76fb075fc5215892e027c84d9b82cfbfd953"
+      },
+      "size": 834536012,
+      "paths": {
+        "image": "sub-00086/ses-2/func-complex/sub-00086_ses-2_task-sleep_acq-20170209T0000_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0000.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0000_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0000_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0000_eeg.vmrk",
+        "t1": "sub-00086/ses-2/anat/sub-00086_ses-2_acq-mprage_T1w.nii.gz",
+        "t2": "sub-00086/ses-2/anat/sub-00086_ses-2_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 319,
+      "eligible": 299,
+      "pairs": 298
+    },
+    {
+      "k": "P",
+      "sub": "00086",
+      "t": "20170209T0022",
+      "ses": 2,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0022.txt",
+        "size": 581,
+        "sha": "0fba0f916b3982e35dba740e254cf37c7e37f31dafc456728ad6ed50d886626f"
+      },
+      "size": 1090744761,
+      "paths": {
+        "image": "sub-00086/ses-2/func-complex/sub-00086_ses-2_task-sleep_acq-20170209T0022_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0022.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0022_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0022_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0022_eeg.vmrk",
+        "t1": "sub-00086/ses-2/anat/sub-00086_ses-2_acq-mprage_T1w.nii.gz",
+        "t2": "sub-00086/ses-2/anat/sub-00086_ses-2_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 417,
+      "eligible": 369,
+      "pairs": 368
+    },
+    {
+      "k": "P",
+      "sub": "00086",
+      "t": "20170209T0053",
+      "ses": 2,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0053.txt",
+        "size": 2813,
+        "sha": "9c179f57e92cae25481ced9bfe0757dcac86a3ce708ebe1d0b4994e8c860741f"
+      },
+      "size": 5888309083,
+      "paths": {
+        "image": "sub-00086/ses-2/func-complex/sub-00086_ses-2_task-sleep_acq-20170209T0053_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0053.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0053_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0053_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0053_eeg.vmrk",
+        "t1": "sub-00086/ses-2/anat/sub-00086_ses-2_acq-mprage_T1w.nii.gz",
+        "t2": "sub-00086/ses-2/anat/sub-00086_ses-2_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 2251,
+      "eligible": 1616,
+      "pairs": 1602
+    },
+    {
+      "k": "P",
+      "sub": "00086",
+      "t": "20170209T0309",
+      "ses": 2,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0309.txt",
+        "size": 1325,
+        "sha": "f0f12b8094c7e7b1cbeb915fefa891de1b6b08d8fc3e6935efa1778963360d24"
+      },
+      "size": 2658741305,
+      "paths": {
+        "image": "sub-00086/ses-2/func-complex/sub-00086_ses-2_task-sleep_acq-20170209T0309_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0309.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0309_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0309_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0309_eeg.vmrk",
+        "t1": "sub-00086/ses-2/anat/sub-00086_ses-2_acq-mprage_T1w.nii.gz",
+        "t2": "sub-00086/ses-2/anat/sub-00086_ses-2_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 1016,
+      "eligible": 718,
+      "pairs": 716
+    },
+    {
+      "k": "P",
+      "sub": "00086",
+      "t": "20170209T0405",
+      "ses": 2,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0405.txt",
+        "size": 4157,
+        "sha": "6d3b7604f26b5493a474f05195db2255bc887ec5b02c93717f8286f7e1138f1d"
+      },
+      "size": 8900410046,
+      "paths": {
+        "image": "sub-00086/ses-2/func-complex/sub-00086_ses-2_task-sleep_acq-20170209T0405_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0405.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0405_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0405_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0405_eeg.vmrk",
+        "t1": "sub-00086/ses-2/anat/sub-00086_ses-2_acq-mprage_T1w.nii.gz",
+        "t2": "sub-00086/ses-2/anat/sub-00086_ses-2_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 3402,
+      "eligible": 861,
+      "pairs": 852
+    }
+  ],
+  "chosen": {
+    "N": {
+      "k": "N",
+      "sub": "00040",
+      "t": "20160817T0416",
+      "ses": 1,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0416.txt",
+        "size": 617,
+        "sha": "009beecc645093dc9dde5cf28c267fec544f03419e99cc4849556abd86e46cd8"
+      },
+      "size": 1214221393,
+      "paths": {
+        "image": "sub-00040/ses-1/func-complex/sub-00040_ses-1_task-sleep_acq-20160817T0416_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0416.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0416_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0416_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0416_eeg.vmrk",
+        "t1": "sub-00040/ses-0/anat/sub-00040_ses-0_acq-t13dsag_T1w.nii.gz",
+        "t2": "sub-00040/ses-0/anat/sub-00040_ses-0_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 464,
+      "eligible": 184,
+      "pairs": 178,
+      "sources": {
+        "image": {
+          "path": "sub-00040/ses-1/func-complex/sub-00040_ses-1_task-sleep_acq-20160817T0416_bold.nii.gz",
+          "size": 1214221393,
+          "sha": "017679ced895b8daa8e9612e7e94c0dcdfeba99bc34bcbe27a059d310f8a9cfe"
+        },
+        "stage": {
+          "path": "derivatives/sleep_scoring_mr/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0416.txt",
+          "size": 617,
+          "sha": "009beecc645093dc9dde5cf28c267fec544f03419e99cc4849556abd86e46cd8"
+        },
+        "dat": {
+          "path": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0416_eeg.dat",
+          "size": 96704400,
+          "sha": "4ed339d771deba2b1f35b8542cf7da81c08ffa204902ba7494714aee3ab1add1"
+        },
+        "vhdr": {
+          "path": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0416_eeg.vhdr",
+          "size": 3929,
+          "sha": "ad8a8ca410d175f84e04e50682bce5ca164e03082c9b18dea3060064b40dfc4a"
+        },
+        "vmrk": {
+          "path": "derivatives/eeg_gac_cbc/sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0416_eeg.vmrk",
+          "size": 241808,
+          "sha": "dea02d6aa202b16c01f03569c3280144fce264eee7eee146c620a3a5d123748e"
+        },
+        "t1": {
+          "path": "sub-00040/ses-0/anat/sub-00040_ses-0_acq-t13dsag_T1w.nii.gz",
+          "size": 9059885,
+          "sha": "a1292ca7ff648dfe64268cc26da4c66d81559c038163da07ffce38218c4f2ca7"
+        },
+        "t2": {
+          "path": "sub-00040/ses-0/anat/sub-00040_ses-0_acq-t2_T2w.nii.gz",
+          "size": 4245689,
+          "sha": "de4ca10bb73e2d35ce31ba417a8632b5e59c64aaf0602b967f58ed9f4e6f9a31"
+        }
+      }
+    },
+    "O": {
+      "k": "O",
+      "sub": "00067",
+      "t": "20161011T2340",
+      "ses": 1,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2340.txt",
+        "size": 629,
+        "sha": "f582f01c99c526df31e67237beb30f1fae6ad357439a37fd05622b722f0b4239"
+      },
+      "size": 1051961387,
+      "paths": {
+        "image": "sub-00067/ses-1/func-complex/sub-00067_ses-1_task-sleep_acq-20161011T2340_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2340.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2340_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2340_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2340_eeg.vmrk",
+        "t1": "sub-00067/ses-0/anat/sub-00067_ses-0_acq-t13dsag_T1w.nii.gz",
+        "t2": "sub-00067/ses-0/anat/sub-00067_ses-0_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 402,
+      "eligible": 237,
+      "pairs": 234,
+      "sources": {
+        "image": {
+          "path": "sub-00067/ses-1/func-complex/sub-00067_ses-1_task-sleep_acq-20161011T2340_bold.nii.gz",
+          "size": 1051961387,
+          "sha": "3a74e60238adf4944e1682d385ec0ac9e2bde0567c94e751394b14639774959f"
+        },
+        "stage": {
+          "path": "derivatives/sleep_scoring_mr/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2340.txt",
+          "size": 629,
+          "sha": "f582f01c99c526df31e67237beb30f1fae6ad357439a37fd05622b722f0b4239"
+        },
+        "dat": {
+          "path": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2340_eeg.dat",
+          "size": 99255000,
+          "sha": "5361fb8d72e541c6578f0e9dcb60612f0a3a4b97777c016dd363c9b51a66f384"
+        },
+        "vhdr": {
+          "path": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2340_eeg.vhdr",
+          "size": 3934,
+          "sha": "e89fa140216d6733bf648151e49172c8986a8fee564785f94e26dde17b7d502a"
+        },
+        "vmrk": {
+          "path": "derivatives/eeg_gac_cbc/sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2340_eeg.vmrk",
+          "size": 204605,
+          "sha": "a620b2e12117342e8b94556142b9830013d36265c689145b65224677132ff0b3"
+        },
+        "t1": {
+          "path": "sub-00067/ses-0/anat/sub-00067_ses-0_acq-t13dsag_T1w.nii.gz",
+          "size": 9509354,
+          "sha": "97bd4dad6b8f736d4b28dc370b17b57783725043e1fb60deff03c243fc9e8971"
+        },
+        "t2": {
+          "path": "sub-00067/ses-0/anat/sub-00067_ses-0_acq-t2_T2w.nii.gz",
+          "size": 5261041,
+          "sha": "6fd147807d5f788a4632e3d11b9752f17f2ba92a2b7567c9073deabeee133df7"
+        }
+      }
+    },
+    "P": {
+      "k": "P",
+      "sub": "00086",
+      "t": "20170208T2347",
+      "ses": 2,
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2347.txt",
+        "size": 245,
+        "sha": "46d24daaa5d2f4924c78abb5330df55b317f507b916cabfbc13daced3922c355"
+      },
+      "size": 436886744,
+      "paths": {
+        "image": "sub-00086/ses-2/func-complex/sub-00086_ses-2_task-sleep_acq-20170208T2347_bold.nii.gz",
+        "stage": "derivatives/sleep_scoring_mr/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2347.txt",
+        "dat": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2347_eeg.dat",
+        "vhdr": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2347_eeg.vhdr",
+        "vmrk": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2347_eeg.vmrk",
+        "t1": "sub-00086/ses-2/anat/sub-00086_ses-2_acq-mprage_T1w.nii.gz",
+        "t2": "sub-00086/ses-2/anat/sub-00086_ses-2_acq-t2_T2w.nii.gz"
+      },
+      "volumes": 167,
+      "eligible": 139,
+      "pairs": 138,
+      "sources": {
+        "image": {
+          "path": "sub-00086/ses-2/func-complex/sub-00086_ses-2_task-sleep_acq-20170208T2347_bold.nii.gz",
+          "size": 436886744,
+          "sha": "dc166d501ae9da2dfb9d88ba191b8727664954ad36a262e8643278a5fa4de70c"
+        },
+        "stage": {
+          "path": "derivatives/sleep_scoring_mr/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2347.txt",
+          "size": 245,
+          "sha": "46d24daaa5d2f4924c78abb5330df55b317f507b916cabfbc13daced3922c355"
+        },
+        "dat": {
+          "path": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2347_eeg.dat",
+          "size": 35232600,
+          "sha": "cc7f41bb8e1b06750b1fab33d9a145b0a72b18dbce10a4ed6972af6b6a541935"
+        },
+        "vhdr": {
+          "path": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2347_eeg.vhdr",
+          "size": 3934,
+          "sha": "b6edd4f9b3995cbb6a3673dc329b2f649a423589a1a2fccd80e234d759cc2457"
+        },
+        "vmrk": {
+          "path": "derivatives/eeg_gac_cbc/sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2347_eeg.vmrk",
+          "size": 83506,
+          "sha": "34f7077085680a8acc8c770ddc7239dc06bcdaa7bed9da7d789d80072e2847c3"
+        },
+        "t1": {
+          "path": "sub-00086/ses-2/anat/sub-00086_ses-2_acq-mprage_T1w.nii.gz",
+          "size": 9490332,
+          "sha": "98963ad6e2ae4931dd14b0f1f2bc37c268e53a4fb070c87c2499810c21c55029"
+        },
+        "t2": {
+          "path": "sub-00086/ses-2/anat/sub-00086_ses-2_acq-t2_T2w.nii.gz",
+          "size": 6323445,
+          "sha": "d8e4a7623f237620ba124e5942edd8616b290bada73625da4ced8be4139d8727"
+        }
+      }
+    }
+  }
+}

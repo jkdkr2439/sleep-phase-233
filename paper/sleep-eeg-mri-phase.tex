@@ -1,0 +1,816 @@
+\documentclass{article}
+\usepackage[preprint,nonatbib]{neurips_2026}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,graphicx,booktabs,array}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={Kevin T.N},pdfcreator={Kevin T.N},pdftitle={What can MRI phase reveal about sleep?},pdfsubject={Separating EEG prediction, image reconstruction and physical source identification}}
+\title{What can MRI phase reveal about sleep?\\[3pt]\normalfont\normalsize\itshape Separating EEG prediction, image reconstruction and physical source identification}
+\author{Kevin T.N}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+A slow electrical wave recorded at the scalp can coincide with a change in the angle of a magnetic resonance signal. How much does that coincidence tell us about the current that generated the wave? This study follows the question from the measurement of a single slice to predictions in people whose target phase had been withheld. It uses public, simultaneous electroencephalography (EEG) and complex magnetic resonance imaging (MRI) from one sleep study. Across six participants tested over two nights, a reference phase map from the same person improved reconstruction of phase increments from concurrent image magnitude. Mean squared error fell by 17.75\% and 12.30\% in the two transfer directions relative to zero change. An earlier phase-level endpoint failed. A conservation model also admitted multiple explanations for a prescribed spatial pattern under explicit assumptions about return flow and gradient encoding. In three further participants, a frozen motion model driven by EEG predicted the coefficient sign in all three but failed to outperform a constant coefficient. Concurrent magnitude reconstruction reduced voxel-level squared error by 27.21\%. Adding the motion model appeared to reduce coefficient error by 65.31\%. A constant offset achieved essentially the same reduction. The distinction between correcting mean bias and recovering individual differences is decisive for interpreting this result.
+\end{abstract}
+
+\section{Introduction}
+
+\label{s1}
+
+An EEG electrode and an MRI receiver observe different consequences of activity in the same body. Currents that contribute to a voltage at the scalp can also generate a magnetic field. A direct magnetic effect is therefore a reasonable hypothesis. The difficult step is inferring that route from the two readouts when other processes can affect both \cite{1,4}.
+
+\begin{figure}[!htb]\centering
+\includegraphics[width=\linewidth]{figures/vector/coefficients.pdf}
+\caption{Coefficients in the final three participants. The fixed motion rule assigns almost the same amplitude to three very different observations.}\label{fig:coefficients}\end{figure}
+
+\textbf{Scope.} Secondary analysis of OpenNeuro ds005127. The tests concern local measurement operators and conditional models. The physiological origin of the association remains unresolved.
+
+\paragraph{What the original analysis reports.}
+
+Anthropic's Claude Conjecture 233 \cite{1} compares measured phase with an EEG-derived prediction of a magnetic phase shift. The reported slope is a fraction of the predicted shift. Its development estimate was 0.56 in seven adults and its held-out estimate was 0.48 in three. After additional corrections, the estimate for all ten was 0.67 with standard error 0.15. A separate analysis across fifteen sleepers reported 0.59, falling to 0.01 with physiologically matched EEG replacement.
+
+The original authors discuss movement, fluid flow and spatial ambiguity. In particular, a smooth alternative map left an estimated contribution of 0.10 with standard error 0.11 for the frontal source in one held-out analysis. The question here concerns the information needed to distinguish routes that share a measured projection.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Four quantities used to describe agreement.}
+\label{t1}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.23\linewidth-3.3pt\relax}@{\hspace{7pt}}>{\raggedright\arraybackslash}p{\dimexpr 0.38\linewidth-5.4pt\relax}@{\hspace{7pt}}>{\raggedright\arraybackslash}p{\dimexpr 0.39\linewidth-5.54pt\relax}@{}}
+\toprule
+\textbf{Quantity} & \textbf{What is compared} & \textbf{Meaning of one} \\
+\midrule
+Source slope \cite{1} & Phase against predicted field effect & Predicted scale recovered \\
+Correlation r & Standardized local contrasts & Perfect positive linear relation \\
+Coefficient $\beta$ & Phase increment on a unit RMS axis & One response unit per axis unit \\
+Skill S & Squared loss against a baseline & Zero prediction error \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{How to read the argument.}
+
+Sections~\ref{s2}--\ref{s5} trace the measurement through time and angle conventions. Sections~\ref{s6}--\ref{s11} follow a mechanical alternative from an ideal model to a cross-night test. Sections~\ref{s12}--\ref{s15} examine its physical feasibility. Sections~\ref{s16}--\ref{s20} describe the prediction locks, the held-out results and the sources of improvement.
+
+A slope of 0.67 and a reduction in squared error of 27.21\% cannot be subtracted. They have different numerators, denominators, response definitions and samples.
+
+\section{Physical and biological basis of the measurement}
+
+\subsection{From tissue to two instruments}\label{s2}
+
+\paragraph{Biology gives the signals a shared context.}
+
+EEG records differences in electrical potential. The orientation, timing and spatial arrangement of current sources affect what reaches a scalp electrode \cite{4}. Averaging frontal electrodes emphasizes a common slow component but cannot determine a unique three-dimensional current distribution. During sleep, electrical, hemodynamic and cerebrospinal fluid fluctuations can be coupled \cite{5}. Coupling makes these processes worth testing together. It does not supply a common delay or a velocity for a particular frontal voxel.
+
+\begin{figure}[!htb]\centering
+\includegraphics[width=\linewidth]{figures/vector/routes.pdf}
+\caption{Candidate paths from tissue to the recorded channels. Arrows express possible dependencies. The analysis observes the two endpoints and tests selected paths.}\label{fig:routes}\end{figure}
+
+\paragraph{Chemistry determines what can contribute to an echo.}
+
+Hydrogen nuclei in water-rich environments contribute to the received MRI signal. Molecular interactions affect longitudinal recovery and transverse coherence. Tissue composition, local magnetic susceptibility and exchange can affect frequency and phase \cite{6,7}. Experiments on tissue samples establish that exchange can contribute to frequency contrast \cite{7}. They supply no estimate of a sleep-locked exchange effect in these recordings.
+
+A voxel contains a weighted complex sum. If two components have equal amplitude and opposite small angles, their imaginary parts cancel while the magnitude changes only to second order. Changing the weights changes the angle of that same mixture. This is why a bright region in an anatomical image can guide a model without specifying the fraction of moving fluid in a functional image.
+
+The biological premise selects possible drivers. The chemistry motivates a mixture of signals. Only a measurement model connects either premise to a number in the experiment.
+
+\subsection{How a field and a velocity enter phase}\label{s3}
+
+Represent a nonzero voxel by a complex number Z. Its length M is the magnitude, often displayed as brightness. Its direction is phase $\phi$, defined modulo a full turn. In a simplified rotating frame, a local field offset contributes phase through its time integral. For constant offset during the echo time TE, the integral reduces to a product \cite{6,8}.
+
+\begin{equation}
+Z=M e^{i\phi},\qquad \phi_B=\gamma\int_0^{TE}\delta B_z(t)\,dt \simeq \gamma\,TE\,\delta B_z
+\end{equation}
+
+A gradient G along the slice axis adds a field proportional to position. Substitute the constant-velocity approximation z(t) = $z_0$ + vt. The contribution splits into a position term and a velocity term. A balanced pair with zero net area removes the first in this idealization.
+
+\begin{equation}
+\phi_G=\gamma(z_0 M_0+vM_1),\qquad M_k=\int t^kG(t)\,dt
+\end{equation}
+
+\paragraph{A unit check that matters for interpretation.}
+
+Use $\gamma$ = 2$\pi$ $\times$ 42.58 million radians per second per tesla. For the illustrative pair of 2 ms lobes, amplitude 10 mT/m and center separation 8 ms, the absolute first moment is 1.6 $\times$ 10$^{-7}$ T s$^{2}$/m. At 1 mm/s this gives 0.0428 rad before mixture, spatial filtering and differencing. At TE = 36 ms the same single-component phase corresponds to an offset of about 4.44 nT. This is a conversion under an imposed waveform.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Inputs to the phase calculation and their evidential status.}
+\label{t2}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.31\linewidth-4.42pt\relax}@{\hspace{7pt}}>{\raggedright\arraybackslash}p{\dimexpr 0.39\linewidth-5.54pt\relax}@{\hspace{7pt}}>{\raggedright\arraybackslash}p{\dimexpr 0.3\linewidth-4.28pt\relax}@{}}
+\toprule
+\textbf{Input} & \textbf{Role in the calculation} & \textbf{Status} \\
+\midrule
+3 T, 36 ms echo, 3 s repetition & Acquisition context & Dataset protocol \cite{2,3} \\
+First moment and orientation & Velocity to phase & Assumed in the scenario \\
+Position and field stability & Linear expansion & Local approximation \\
+Compartments and weights & Complex addition & Estimated proxies \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Phase-contrast MRI deliberately changes gradient moments to encode velocity \cite{8}. Applying the equation to an ordinary functional acquisition requires its actual gradient history. Head motion can also change the field itself \cite{9}. Neither a magnitude-derived displacement nor a nominal velocity limit determines that history.
+
+\section{Timing and the representation of phase}
+
+\subsection{One volume contains many times}\label{s4}
+
+The input is OpenNeuro ds005127, release 2.0.3 \cite{2}. Participants slept in one scanner under the acquisition procedures described by Moehlman and colleagues \cite{3}. Each selected recording contains complex images, sleep staging and corrected EEG. The pilot used four people, later extended to six (A--F). G--L formed a new cross-night group. N--P formed the final three. The labels describe reuse within this study, irrespective of the participants used by \cite{1}.
+
+\paragraph{Step 1. Bind the electrical signal to the scanner clock.}
+
+Average F3, F4 and Fz at 250 Hz. Filter the continuous trace in both directions with a fourth-order Butterworth bandpass from 0.5 to 2 Hz. This offline operation uses later EEG samples. Match volume triggers separated by 750 samples, then use the interleaved order to locate each slice. A representative time at the nominal echo is an approximation to an acquisition interval.
+
+\begin{figure}[!htb]\centering
+\includegraphics[width=\linewidth]{figures/vector/clock.pdf}
+\caption{One measured example from participant A, volume index 37. The points are sampled EEG values. The horizontal guide is elapsed time, with no interpolation of the waveform.}\label{fig:clock}\end{figure}
+
+The trigger is EEG sample 90,685. A single marker at 36 ms assigns $-$3.767 $\mu$V to the entire volume. The nominal times for slices 13 and 12 instead give +0.627 and +7.108 $\mu$V. Adjacent spatial indices can be 1.5 seconds apart. Treating all slices as simultaneous changes the predictor before any physiology is inferred.
+
+\paragraph{Step 2. Preserve the sampling boundary.}
+
+Integrate the recorded fractions of each 30-second scoring epoch. Keep whole volumes in fully scored N2 or N3 sleep, allowing a boundary between two eligible epochs. Later transfer tests reserve the first 16 volumes for static information. For increments, require consecutiveness in original volume indices. Two retained samples separated by a waking interval never form a pair.
+
+The timing audit follows earlier work by Zahorodnii \cite{11}. An early local note incorrectly described slice duration as zero. The complex header gives approximately 60 ms but omits the slice axis. Companion magnitude images specify axis 3. The final analysis uses the documented interleaving convention. Trigger agreement leaves common acquisition delay unresolved.
+
+\subsection{A change in coordinates can change a sign}\label{s5}
+
+\paragraph{Step 3. Check what survives the choice of angle.}
+
+Take two phase readings of +179$^{\circ}$ and $-$179$^{\circ}$. Subtracting the written numbers gives $-$358$^{\circ}$. On a circle the short positive change is +2$^{\circ}$. Both descriptions refer to the same two complex observations. For a statistic that averages written differences, moving the cut where the scale wraps can change the fitted slope without changing a single measured sample.
+
+\begin{figure}[!htb]\centering
+\includegraphics[width=\linewidth]{figures/vector/circle.pdf}
+\caption{The same adjacent angles viewed on the circle and as written coordinates. At right, changing the branch cut in run E changes the sign of a local difference slope.}\label{fig:circle}\end{figure}
+
+In the six-run coordinate audit, the difference slope for E moved from +0.511 to $-$1.369 in units of 10$^{-3}$ rad per design unit after a $-$1$^{\circ}$ change of cut. The level slope stayed negative in that comparison. A subsequent +1$^{\circ}$ test also reversed the level slope, from $-$0.758 to +0.437. The direction of the perturbation matters.
+
+\paragraph{Step 4. Define an increment with an explicit invariance.}
+
+\begin{equation}
+U_t=Z_t/|Z_t|,\qquad d_t=\mathrm{Im}(U_{t+1}\overline{U_t})=\sin(\phi_{t+1}-\phi_t)
+\end{equation}
+
+Multiplying both samples at one voxel by the same unit complex number cancels in the product. Adding complete turns to either written angle also leaves d unchanged. A changing reference can survive. The sine compresses large changes and identifies some different angles. Its stability against a coordinate convention therefore comes at a cost.
+
+This audit concerns the response operators implemented here. The public summary of \cite{1} does not establish that its pipeline used the vulnerable subtraction. The sign change is evidence about our representation.
+
+\section{Testing alternative explanations}
+
+\subsection{What a timing control can rule out}\label{s6}
+
+\paragraph{Step 5. Test the simplest geometric contrast.}
+
+The pilot used right-minus-left anterior phase relative to a static reference, standardized within slice. In axial indices 12--37 the foreground threshold was 35\% of the central reference magnitude's 95th percentile. Relative to the foreground median center, samples had to lie more than 0.12 grid half-lengths anterior and 0.08 half-widths lateral. This mask can include nonbrain tissue. Across A--D, the signed correlations with frontal EEG were +0.0123, +0.0113, $-$0.0212 and $-$0.0497. In D the circular estimate was $-$0.0298. In A the magnitude correlation was larger in absolute value than the phase correlation. A timing prediction developed on A and B failed its two held-out shift-tail criteria in C and D (0.1207 and 0.0968 against 0.05).
+
+\paragraph{Step 6. Construct two sources with identical observations.}
+
+Consider opposite loadings at two locations. Let x be the standardized EEG trace, h a possible common disturbance, a and b signed loadings, u a phase scale and $\eta$ measurement noise. Define the following observation model.
+
+\begin{equation}
+Z_{\pm}=M_{\pm}\exp\{i[\,\pm u(ax+bh)+\eta_{\pm}\,]\}
+\end{equation}
+
+When h = x and the remaining inputs are fixed, replacing (a, b) by (a + c, b $-$ c) leaves both observations unchanged. Any deterministic statistic of those observations and x has the same value. The construction requires a disturbance with the same measured projection. A separate question is whether such a disturbance can arise in the scanner.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Paired simulations under the reduced observation model.}
+\label{t3}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.43\linewidth-6.1pt\relax}@{\hspace{7pt}}>{\raggedleft\arraybackslash}p{\dimexpr 0.3\linewidth-4.28pt\relax}@{\hspace{7pt}}>{\raggedleft\arraybackslash}p{\dimexpr 0.27\linewidth-3.86pt\relax}@{}}
+\toprule
+\textbf{Illustrative mechanism} & \textbf{Mean simulated slope} & \textbf{Joint passes / 300} \\
+\midrule
+Direct, shared disturbance, or mixture$^{1}$ & 0.6690 & 283 each \\
+Partially shared disturbance & 0.4007 & 267 \\
+Independent disturbance & $-$0.0013 & 1 \\
+Both terms off & $-$0.0010 & 1 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize $^{1}$ Three paired simulations used the same total loading of 0.67 by design. The gates required slope above 0.25, peak absolute slope at zero, absolute magnitude correlation below 0.10 and absolute swapped slope below 0.15. These are illustrative thresholds. Counts describe the chosen generator and cannot estimate an error rate for \cite{1}.
+\end{minipage}
+\end{table}
+
+\subsection{Can motion imitate a shared signal?}\label{s7}
+
+\paragraph{Step 7. Give the common disturbance a mechanism.}
+
+Consider an ideal wire loop in a uniform static field $B_0$. Its normal initially points along x and rotates about y by angle $\theta$. The magnetic flux is $-$$B_0$A sin $\theta$ for loop area A. Faraday induction produces a voltage proportional to angular speed. A point at horizontal coordinate x in the reference plane simultaneously moves along z. A balanced gradient pair can encode its speed into phase.
+
+\begin{equation}
+V=B_0 A\cos\theta\,\dot\theta,\qquad v_z=-x\cos\theta\,\dot\theta,\qquad \phi_G\simeq\gamma M_1v_z
+\end{equation}
+
+Set the direct neuronal term to zero. With 3 T, a loop area of 0.008 m$^{2}$, a sinusoidal 1 Hz rotation peaking at 0.5$^{\circ}$/s and points at $\pm$30 mm, the simulation gives 209.44 $\mu$V peak raw voltage and a signed phase contrast of $-$22.41 mrad at time zero. The maximum fractional magnitude loss in the uniform voxel calculation is only 3.63 $\times$ 10$^{-8}$. Turning off the gradient pair removes its phase contribution. Turning off motion removes both signals. Real electrodes and tissue need not approximate this ideal loop.
+
+\paragraph{Step 8. Match physiology and leave amplitude free.}
+
+Let s describe cardiac and respiratory phase. Suppose a disturbance w has a recurring mean and a variable part $\epsilon$ with conditional mean zero. Template correction may leave x = a$\epsilon$ in EEG, while MRI measures y = bw.
+
+\begin{equation}
+w=\mu(s)+\epsilon,\qquad \mathrm{Cov}(x,y)=ab\,\mathrm{E}[\mathrm{Var}(w\mid s)]
+\end{equation}
+
+Replace x by an independent draw at exactly the same s. Under conditional independence its expected covariance with y is zero. A perfectly recurring artifact would behave differently. The swap is informative about recurrence, but variable amplitude can disappear under the same control. Finite swaps do not guarantee conditional independence.
+
+The local clock audit checked both candidate physiological trigger channels. Only the analog stream matched the scanner markers. A linear alignment estimated on the first 40\% of pulses left a maximum absolute discrepancy below 0.957 ms over the remaining 1,580 pairs. The clocks can agree this closely and still share an offset relative to the underlying biological event.
+
+A real-data challenge followed. Peripheral pulse and respiratory measurements were used to drive a fixed mechanical prediction. It scored below the baseline in all six A--F runs. The construction alone cannot explain the observations.
+
+\subsection{Put the proposed motion inside anatomy}\label{s8}
+
+\paragraph{Step 9. Build a spatial constraint before testing it.}
+
+Rigidly register each T1- and T2-weighted structural volume to the mean magnitude of the first 16 functional volumes. Use six degrees of freedom, multiresolution mutual information and deliberate misalignments as checks. A rigid transform cannot correct spatially varying distortion. For D, the nearest available structural scan was from another session.
+
+Fluid-rich regions can have a different balance of T1 and T2 contrast from surrounding tissue \cite{6}. Normalize each image by a smoothed local reference. Subtract normalized T1 from normalized T2, map the interior 75th to 98th percentiles onto zero to one, clip and taper near the boundary. Call the resulting weight f. This choice imposes zeros that will matter in Section~\ref{s14}.
+
+\begin{equation}
+Z=e^{i\phi_{\rm rot}}\left[(1-f)e^{i\gamma M_1 v_{\rm t}}+f e^{i\gamma M_1 v_{\rm f}}\right]
+\end{equation}
+
+The mechanical scenario superposes closed four-edge loops in neighboring cells. Each loop contributes equal incoming and outgoing flux. Tissue and fluid velocities follow separate drivers derived from peripheral pulse and breathing. Unit-drive axial scales are 0.3 and 3 mm/s here. Later stress tests vary the permitted speeds. These are investigator choices. The weighted sum omits exchange dynamics, tissue elasticity and pressure-driven fluid mechanics.
+
+\paragraph{Step 10. Change what the model may learn.}
+
+\begin{table}[!htb]
+\centering\small
+\caption{Calibration and generalization on the local contrast.}
+\label{t4}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.4\linewidth-5.68pt\relax}@{\hspace{7pt}}>{\raggedleft\arraybackslash}p{\dimexpr 0.19\linewidth-2.74pt\relax}@{\hspace{7pt}}>{\raggedright\arraybackslash}p{\dimexpr 0.41\linewidth-5.82pt\relax}@{}}
+\toprule
+\textbf{Six people, A--F} & \textbf{Mean score} & \textbf{Information available} \\
+\midrule
+Rigid mechanical scenario & $-$5.00\% & Pulse and respiration \\
+Added tissue and fluid loops & $-$4.92\% & Also structural weights \\
+Within-person calibration & 57.28\% & Same run, blocked training \\
+Separate spatial tiles & 56.38\% & Opposite-tile magnitude \\
+Training on five other people & $-$0.58\% & Cross-person coefficients \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+These scores use a local contrast and mean baseline. Four temporal blocks and a gap of more than ten volumes separated training from testing. The calibrated model included image motion, physiology, derivatives and local magnitude features. Its success raised a narrower question. Could a spatial map from a different night carry useful information?
+
+\section{Reconstruction across nights}
+
+\subsection{Derive a prediction from a static map}\label{s9}
+
+\paragraph{Step 11. Linearize a small displacement.}
+
+Imagine a fixed patch of tissue translated by a small displacement d in image coordinates. A stationary voxel samples the reference at its old coordinate minus d. To first order, fractional magnitude change follows the negative normalized magnitude gradient. A locally smooth phase field obeys a similar Taylor expansion.
+
+\begin{equation}
+\frac{M_t-M_*}{M_*}\simeq-\frac{\nabla M_*}{M_*}\cdot d_t+c_t,\qquad \Delta\phi\simeq-\nabla\phi_*\cdot\Delta d
+\end{equation}
+
+Each side of an anterior slice is divided into alternating 4 $\times$ 4 tiles. Estimate three displacement coefficients and an intercept by regularized least squares on one tile set. Use the coefficients to predict phase on the other. Reverse the roles to cover the region. The intercept absorbs a uniform change. The ridge penalty per sample is 0.001 on the three displacement coefficients and 10$^{-9}$ on the intercept in the final operator.
+
+\begin{figure}[!htb]\centering
+\includegraphics[width=\linewidth]{figures/vector/tiles.pdf}
+\caption{Spatial separation for one side of a slice. Magnitude samples determine a common displacement estimate. Held-out spatial tiles receive a prediction using their static phase gradients.}\label{fig:tiles}\end{figure}
+
+\paragraph{Step 12. Keep the channels separate.}
+
+The magnitude reference uses frames 1--16. The phase gradient averages neighboring signed angular increments of the complex mean of frames 1--8. Subtract a plane on each retained slice. For cross-night transfer, a rigid transform estimated from magnitude maps the donor gradient into target coordinates. A single signed gain learned on the donor scales the prediction.
+
+Movement can change the field, local intensity can change without translation, and neighboring tiles can share reconstruction errors \cite{9}. The inferred d is an apparent displacement. The target's concurrent magnitude is essential. This procedure reconstructs one channel from another during the same acquisition.
+
+\subsection{A failed transfer changes the question}\label{s10}
+
+\paragraph{Step 13. Keep the failed endpoint visible.}
+
+In A--F, the average cross-night cosine between aligned phase-gradient maps was 0.9056 for matching people and 0.6663 for other donors. Each matching map ranked first within its row. Yet a gain trained on the donor night failed to transfer the phase level. Both directions produced negative average scores. A static resemblance need not predict dynamic changes.
+
+\begin{figure}[!htb]\centering
+\includegraphics[width=\linewidth]{figures/vector/endpoints.pdf}
+\caption{Same-person results in the exploratory six. The first row uses a centered level endpoint. The lower comparisons change the response. They are separate tests, not a progression in accuracy.}\label{fig:endpoints}\end{figure}
+
+\paragraph{Step 14. Separate two meanings of change.}
+
+Let a and b be the later and earlier angles relative to a common static reference. The difference of sine levels depends on the midpoint angle. The sine of the difference discards the common reference exactly.
+
+\begin{equation}
+\sin a-\sin b=2\cos\!\left(\frac{a+b}{2}\right)\sin\!\left(\frac{a-b}{2}\right)
+\end{equation}
+
+\begin{equation}
+\sin(a-b)=2\cos\!\left(\frac{a-b}{2}\right)\sin\!\left(\frac{a-b}{2}\right)
+\end{equation}
+
+For the same small step, the first expression can reverse sign near a different midpoint. Replacing it with the second changes the scientific target. On the six already examined people the latter yielded positive scores in all twelve directions. This observation was exploratory. It determined the endpoint for the next group before their phase was inspected.
+
+In cross-night comparisons, \textquotedblleft{}donor\textquotedblright{} denotes the source of the static map and gain. The destination still supplies its concurrent magnitude and reference geometry.
+
+\subsection{Repeat the cross-night test in new people}\label{s11}
+
+\paragraph{Step 15. Lock the target and the comparisons.}
+
+Select G--L without reusing any of A--F. Freeze the sine of adjacent phase differences, through-origin gain, zero baseline, registration and the masks shared by all donors for a target. Require positive mean matched skill, superiority to wrong donors and wrong maps at fixed gain, both margins positive after each omission, and superiority to a ten-row circular shift. Each direction must pass separately.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Cross-night reconstruction on six held-out participants (G--L).}
+\label{t5}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.57\linewidth-8.06pt\relax}@{\hspace{7pt}}>{\raggedleft\arraybackslash}p{\dimexpr 0.215\linewidth-3.09pt\relax}@{\hspace{7pt}}>{\raggedleft\arraybackslash}p{\dimexpr 0.215\linewidth-3.09pt\relax}@{}}
+\toprule
+\textbf{Mean skill in six people} & \textbf{Night 1 to 2} & \textbf{Night 2 to 1} \\
+\midrule
+Same map and gain donor as recipient & 17.75\% & 12.30\% \\
+Wrong donor for both & 10.17\% & 3.71\% \\
+Wrong map, correct gain & 10.05\% & 3.24\% \\
+Correct map, wrong gain & 19.34\% & 11.36\% \\
+Correct map, development group gain & 23.47\% & 12.51\% \\
+Ten-row time shift & $-$11.90\% & $-$18.33\% \\
+Reversed gain & $-$46.66\% & $-$47.11\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+All six conditions passed in both directions. Swapping the map cost 7.70 and 9.06 percentage points. Swapping only the gain sometimes helped. The matching assignment ranked fifth and first among 720 possibilities. These ranks describe dependent comparisons on the same six people.
+
+\paragraph{The exception that limits the conclusion.}
+
+Eleven of twelve matched scores were positive. For L, transferring from night 2 to night 1 scored $-$4.03\%. Even choosing a gain with knowledge of that target gave a ceiling of about +0.045\% for the same predictor. The spatial relationship itself was weak on that run. In the other direction a development-group gain raised skill from 10.96\% to 40.93\%.
+
+The night 2 sleep table for L covered one fewer volume than the image header. This was recorded before scoring. Trimming boundary pairs and excluding L in a separate five-person analysis preserved the positive group comparison. The paired sample contains 3,655 adjacent pairs over 12 runs. Its two directions reuse people, maps and images.
+
+The repeatable feature is the usefulness of the spatial map. The origin of that map could include individual anatomy, positioning, field structure or acquisition effects.
+
+\section{Physical constraints on alternative sources}
+
+\subsection{Which sources can give the same signal?}\label{s12}
+
+\paragraph{Step 16. Test identifiability in a specified model.}
+
+For one compartment, one measured axis and constant field and velocity over encoding, the dynamic phase is a linear combination. At fixed echo time and first moment, one equation contains two unknowns.
+
+\begin{equation}
+\phi/\gamma=TE\,B_z+M_1v_z,\qquad B_{\rm eq}=(M_1/TE)\,v
+\end{equation}
+
+A velocity-only world and a field-only world related by this conversion give the same complex signal when the remaining inputs are fixed. On a periodic domain let v be smooth, divergence-free and mean zero. The equivalent vector field is divergence-free. Define a mathematical current density by the magnetostatic curl equation.
+
+\begin{equation}
+J_{\rm eq}=\frac{M_1}{\mu_0 TE}\,\nabla\times v
+\end{equation}
+
+Divergence, curl and the prescribed mean fix the field on that domain. Numerical Fourier inversion on grids of side 13, 21 and 31 recovered the field to relative vector error below 1.47 $\times$ 10$^{-15}$. This checks the constructed identity. A physical current must also be producible by tissue and compatible with the measured scalp voltage. No such joint construction follows from this calculation.
+
+\paragraph{Step 17. Break the imposed timing agreement.}
+
+In an idealized velocity simulation, the same waveform drove flow and the EEG comparator. Eight internal qualitative checks could be satisfied. In a replay with recorded frontal EEG as both driver and comparator, the group peak occurred at zero. Advancing the driver by 200 ms moved the peak by 200 ms. Timing agreement was partly supplied by the design.
+
+Driving the simulation with C3, C4 and Cz while retaining F3, F4 and Fz for scoring changed the result. All six runs had the wrong sign under the locked convention. Three peaked at zero and five met the swap rule. None passed all eight checks. Shared electrical references remain possible even across electrode groups.
+
+The equivalence proof, the multi-component simulation and the measured split-channel challenge use different assumptions. Only the first has exact observational equality by construction.
+
+\subsection{What spatial filtering removes}\label{s13}
+
+\paragraph{Step 18. State the conservation problem.}
+
+Start with an idealized rectangular grid. Seal the external walls, top and bottom. Partition a horizontal section into compartments and permit lateral flow within each connected layer. Sum volume balance over all cells below a section. Internal faces cancel. In each compartment, the signed vertical flux across the section must sum to zero.
+
+Let W contain a normalized indicator for each nonempty compartment. Forbid vertical return outside the observed cells for the moment. The observed vertical vector z must satisfy $W^{\mathsf{T}}z$ = 0. This is also sufficient for the unrestricted lateral problem. In a connected layer the incidence matrix spans exactly the vectors of zero sum. It can supply the lateral fluxes needed to balance the differences between consecutive sections.
+
+\paragraph{Step 19. Apply the same filter to both sides.}
+
+Let Q be an orthonormal basis for the constant and two planar coordinates on a slice, and P the residual projection. A deplaned target t is observed. The raw vector that generated it is unknown.
+
+\begin{equation}
+P=I-QQ^{\mathsf{T}},\qquad Pz=t\quad\Longleftrightarrow\quad z=t+Qc
+\end{equation}
+
+\begin{equation}
+W^{\mathsf{T}}Qc=-W^{\mathsf{T}}t
+\end{equation}
+
+A removed plane can carry flux even though it contributes nothing to the displayed residual. If U spans the null space of $Q^{\mathsf{T}}W$ with orthonormal columns, the relative residual floor is the length of the component in the forbidden subspace divided by the target length.
+
+\begin{equation}
+\epsilon_{\min}=\frac{\|U^{\mathsf{T}}W^{\mathsf{T}}t\|_2}{\|t\|_2}
+\end{equation}
+
+To see why, consider a vector in the range of P orthogonal to every feasible Pz. It must be orthogonal to every z with $W^{\mathsf{T}}z$ = 0, hence in the span of W. Orthogonality to Q restricts its coordinates to the span of U. The columns of WU therefore span the missing directions.
+
+This result is for the stated finite grid with lateral connectivity, equal face areas and no capacity bounds. It does not assume that slices acquired at different times are simultaneous measurements of a real flow field.
+
+\subsection{The cost of an unseen return path}\label{s14}
+
+\paragraph{Step 20. Allow flow outside the sampled region.}
+
+For each participant construct a frontal point-source field shape using lateral, anterior and slice coordinates in metres. The local comparison field is proportional to the expression below. Remove the slice plane and normalize the retained map to unit root mean square. This geometry is explicit and simplified. It was never fitted to the source program of \cite{1}.
+
+\begin{equation}
+F(x,y,z)=\frac{-x}{[x^2+(y-0.075)^2+(z-0.035)^2]^{3/2}}
+\end{equation}
+
+In four sealed compartments, matching the deplaned target after filtering the candidate flow left a relative spatial error of 69.57--77.91\% across A--F when vertical flow was forbidden outside the sampled region. With two compartments that error fell below 1.62 $\times$ 10$^{-15}$. The plane had enough freedom to restore balance in those two-compartment grids.
+
+\begin{figure}[!htb]\centering
+\includegraphics[width=\linewidth]{figures/vector/return.pdf}
+\caption{A section with net observed flux s. One hidden return carries the full burden. Distributing the same return lowers both the peak and the Euclidean norm. The diagram is schematic.}\label{fig:return}\end{figure}
+
+If n unobserved faces can carry total flux $-$s, Cauchy--Schwarz gives the smallest possible Euclidean norm. Equal sharing also minimizes the largest absolute face flux.
+
+\begin{equation}
+\min\|q\|_2=|s|/\sqrt{n},\qquad \min\|q\|_\infty=|s|/n
+\end{equation}
+
+Allowing return outside the sampled region permitted an exact match in every retained cell of the four-compartment construction. Concentrating return on one face per compartment and slice required exterior peaks 26.98--33.22 times the interior peak. Sharing across available faces reduced this ratio to 0.39--0.55. Lateral transport still costs flux. The calculation supplies no pressure, viscosity, anatomical conduit or proof of physiological feasibility.
+
+\subsection{How far anatomy constrains the answer}\label{s15}
+
+\paragraph{Step 21. Bound the error before imposing speed limits.}
+
+Restrict nonzero fluid weight to cells with f > 0. Even unlimited speed cannot create a raw local contribution in a zero-weight cell under this assumption. Outside the support, the remaining freedom is the subtracted plane. Fit the best plane there and permit arbitrary values inside. This relaxes conservation and gives a lower bound on relative spatial error.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Three distinct feasibility tests on the development participants.}
+\label{t6}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.11\linewidth-3.16pt\relax}@{\hspace{7pt}}>{\raggedleft\arraybackslash}p{\dimexpr 0.265\linewidth-7.5pt\relax}@{\hspace{7pt}}>{\raggedleft\arraybackslash}p{\dimexpr 0.21\linewidth-5.96pt\relax}@{\hspace{7pt}}>{\raggedleft\arraybackslash}p{\dimexpr 0.195\linewidth-5.54pt\relax}@{\hspace{7pt}}>{\raggedleft\arraybackslash}p{\dimexpr 0.22\linewidth-6.24pt\relax}@{}}
+\toprule
+\textbf{Person} & \textbf{Fluid support error} & \textbf{Fluid speed$^{1}$} & \textbf{Joint ratio$^{2}$} & \textbf{Strain floor$^{3}$} \\
+\midrule
+A & 93.45\% & 0.224 & 0.052 & 0.0116\% \\
+B & 92.68\% & 4.228 & 0.644 & 0.3020\% \\
+C & 91.73\% & 1.938 & 0.311 & 0.1129\% \\
+D & 91.40\% & 1.785 & 0.230 & 0.1150\% \\
+E & 91.93\% & 0.544 & 0.135 & 0.0311\% \\
+F & 92.06\% & 0.877 & 0.166 & 0.0566\% \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize $^{1}$ Required component limit in mm/s to match a single observed coefficient with fluid alone. $^{2}$ Minimum fraction of the assumed first moment for the linearized tissue-plus-fluid template match. $^{3}$ Separate lower bound on local axial strain under pure-tissue and small-strain assumptions. The columns answer distinct optimization questions.\end{minipage}
+\end{table}
+
+\paragraph{Step 22. Compare two optimization targets.}
+
+For a scalar projection with edge weights c, incidence matrix D, capacities u and a node potential p, conservation permits a numerical upper certificate.
+
+\begin{equation}
+Dq=0,\quad |q|\leq u\quad\Rightarrow\quad c^{\mathsf{T}}q\leq u^{\mathsf{T}}|c-D^{\mathsf{T}}p|
+\end{equation}
+
+Indeed, subtracting the potential term changes the objective by zero. Bounding each remaining product by its capacity gives the inequality. At a 1 mm/s cap the fluid-only model can match three of six scalar targets. With tissue at 0.3 mm/s and fluid at 1 mm/s all six linearized templates scaled to their observed coefficients are feasible at the reference moment. At one tenth that moment only A remains feasible.
+
+The strain bound is not imposed jointly. Regional cardiac-cycle strain measurements \cite{10} cannot substitute for local sleep-time limits. A small nonzero fluid weight everywhere also invalidates the zero-support argument. These distinctions prompted a test without the observed coefficient.
+
+\section{Held-out predictions}
+
+\subsection{Freeze a mechanism before opening phase}\label{s16}
+
+\paragraph{Step 23. Remove access to the answer.}
+
+On 1,767 adjacent pairs in A--F, the mean signed EEG coefficient was $-$3.70 $\times$ 10$^{-6}$. The cross-night magnitude prediction gave +2.15 $\times$ 10$^{-5}$, leaving $-$2.52 $\times$ 10$^{-5}$ after subtraction. The observed absolute group peak lay at $-$400 ms and dropping B or E changed the mean sign. Optimizing a spatial pattern to an already observed coefficient could hide that instability. The final experiment instead fixes a positive orientation and a single scale derived from the six absolute coefficients before testing three additional people.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Sequence of the local prediction locks and first reveal.}
+\label{t7}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.34\linewidth-4.84pt\relax}@{\hspace{7pt}}>{\raggedright\arraybackslash}p{\dimexpr 0.44\linewidth-6.24pt\relax}@{\hspace{7pt}}>{\raggedright\arraybackslash}p{\dimexpr 0.22\linewidth-3.16pt\relax}@{}}
+\toprule
+\textbf{Information available in order} & \textbf{Allowed use} & \textbf{Local Git record} \\
+\midrule
+Rules before screening & Define eligibility and decision & e0975bb \\
+Stage tables and file metadata & Select one scan per new person & bbac8cb \\
+Anatomy, EEG, first 16 frames & Generate motion and controls & e6579a8 \\
+Verified complete images & Extract only concurrent magnitude & 3ce3147 \\
+All conditional estimates & Commit before phase scoring & f8880ff \\
+Held-out phase & Score and retain the first verdict & 3bd5112 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+All twelve previously used people were excluded across sessions. The remaining inventory comprised 35 candidate rows across four people. One person's only simultaneous candidate had a stage duration equivalent to 503.8 volumes, outside the 0.05-volume tolerance. The other candidate lacked EEG. Among eligible scans, prefer at least 120 retained volumes and then the smaller file. No replacements followed outcome inspection.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Sampling and eligibility in the final three participants.}
+\label{t8}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.11\linewidth-3.93pt\relax}@{\hspace{7pt}}>{\raggedleft\arraybackslash}p{\dimexpr 0.16\linewidth-5.68pt\relax}@{\hspace{7pt}}>{\raggedleft\arraybackslash}p{\dimexpr 0.17\linewidth-6.03pt\relax}@{\hspace{7pt}}>{\raggedleft\arraybackslash}p{\dimexpr 0.13\linewidth-4.63pt\relax}@{\hspace{7pt}}>{\raggedleft\arraybackslash}p{\dimexpr 0.2\linewidth-7.08pt\relax}@{\hspace{7pt}}>{\raggedleft\arraybackslash}p{\dimexpr 0.23\linewidth-8.13pt\relax}@{}}
+\toprule
+\textbf{Person} & \textbf{MRI frames} & \textbf{EEG triggers} & \textbf{Eligible} & \textbf{Adjacent pairs} & \textbf{Voxels per pair} \\
+\midrule
+N & 464 & 465 & 184 & 178 & 11,720 \\
+O & 402 & 403 & 237 & 234 & 13,598 \\
+P & 167 & 168 & 139 & 138 & 11,755 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+One terminal trigger per run remained unused, consistent with the dataset FAQ \cite{2}. Stage duration matched the MRI header in all three. For O, the T1 registration check scored 0.38462 against 0.38749 for one deliberately displaced alignment. The warning preceded scoring and O stayed in the analysis.
+
+The local history documents chronology. It provides neither external preregistration nor a guarantee that an independent party controlled access.
+
+\subsection{Two predictions with different inputs}\label{s17}
+
+\paragraph{Step 24. Define the common response.}
+
+Retain anterior locations more than three in-plane pixels from the foreground boundary on 24 candidate slices. Remove a plane per slice from the sine of each adjacent phase step. Call the resulting array y. For each slice, center the change in frontal EEG across pairs. Multiply by the deplaned field template from Section~\ref{s14} and scale the product u so its mean square over all retained cells and pairs is one.
+
+\begin{equation}
+\beta(y)=\langle y,u\rangle,\qquad \langle a,b\rangle=\frac{1}{K}\sum_{j=1}^{K}a_jb_j,\qquad \langle u,u\rangle=1
+\end{equation}
+
+Here K counts cell-pair entries within one person. This coefficient captures a single direction in the response array. The skill S compares the entire array with a zero prediction. Each participant receives equal weight in group means.
+
+\begin{equation}
+S(y,z)=1-\frac{\|y-z\|^2}{\|y\|^2}=\frac{2\langle y,z\rangle-\langle z,z\rangle}{\langle y,y\rangle}
+\end{equation}
+
+\paragraph{Step 25. Predict without dynamic MRI input.}
+
+For each person, maximize the positive theoretical projection of two conserved flows using their anatomical weights and EEG timing. Normalize EEG levels by the peak over eligible blocks at 250 Hz. Limit each velocity component to 1 mm/s for fluid and 0.3 mm/s for tissue. Scale both networks by min(1, b / capacity), where b = 0.000133191032 is the development median absolute coefficient. Form the complex mixture, take increments and deplane. Denote this prediction by A.
+
+The scale factors for N, O and P were 0.12129, 0.07200 and 0.08017. All were below one. The rule nearly imposes the same $\beta$ before any outcomes arrive. A diagnostic using local loops without amplitude matching was therefore added before complete images were acquired. The original acceptance rule remained unchanged.
+
+\paragraph{Step 26. Reconstruct from concurrent magnitude.}
+
+Prediction B uses Section~\ref{s9} with each person's static gradient and the development mean gain 0.4799091564. The full-image reader took absolute values for the selected frames. B and the mirrored-gradient control were saved before phase scoring. A+B was specified in advance. None of these operations changes the primary test of A.
+
+\subsection{What survived the first reveal?}\label{s18}
+
+The sample contains 550 adjacent pairs and 6,890,282 cell-pair entries from three people. The effective evidence for transfer between people is bounded by those three people. The group scores below average participant scores. Repeated voxels, paired frames and temporal shifts do not enlarge the participant count.
+
+\begin{figure}[!htb]\centering
+\includegraphics[width=\linewidth]{figures/vector/skill.pdf}
+\caption{Squared-error reduction against zero for each participant. The two panels have different horizontal scales. The magnitude branch receives observations from the target acquisition.}\label{fig:skill}\end{figure}
+
+\begin{table}[!htb]
+\centering\small
+\caption{Voxel-level squared-error reduction relative to zero change.}
+\label{t9}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.54\linewidth-7.64pt\relax}@{\hspace{7pt}}>{\raggedleft\arraybackslash}p{\dimexpr 0.21\linewidth-3.02pt\relax}@{\hspace{7pt}}>{\raggedleft\arraybackslash}p{\dimexpr 0.25\linewidth-3.58pt\relax}@{}}
+\toprule
+\textbf{Comparison} & \textbf{Mean skill} & \textbf{Positive people} \\
+\midrule
+A, EEG-driven circulation & 0.00722\% & 3 / 3 \\
+Plain field template with constant amplitude & 0.00333\% & 3 / 3 \\
+Unscaled local circulation & $-$0.01028\% & 0 / 3 \\
+A, reversed sign & $-$0.01656\% & 0 / 3 \\
+A, shifted by ten retained rows & 0.00030\% & 1 / 3 \\
+B, concurrent magnitude & 27.20777\% & 3 / 3 \\
+B, mirrored gradient & 1.00362\% & 1 / 3 \\
+B, reversed sign & $-$79.36275\% & 0 / 3 \\
+B, shifted by ten retained rows & $-$26.52522\% & 0 / 3 \\
+A + B & 27.21112\% & 3 / 3 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A met seven of eight conditions. Its mean skill was positive under every single omission and exceeded the simple template, reversal and shift. Its $\beta$ error beat zero but narrowly lost to the constant forecast. B passed all six of its separate criteria. Omitting O left A at +0.00804\% and B at +20.96\%. The mirrored gradient still achieved +10.84\% in O, a reason to preserve the registration warning.
+
+The primary test failed. The secondary result establishes predictive information in concurrent magnitude for this response and sample. It cannot replace the primary decision.
+
+\section{Decomposing the apparent improvement}
+
+\subsection{Why a 65\% improvement can mislead}\label{s19}
+
+\paragraph{Step 27. Check individual errors before interpreting a mean.}
+
+The table expresses $\beta$ in millionths. A predicted a positive sign in all three people. Its predictions span only 6.01 $\times$ 10$^{-12}$ in the original units, while the largest observed coefficient is 2.72 times the smallest. The common scaling rule explains this collapse of variation.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Individual coefficients and prediction errors, in units of $10^{-6}$.}
+\label{t10}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.12\linewidth-4.28pt\relax}@{\hspace{7pt}}>{\raggedleft\arraybackslash}p{\dimexpr 0.2\linewidth-7.08pt\relax}@{\hspace{7pt}}>{\raggedleft\arraybackslash}p{\dimexpr 0.14\linewidth-4.98pt\relax}@{\hspace{7pt}}>{\raggedleft\arraybackslash}p{\dimexpr 0.14\linewidth-4.98pt\relax}@{\hspace{7pt}}>{\raggedleft\arraybackslash}p{\dimexpr 0.175\linewidth-6.21pt\relax}@{\hspace{7pt}}>{\raggedleft\arraybackslash}p{\dimexpr 0.225\linewidth-7.96pt\relax}@{}}
+\toprule
+\textbf{Person} & \textbf{Measured} & \textbf{A} & \textbf{B} & \textbf{A + B} & \textbf{Error after sum$^{1}$} \\
+\midrule
+N & 152.77 & 133.19 & 79.31 & 212.50 & $-$59.73 \\
+O & 264.58 & 133.19 & 211.87 & 345.06 & $-$80.48 \\
+P & 415.15 & 133.19 & 153.03 & 286.23 & +128.93 \\
+Mean & 277.50 & 133.19 & 148.07 & 281.26 & $-$3.76 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize $^{1}$ Measured minus predicted. The absolute error improves for N and P and worsens for O. The signed average of three errors conceals substantial residuals in opposite directions.\end{minipage}
+\end{table}
+
+\paragraph{Step 28. Separate mean bias from variation.}
+
+For person i, let $e_i$ be the error in $\beta$. The squared loss separates exactly into the squared average error and the average squared deviation from it. The second term uses divisor n.
+
+\begin{equation}
+\mathrm{MSE}(e)=\bar e^{\,2}+\frac{1}{n}\sum_i(e_i-\bar e)^2
+\end{equation}
+
+\begin{table}[!htb]
+\centering\small
+\caption{Decomposition of the coefficient loss across three people.}
+\label{t11}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.25\linewidth-5.33pt\relax}@{\hspace{7pt}}>{\raggedleft\arraybackslash}p{\dimexpr 0.25\linewidth-5.33pt\relax}@{\hspace{7pt}}>{\raggedleft\arraybackslash}p{\dimexpr 0.25\linewidth-5.33pt\relax}@{\hspace{7pt}}>{\raggedleft\arraybackslash}p{\dimexpr 0.25\linewidth-5.33pt\relax}@{}}
+\toprule
+\textbf{Forecast} & \textbf{Squared bias} & \textbf{Centered error} & \textbf{Total MSE} \\
+\midrule
+B & 16.75184 & 8.87483 & 25.62667 \\
+A + B & 0.01415 & 8.87483 & 8.88898 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+All three columns use units of 10$^{-9}$. Adding A reduces MSE by 65.31\%. Adding b to B instead gives 8.88898354 $\times$ 10$^{-9}$, compared with 8.88898302 $\times$ 10$^{-9}$ for A+B. The centered error barely moves. This decomposition was performed after the reveal using stored moments. It explains the gain without fitting a corrective coefficient to these three people.
+
+A model can improve a group loss by correcting a common offset while leaving almost all between-person errors intact. A fair comparison needs a constant baseline derived before the test.
+
+\subsection{What the scalar leaves out}\label{s20}
+
+\paragraph{Step 29. Ask whether the spatial gain is also constant.}
+
+For residual r = y $-$ B, decompose the added prediction A into hu and a remainder orthogonal to u, where h = $\beta$(A). Expanding squared error gives two additive terms. The first is the exact gain obtainable along the EEG axis. The second measures the part invisible to $\beta$.
+
+\begin{equation}
+\Delta S_{\parallel}=\frac{2h\beta(r)-h^2}{\langle y,y\rangle},\qquad \Delta S_{\perp}=S(y,A+B)-S(y,B)-\Delta S_{\parallel}
+\end{equation}
+
+Across people the full increase was 0.003347 percentage points. A plain template with the development amplitude contributed 0.001317 points. The orthogonal part of A added 0.002030 points on average and was positive in all three. The absolute gain is small. This post hoc observation identifies a separate quantity to test on other data.
+
+\begin{figure}[!htb]\centering
+\includegraphics[width=\linewidth]{figures/vector/lags.pdf}
+\caption{Group coefficients at eleven prespecified EEG offsets. Each point is the mean of three signed projections. A small residual at zero coexists with a larger residual at other offsets.}\label{fig:lags}\end{figure}
+
+\paragraph{Step 30. Separate two kinds of timing checks.}
+
+The largest absolute group coefficient occurred at zero (+277.50 $\times$ 10$^{-6}$), close to $-$500 ms ($-$275.07 $\times$ 10$^{-6}$). B peaked at +100 ms. The residual after A+B was $-$3.76 $\times$ 10$^{-6}$ at zero and $-$131.55 $\times$ 10$^{-6}$ at $-$500 ms. Positive offsets sample EEG later. This grid cannot identify a biological latency.
+
+In a separate comparison, shifting whole prediction rows against y ranked the unshifted B first out of 178, 234 and 138 positions. A ranked fourth, ninth and fourteenth. Row shifts can cross sleep gaps. Those rankings describe the data and are not significance probabilities.
+
+\section{Discussion}
+
+\label{s21}
+
+\paragraph{An association can be real and its cause unresolved.}
+
+The original field analysis \cite{1} and the experiments reported here address different predictions. A weak association between magnitude and an EEG-derived field predictor can coexist with useful reconstruction of local phase from magnitude. The first calculation takes a signed projection on a prescribed spatial and temporal axis. The second uses a spatially varying transformation of multiple magnitude samples. Components orthogonal to the first axis can dominate the second calculation.
+
+This distinction resolves an apparent contradiction. A quiet magnitude control in one projection does not imply that the entire magnitude image contains no information about phase. Conversely, reconstructing some phase variation from magnitude does not tell us how much of the source slope is neuronal. Even the mean signed residual after subtracting a predictor can grow, as it did in the six-person analysis.
+
+\paragraph{Why the biological interpretation remains open.}
+
+A genuine current, movement in a gradient, displacement across a static spatial pattern and a shared acquisition disturbance can coexist. The anatomical proxy imposes a distribution of signal weights. Changing that distribution changes the feasible flows. A mathematical match to a template must also be distinguished from reproducing the time series, the EEG-generating physiology and the joint distribution of other sensors.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Claims and their empirical limits.}
+\label{t12}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.46\linewidth-3.3pt\relax}@{\hspace{7pt}}>{\raggedright\arraybackslash}p{\dimexpr 0.54\linewidth-3.86pt\relax}@{}}
+\toprule
+\textbf{Proposed inference} & \textbf{Evidence in this study} \\
+\midrule
+A reference gradient carries cross-night information & Supported on the specified increment endpoint \\
+The motion model predicts individual EEG coupling & Failed the constant comparison \\
+Fluid alone must produce the pattern & Unsupported by the restricted-support model \\
+The scanner recorded the simulated velocities & Unmeasured \\
+The original neural interpretation is false & Not established \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{The next discriminating observation.}
+
+A separately calibrated motion measurement could constrain apparent displacement. Documented gradient moments could bound velocity-induced phase. In an ideal paired acquisition that changes the sign of the first moment while holding field evolution fixed, the odd component isolates a velocity term. A real experiment must also control concomitant changes in the sequence, posture and physiology. These are prospective conditions only.
+
+The strongest empirical result is conditional reconstruction. The strongest methodological result is the need to compare both the common offset and the variation left after removing it.
+
+\clearpage\appendix
+
+\section{Reproducibility and evidence map}
+
+The repository preserves the earlier endpoint failures, chronological decisions and derived tables. The entries below are relative to its root. The code uses Python 3.12.10, NumPy 2.4.6, SciPy 1.17.1 and SimpleITK 2.6.0. Public images and EEG remain outside the tracked analysis. Dataset release \cite{2} is pinned at d2514e77f6aec06b912ec366536d9bc08a62dc92.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Repository locations of the primary evidence.}
+\label{t13}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.14\linewidth-2.04pt\relax}@{\hspace{7pt}}>{\raggedright\arraybackslash}p{\dimexpr 0.46\linewidth-6.52pt\relax}@{\hspace{7pt}}>{\raggedright\arraybackslash}p{\dimexpr 0.4\linewidth-5.68pt\relax}@{}}
+\toprule
+\textbf{Sections} & \textbf{Primary record} & \textbf{Check} \\
+\midrule
+\ref{s4}--\ref{s5} & audit/evidence/first\_volume.csv & Slice samples \\
+\ref{s5} & invariance/evidence/comparison.csv & Cut dependence \\
+\ref{s6} & results/counterexample.json & Synthetic branches \\
+\ref{s7} & alternative/evidence/runs.csv & Pulse challenge \\
+\ref{s8} & level3/evidence/results.csv & Calibration and transfer \\
+\ref{s9}--\ref{s10} & level4/evidence/increments.csv & Response operators \\
+\ref{s11} & level5/evidence/scores.csv & Two directions \\
+\ref{s12} & level6/evidence/split.csv & Separate electrodes \\
+\ref{s13}--\ref{s14} & level6/evidence/boundary.csv & Flow feasibility \\
+\ref{s15} & level7/evidence/shape.csv & Support restriction \\
+\ref{s15} & level7/evidence/limits.csv & Speed and strain \\
+\ref{s16}--\ref{s18} & level8/evidence/verdict.json & First held-out scores \\
+\ref{s19}--\ref{s20} & level8/evidence/split.json & Bias and orthogonal terms \\
+\ref{s20} & level8/evidence/shifts.csv & All 2,200 shifts \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Verification boundaries.}
+
+The two final prediction ledgers precede phase scoring. Before the first ledger, the reader requested only the image header and 16 static frames from a compressed prefix. After full download the prefix and file digests were checked. Before the second ledger, the concurrent reader extracted magnitude only. A separate computation used angle subtraction and ordinary least squares on the same masks and clock. All ten branches agreed on skill to within 5.0 $\times$ 10$^{-15}$.
+
+Thirty-three isolated software replays checked score recomputation and state restoration. The discrete formal examples in the repository concern coordinate and control identities. The flow models, numerical solver, acquisition assumptions and empirical conclusions carry no blanket formal verification. All holdouts are local to this analysis of one public study.
+
+\section{From chemistry to a measurable contrast}
+
+\paragraph{A local expansion of a two-component echo.}
+
+Consider a voxel in a rotating frame. Let f be the fraction of baseline signal assigned to a moving component and a its extra phase relative to the stationary component. Normalize the two real baseline weights to sum to one. This example omits baseline phase differences. Multiplication by the complex conjugate gives an exact magnitude identity.
+
+\begin{equation}
+Z=1-f+f e^{ia},\qquad |Z|^2=1-4f(1-f)\sin^2(a/2)
+\end{equation}
+
+Expanding about zero gives two distinct leading orders. A small angle can be detectable in phase while producing very little change in magnitude in that same ideal voxel.
+
+\begin{equation}
+\arg Z=fa+O(a^3),\qquad 1-|Z|=\frac{f(1-f)}{2}a^2+O(a^4)
+\end{equation}
+
+At f = 0.2 and a = 0.01 rad, the leading phase is 0.002 rad and the leading fractional magnitude loss is 0.000008. This illustration does not estimate either parameter in the data. A voxel containing a spatial edge can instead change intensity at first order through translation, as in Section~\ref{s9}. These mechanisms make different predictions for brightness.
+
+\paragraph{Which weight does an anatomical image supply?}
+
+Relaxation times reflect interactions of nuclear spins with their surroundings and with one another. Longitudinal recovery depends on T1. Transverse decay depends on T2, with additional dephasing contributing to the effective T2* in gradient echoes. Echo time, preparation and tissue environment therefore matter for relative complex contributions \cite{6,7}. A bright voxel in one sequence need not contribute the same weight in another.
+
+The weight in Section~\ref{s8} is a bounded contrast score, with percentiles computed inside each registered anatomy. It is neither a measured proton density nor a fitted relaxation time. Treating its zeros as strict exclusions turns a threshold in image processing into a physical constraint. Dilating the allowed support by two neighboring layers reduced the six error floors to 44.88--54.41\%. Permitting all valid cells reduced them to zero.
+
+This sensitivity is a property of model support. It gives no evidence that fluid actually moved into a different region. No quantitative exchange rate, oxygenation change or chemical concentration was inferred.
+
+\section{Numerical checks and decision rules}
+
+\paragraph{What is supplied by each model?}
+
+The circulation grid uses 2.5 mm in-plane pitch and 2.4 mm slice spacing. Vertical capacity is proportional to local signal weight. Lateral capacity uses the smaller neighboring occupancy multiplied by 0.96, the ratio of face areas. Four boxes prohibit lateral passage across two internal cuts. This choice is independent of whether the anatomical image contains a real wall.
+
+The linear objective assigns zero cost to hidden and lateral edges. For a retained vertical face i in slice j, let t be the normalized template, x the standardized EEG change, h the peak-normalized EEG level and K the number of cell-pair entries. At unit component speed in mm/s the corresponding projection weight is
+
+\begin{equation}
+c_{ji}=\frac{\gamma M_1\,10^{-3}}{K}\,t_{ji}\sum_{\ell}x_{\ell j}\Delta h_{\ell j}
+\end{equation}
+
+The sum is over consecutive eligible pairs. The first moment has SI units, hence the factor converting millimetres to metres. Solver checks compare feasible flow with the potential bound in Section~\ref{s15}. For the joint shape test, maximize template amplitude with separate conservation for each component and one free plane per slice. Rescaling the linear solutions and evaluating the full complex mixture gave coefficient errors below 4 $\times$ 10$^{-10}$ across twelve configurations. Exact nonlinear shape equality remains unproved.
+
+\paragraph{Locked comparisons for the final cohort.}
+
+\begin{table}[!htb]
+\centering\small
+\caption{Conditions fixed before the final reveal.}
+\label{t14}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.235\linewidth-1.73pt\relax}@{\hspace{7pt}}>{\raggedright\arraybackslash}p{\dimexpr 0.765\linewidth-5.44pt\relax}@{}}
+\toprule
+\textbf{Test} & \textbf{Predefined conditions} \\
+\midrule
+Eligibility & At least three complete participants and consistent frame counts \\
+A, voxel loss & Positive mean, positive after each omission, above sign reversal, shift and plain template \\
+A, coefficient loss & Smaller mean squared error than both zero and the development constant \\
+B, voxel loss & Positive mean and every person positive, above reversal, shift and reflected gradient \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Eligibility counts once in each decision. Skill comparisons use a 10$^{-12}$ tolerance. Scalar comparisons are strict. The $\beta$ losses were 3.23827533 $\times$ 10$^{-8}$ for A, 3.23827496 $\times$ 10$^{-8}$ for the constant and 8.85640209 $\times$ 10$^{-8}$ for zero. The first two are practically tied. Conditioning on the sign or reversing the model after scoring would answer a different question.
+
+\clearpage\phantomsection\pdfbookmark[1]{References}{references}
+
+\begin{thebibliography}{99}\raggedright\setlength{\itemsep}{6pt}
+
+\bibitem{1} Anthropic. Magnetic fields from neuronal currents may directly shift MRI phase during human sleep slow waves. \emph{Claude Conjectures}, no. 233. \href{https://conjectures.claude.com/genome-gazing/233}{Public analysis and limitations}.
+
+\bibitem{2} Picchioni D, Duyn JH, de Zwart JA. AMRI 16-N-0031 sleep1. \emph{OpenNeuro}, dataset ds005127, release 2.0.3. \href{https://doi.org/10.18112/openneuro.ds005127.v2.0.3}{doi.org/10.18112/openneuro.ds005127.v2.0.3}. \href{https://github.com/OpenNeuroDatasets/ds005127/tree/2.0.3}{Versioned repository and FAQ}.
+
+\bibitem{3} Moehlman TM et al. All-night functional magnetic resonance imaging sleep studies. \emph{Journal of Neuroscience Methods}. 2019, 316, 83--98. \href{https://doi.org/10.1016/j.jneumeth.2018.09.019}{doi.org/10.1016/j.jneumeth.2018.09.019}.
+
+\bibitem{4} Buzsáki G, Anastassiou CA, Koch C. The origin of extracellular fields and currents --- EEG, ECoG, LFP and spikes. \emph{Nature Reviews Neuroscience}. 2012, 13, 407--420. \href{https://doi.org/10.1038/nrn3241}{doi.org/10.1038/nrn3241}.
+
+\bibitem{5} Fultz NE et al. Coupled electrophysiological, hemodynamic, and cerebrospinal fluid oscillations in human sleep. \emph{Science}. 2019, 366, 628--631. \href{https://doi.org/10.1126/science.aax5440}{doi.org/10.1126/science.aax5440}.
+
+\bibitem{6} Grover VPB et al. Magnetic resonance imaging. Principles and techniques. Lessons for clinicians. \emph{Journal of Clinical and Experimental Hepatology}. 2015, 5, 246--255. \href{https://doi.org/10.1016/j.jceh.2015.08.001}{doi.org/10.1016/j.jceh.2015.08.001}.
+
+\bibitem{7} Shmueli K et al. The contribution of chemical exchange to MRI frequency shifts in brain tissue. \emph{Magnetic Resonance in Medicine}. 2011, 65, 35--43. \href{https://doi.org/10.1002/mrm.22604}{doi.org/10.1002/mrm.22604}.
+
+\bibitem{8} Nayak KS et al. Cardiovascular magnetic resonance phase contrast imaging. \emph{Journal of Cardiovascular Magnetic Resonance}. 2015, 17, 71. \href{https://doi.org/10.1186/s12968-015-0172-7}{doi.org/10.1186/s12968-015-0172-7}.
+
+\bibitem{9} Liu J et al. Effect of head motion on MRI $B_0$ field distribution. \emph{Magnetic Resonance in Medicine}. 2018, 80, 2538--2548. \href{https://doi.org/10.1002/mrm.27339}{doi.org/10.1002/mrm.27339}.
+
+\bibitem{10} Heidari Pahlavian S et al. Regional quantification of brain tissue strain using displacement-encoding with stimulated echoes magnetic resonance imaging. \emph{Journal of Biomechanical Engineering}. 2018, 140(8). \href{https://doi.org/10.1115/1.4040227}{doi.org/10.1115/1.4040227}.
+
+\bibitem{11} Zahorodnii A. Volume-start timing lost most of an added MRI phase slope in sleep scans on one scanner. \emph{Sciscape}, 2026. \href{https://sciscape.io/p/ab19e01ae7ed29101db16ed83d712dd79b6d72969147b8dfbee4b8ea38716995}{Technical report on clock alignment}.
+
+\end{thebibliography}
+
+\small \textbf{Attribution.} Derived analyses and graphics use \cite{2} under the attribution terms in the release LICENSE, \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. Processing, simulations, interpretations and any errors in this report are separate from the dataset authors' work.
+
+\end{document}

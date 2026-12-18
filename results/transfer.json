@@ -1,0 +1,269 @@
+{
+  "runs": {
+    "A": {
+      "phase": {
+        "positive_minus_zero": {
+          "delta": 0.006387051229520632,
+          "upper_tail": 0.2506265664160401,
+          "draws": 399,
+          "exact": true,
+          "passes": false
+        },
+        "positive_minus_negative": {
+          "delta": 0.019984732480670037,
+          "upper_tail": 0.06766917293233082,
+          "draws": 399,
+          "exact": true,
+          "passes": false
+        }
+      },
+      "magnitude": {
+        "positive_minus_zero": {
+          "delta": 0.013624081988165946,
+          "upper_tail": 0.10776942355889724,
+          "draws": 399,
+          "exact": true,
+          "passes": false
+        },
+        "positive_minus_negative": {
+          "delta": 0.0037794640645587435,
+          "upper_tail": 0.39348370927318294,
+          "draws": 399,
+          "exact": true,
+          "passes": false
+        }
+      },
+      "both_removed": {
+        "positive_minus_zero": {
+          "delta": 0.02395042050419607,
+          "upper_tail": 0.06766917293233082,
+          "draws": 399,
+          "exact": true,
+          "passes": false
+        },
+        "positive_minus_negative": {
+          "delta": 0.039441244301603944,
+          "upper_tail": 0.03759398496240601,
+          "draws": 399,
+          "exact": true,
+          "passes": true
+        }
+      },
+      "mag_both_removed": {
+        "positive_minus_zero": {
+          "delta": -0.00315830578417278,
+          "upper_tail": 0.6265664160401002,
+          "draws": 399,
+          "exact": true,
+          "passes": false
+        },
+        "positive_minus_negative": {
+          "delta": -0.023543208402876006,
+          "upper_tail": 0.9097744360902256,
+          "draws": 399,
+          "exact": true,
+          "passes": false
+        }
+      }
+    },
+    "B": {
+      "phase": {
+        "positive_minus_zero": {
+          "delta": 0.012785495340020185,
+          "upper_tail": 0.1422,
+          "draws": 9999,
+          "exact": false,
+          "passes": false
+        },
+        "positive_minus_negative": {
+          "delta": 0.03492734021014973,
+          "upper_tail": 0.0328,
+          "draws": 9999,
+          "exact": false,
+          "passes": true
+        }
+      },
+      "magnitude": {
+        "positive_minus_zero": {
+          "delta": -0.02229044389933933,
+          "upper_tail": 0.9839,
+          "draws": 9999,
+          "exact": false,
+          "passes": false
+        },
+        "positive_minus_negative": {
+          "delta": -0.04673289161351297,
+          "upper_tail": 0.998,
+          "draws": 9999,
+          "exact": false,
+          "passes": false
+        }
+      },
+      "both_removed": {
+        "positive_minus_zero": {
+          "delta": -0.0006629669609754825,
+          "upper_tail": 0.5275,
+          "draws": 9999,
+          "exact": false,
+          "passes": false
+        },
+        "positive_minus_negative": {
+          "delta": 0.02242130982909945,
+          "upper_tail": 0.1557,
+          "draws": 9999,
+          "exact": false,
+          "passes": false
+        }
+      },
+      "mag_both_removed": {
+        "positive_minus_zero": {
+          "delta": -0.01644799929688931,
+          "upper_tail": 0.8704,
+          "draws": 9999,
+          "exact": false,
+          "passes": false
+        },
+        "positive_minus_negative": {
+          "delta": -0.03417335703515195,
+          "upper_tail": 0.9516,
+          "draws": 9999,
+          "exact": false,
+          "passes": false
+        }
+      }
+    },
+    "C": {
+      "phase": {
+        "positive_minus_zero": {
+          "delta": 0.01695941441628521,
+          "upper_tail": 0.1207,
+          "draws": 9999,
+          "exact": false,
+          "passes": false
+        },
+        "positive_minus_negative": {
+          "delta": 0.019261645402592325,
+          "upper_tail": 0.2765,
+          "draws": 9999,
+          "exact": false,
+          "passes": false
+        }
+      },
+      "magnitude": {
+        "positive_minus_zero": {
+          "delta": 0.0042664396752096646,
+          "upper_tail": 0.5671,
+          "draws": 9999,
+          "exact": false,
+          "passes": false
+        },
+        "positive_minus_negative": {
+          "delta": -0.0026895261656372455,
+          "upper_tail": 0.7884,
+          "draws": 9999,
+          "exact": false,
+          "passes": false
+        }
+      },
+      "both_removed": {
+        "positive_minus_zero": {
+          "delta": 0.000808539895728898,
+          "upper_tail": 0.4684,
+          "draws": 9999,
+          "exact": false,
+          "passes": false
+        },
+        "positive_minus_negative": {
+          "delta": -0.024500631334115563,
+          "upper_tail": 0.7669,
+          "draws": 9999,
+          "exact": false,
+          "passes": false
+        }
+      },
+      "mag_both_removed": {
+        "positive_minus_zero": {
+          "delta": -0.00019426181597696857,
+          "upper_tail": 0.4875,
+          "draws": 9999,
+          "exact": false,
+          "passes": false
+        },
+        "positive_minus_negative": {
+          "delta": 0.010728069203167724,
+          "upper_tail": 0.3126,
+          "draws": 9999,
+          "exact": false,
+          "passes": false
+        }
+      }
+    },
+    "D": {
+      "phase": {
+        "positive_minus_zero": {
+          "delta": 0.00963535837189776,
+          "upper_tail": 0.0967741935483871,
+          "draws": 279,
+          "exact": true,
+          "passes": false
+        },
+        "positive_minus_negative": {
+          "delta": -0.026281935143262294,
+          "upper_tail": 0.942652329749104,
+          "draws": 279,
+          "exact": true,
+          "passes": false
+        }
+      },
+      "magnitude": {
+        "positive_minus_zero": {
+          "delta": 0.00919680598967954,
+          "upper_tail": 0.08602150537634409,
+          "draws": 279,
+          "exact": true,
+          "passes": false
+        },
+        "positive_minus_negative": {
+          "delta": 0.010549006955106827,
+          "upper_tail": 0.2078853046594982,
+          "draws": 279,
+          "exact": true,
+          "passes": false
+        }
+      },
+      "both_removed": {
+        "positive_minus_zero": {
+          "delta": 0.022527891129103143,
+          "upper_tail": 0.035842293906810034,
+          "draws": 279,
+          "exact": true,
+          "passes": true
+        },
+        "positive_minus_negative": {
+          "delta": -0.002334607094529655,
+          "upper_tail": 0.5412186379928315,
+          "draws": 279,
+          "exact": true,
+          "passes": false
+        }
+      },
+      "mag_both_removed": {
+        "positive_minus_zero": {
+          "delta": 0.01422321075337422,
+          "upper_tail": 0.16129032258064516,
+          "draws": 279,
+          "exact": true,
+          "passes": false
+        },
+        "positive_minus_negative": {
+          "delta": 0.02184603208317917,
+          "upper_tail": 0.16487455197132617,
+          "draws": 279,
+          "exact": true,
+          "passes": false
+        }
+      }
+    }
+  },
+  "criterion_met": false
+}

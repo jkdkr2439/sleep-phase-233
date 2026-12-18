@@ -1,0 +1,26 @@
+{
+  "start": "2026-12-18T11:53:59.562574+00:00",
+  "end": "2026-12-18T11:54:20.847365+00:00",
+  "rows": [
+    {
+      "person": "N",
+      "sha": "e4948713a3740a70ae2420fa89b877b3446dee70489c015db29697caebf99751",
+      "parent": "005867847544e9e5bb7f10c4d04abd3fde0f74fee786aa22ebc22cbc00345acc",
+      "samples": 2086160
+    },
+    {
+      "person": "O",
+      "sha": "696d57886da8b8ac222f51674f6fbb4dbabfb5c1cec42b83c12ffb59eba087c2",
+      "parent": "d183041aafc043ad9b19419204c71e3adb3d667cf1210610e84e4f8dfd0a5e56",
+      "samples": 3181932
+    },
+    {
+      "person": "P",
+      "sha": "22e7785d024aaad401c94705374256d2356d98ccca4949e8e150661ee2b3acd5",
+      "parent": "75e17638d3c2db54c41b36e1b771dd9bd1a47c2116f49a1bf8bd752f99dcc003",
+      "samples": 1622190
+    }
+  ],
+  "seal": "25a14d7c2c82f574bd6379d1c5225f67a5b01a387f1eefeba320e8988ee4424e",
+  "raw": "139c043034bb9e0c08a296f875eb15a8df5dc5c7b85f275cf8b1eb11c399c1be"
+}

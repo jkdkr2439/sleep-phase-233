@@ -1,0 +1,2503 @@
+{
+  "start": "2026-12-18T09:42:41.625046+00:00",
+  "end": "2026-12-18T09:42:52.963919+00:00",
+  "receipts": {
+    "A": {
+      "full": {
+        "accounting": [],
+        "after_hash": "74b4df30334c2bbbff0f67e89c9854a80a354867a4b4eb94d39d36aa6612ef99",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"full\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.001167226831779944,\"phase_sine_sha\":\"52c78962e55b10676b9daf39f0ac3f383c3f81554f35a5b06d7637ded65b4d06\",\"rms\":0.005985470831995335}}"
+          }
+        ],
+        "before_hash": "123f725089ff70796896c1e28c9f07a72a93632f9f66629731f8353ede81316b",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/A",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.001167226831779944,\"phase_sine_sha\":\"52c78962e55b10676b9daf39f0ac3f383c3f81554f35a5b06d7637ded65b4d06\",\"rms\":0.005985470831995335}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"full\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "f66f8faf9c5b0316e6bf5fadb85fb464b1f28199dd492c154a38bcae15d589e4",
+        "receipt_hash": "4fd3e58f748827ab920913b256b124db11f2553d6917320f63de8733dbfcc4ea",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:42.652649+00:00"
+      },
+      "off": {
+        "accounting": [],
+        "after_hash": "c5c370264d45f6218ce1e05173e0fedbc9c6d5391bd3a4387167bf6eada4a517",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"off\",\"obs\":{\"flank_rad\":[-3.107958439204703e-18,-3.107958439204703e-18],\"max_brightness_loss\":0.0,\"phase_sine_sha\":\"8913aeb6cc98525f129f5d85a2d68d30d08a23df864edb71b3e3d526fa21d867\",\"rms\":0.0}}"
+          }
+        ],
+        "before_hash": "123f725089ff70796896c1e28c9f07a72a93632f9f66629731f8353ede81316b",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/A",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[-3.107958439204703e-18,-3.107958439204703e-18],\"max_brightness_loss\":0.0,\"phase_sine_sha\":\"8913aeb6cc98525f129f5d85a2d68d30d08a23df864edb71b3e3d526fa21d867\",\"rms\":0.0}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"off\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "f66f8faf9c5b0316e6bf5fadb85fb464b1f28199dd492c154a38bcae15d589e4",
+        "receipt_hash": "76f9964860816e9456827d70e6e743fff9a3a24cccce4a49535b33158cc15593",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:42.784791+00:00"
+      },
+      "balanced": {
+        "accounting": [],
+        "after_hash": "e2bb1c3ae53f0f763f0a4f10e22f6216a667adc72f910d87606174f637f3249d",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"balanced\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0,\"phase_sine_sha\":\"8913aeb6cc98525f129f5d85a2d68d30d08a23df864edb71b3e3d526fa21d867\",\"rms\":0.0}}"
+          }
+        ],
+        "before_hash": "123f725089ff70796896c1e28c9f07a72a93632f9f66629731f8353ede81316b",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/A",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0,\"phase_sine_sha\":\"8913aeb6cc98525f129f5d85a2d68d30d08a23df864edb71b3e3d526fa21d867\",\"rms\":0.0}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"balanced\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "f66f8faf9c5b0316e6bf5fadb85fb464b1f28199dd492c154a38bcae15d589e4",
+        "receipt_hash": "9711ccf0a98e7fdf91429c4af505bd68f62039d04318bab30e234ebefb6f7ee1",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:42.935895+00:00"
+      },
+      "reverse": {
+        "accounting": [],
+        "after_hash": "7da78227f2f6af780142e0c24e8015830ecce11e35a568a46d22c0dbf4f298bc",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"reverse\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.001167226831779944,\"phase_sine_sha\":\"3a37a5de18747ea530e1d1840d714d46716028b79b01566d24b5ec591ba3a334\",\"rms\":0.005985470831995335}}"
+          }
+        ],
+        "before_hash": "123f725089ff70796896c1e28c9f07a72a93632f9f66629731f8353ede81316b",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/A",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.001167226831779944,\"phase_sine_sha\":\"3a37a5de18747ea530e1d1840d714d46716028b79b01566d24b5ec591ba3a334\",\"rms\":0.005985470831995335}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"reverse\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "f66f8faf9c5b0316e6bf5fadb85fb464b1f28199dd492c154a38bcae15d589e4",
+        "receipt_hash": "df21b01f8a7e627ad6893663b32a1c92148665aaa2fd97c4f2f9a6db2c0167fe",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:43.081097+00:00"
+      },
+      "no_local": {
+        "accounting": [],
+        "after_hash": "3c09c84fff80216fd478522689443d2ed3ee4423de6a192aef045dac09139a01",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"no_local\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0011799294883594325,\"phase_sine_sha\":\"59590d9826fdfa0d9ddb27ead2f811614f28bdef23fcc7b85fa46549ccfd0b0f\",\"rms\":0.006043307729854611}}"
+          }
+        ],
+        "before_hash": "123f725089ff70796896c1e28c9f07a72a93632f9f66629731f8353ede81316b",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/A",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0011799294883594325,\"phase_sine_sha\":\"59590d9826fdfa0d9ddb27ead2f811614f28bdef23fcc7b85fa46549ccfd0b0f\",\"rms\":0.006043307729854611}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"no_local\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "f66f8faf9c5b0316e6bf5fadb85fb464b1f28199dd492c154a38bcae15d589e4",
+        "receipt_hash": "174693a2c4138f0d43c9920bf8b2ae0daf3d8ef16a91f7bf15a93315935c411b",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:43.234839+00:00"
+      },
+      "no_flow": {
+        "accounting": [],
+        "after_hash": "875f3c56cbae858c8adefae63578143a14410c89f33103da69bfbb085698ffc6",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"no_flow\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":3.3306690738754696e-16,\"phase_sine_sha\":\"5b5ac7290e6b2156b7a9b2cfbdb0f6c578e1be316dba46e734c1627433af1157\",\"rms\":0.006124433088830681}}"
+          }
+        ],
+        "before_hash": "123f725089ff70796896c1e28c9f07a72a93632f9f66629731f8353ede81316b",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/A",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":3.3306690738754696e-16,\"phase_sine_sha\":\"5b5ac7290e6b2156b7a9b2cfbdb0f6c578e1be316dba46e734c1627433af1157\",\"rms\":0.006124433088830681}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"no_flow\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "f66f8faf9c5b0316e6bf5fadb85fb464b1f28199dd492c154a38bcae15d589e4",
+        "receipt_hash": "9660453f4ee75c4265372172593d7318f062bb050f12fee341278a623880ce5f",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:43.371979+00:00"
+      }
+    },
+    "B": {
+      "full": {
+        "accounting": [],
+        "after_hash": "beb88580e65fbe585ac5fe0612bb61a44d6f9c0bc0d2c6bd9917ea3e767c8c9d",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"full\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0004883235648749373,\"phase_sine_sha\":\"9b92c832f778a3a2732f743e34ee784974883f1977dcbd9af6fca9681384598b\",\"rms\":0.008449251696553648}}"
+          }
+        ],
+        "before_hash": "f4aeb0ca8345922864c056d0823e4490c6bbac9efee66e663feb30415576af1a",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/B",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0004883235648749373,\"phase_sine_sha\":\"9b92c832f778a3a2732f743e34ee784974883f1977dcbd9af6fca9681384598b\",\"rms\":0.008449251696553648}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"full\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "c167f24ef28494f6d546ee4a8c44394fd07e8814f3631e310e56cec8a19faf75",
+        "receipt_hash": "8fb934996b8afbbdc7ad8c9f370c98319182ee1cdbf9ef8d6fca90d7e7684bdc",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:44.207250+00:00"
+      },
+      "off": {
+        "accounting": [],
+        "after_hash": "6c7753aa1895efb7b2e01633169e0a142c98266c1294e184164bf3c69b8dafcb",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"off\",\"obs\":{\"flank_rad\":[-3.107958439204703e-18,-3.107958439204703e-18],\"max_brightness_loss\":0.0,\"phase_sine_sha\":\"2a0e323f3cb40a89a5381d6f63891f148a4ef89e523a1455104e75779f242a97\",\"rms\":0.0}}"
+          }
+        ],
+        "before_hash": "f4aeb0ca8345922864c056d0823e4490c6bbac9efee66e663feb30415576af1a",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/B",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[-3.107958439204703e-18,-3.107958439204703e-18],\"max_brightness_loss\":0.0,\"phase_sine_sha\":\"2a0e323f3cb40a89a5381d6f63891f148a4ef89e523a1455104e75779f242a97\",\"rms\":0.0}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"off\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "c167f24ef28494f6d546ee4a8c44394fd07e8814f3631e310e56cec8a19faf75",
+        "receipt_hash": "ddf89eda24aa490598a809687a930c1199699d34cc67211028b71321de2c4763",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:44.284599+00:00"
+      },
+      "balanced": {
+        "accounting": [],
+        "after_hash": "3ac06304af531bdabd44d0c522d0d1ba31d3acd102f1be33243448a54b900dab",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"balanced\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0,\"phase_sine_sha\":\"2a0e323f3cb40a89a5381d6f63891f148a4ef89e523a1455104e75779f242a97\",\"rms\":0.0}}"
+          }
+        ],
+        "before_hash": "f4aeb0ca8345922864c056d0823e4490c6bbac9efee66e663feb30415576af1a",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/B",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0,\"phase_sine_sha\":\"2a0e323f3cb40a89a5381d6f63891f148a4ef89e523a1455104e75779f242a97\",\"rms\":0.0}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"balanced\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "c167f24ef28494f6d546ee4a8c44394fd07e8814f3631e310e56cec8a19faf75",
+        "receipt_hash": "02addfbcc7ca4bc48a3b5f134d2f075386e99fbd35d98d8d83cc100e38098599",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:44.362096+00:00"
+      },
+      "reverse": {
+        "accounting": [],
+        "after_hash": "49853836b4678f12e666a7a9c4916c9c60605187c24e6139e24b46eb73b77e79",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"reverse\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0004883235648749373,\"phase_sine_sha\":\"443177679d00ca2163614a05f1d75eaff5c3576b5d0099702783b8cc01902ecf\",\"rms\":0.008449251696553648}}"
+          }
+        ],
+        "before_hash": "f4aeb0ca8345922864c056d0823e4490c6bbac9efee66e663feb30415576af1a",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/B",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0004883235648749373,\"phase_sine_sha\":\"443177679d00ca2163614a05f1d75eaff5c3576b5d0099702783b8cc01902ecf\",\"rms\":0.008449251696553648}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"reverse\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "c167f24ef28494f6d546ee4a8c44394fd07e8814f3631e310e56cec8a19faf75",
+        "receipt_hash": "eafca38af73f5db55d62e10c24c5411bc87e37d19e49d3fe515ad9134efa1f6f",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:44.441301+00:00"
+      },
+      "no_local": {
+        "accounting": [],
+        "after_hash": "cc7fc3878d5d581ef0804c99f6a0d78a0c7ed27c8a009287a284108fd9877b49",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"no_local\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.00048731411485958276,\"phase_sine_sha\":\"c562e9416c570b598c903da02dc03648dfa258eb9c6aab83d4f76c6205ea0c3d\",\"rms\":0.008540013784477916}}"
+          }
+        ],
+        "before_hash": "f4aeb0ca8345922864c056d0823e4490c6bbac9efee66e663feb30415576af1a",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/B",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.00048731411485958276,\"phase_sine_sha\":\"c562e9416c570b598c903da02dc03648dfa258eb9c6aab83d4f76c6205ea0c3d\",\"rms\":0.008540013784477916}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"no_local\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "c167f24ef28494f6d546ee4a8c44394fd07e8814f3631e310e56cec8a19faf75",
+        "receipt_hash": "27985c21648b2f4d5a34343c9133649188498905215c7c295faf8cf0ac882a2e",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:44.519919+00:00"
+      },
+      "no_flow": {
+        "accounting": [],
+        "after_hash": "eb681575b8d60af5b6952cac008f3f4f1651f95c27a602231f7a502d374ada29",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"no_flow\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":3.3306690738754696e-16,\"phase_sine_sha\":\"ee1fe8ece98c7fcf5d1175aa1a121497ffa2eef1a4b52231108b55e27597a497\",\"rms\":0.008468525729635856}}"
+          }
+        ],
+        "before_hash": "f4aeb0ca8345922864c056d0823e4490c6bbac9efee66e663feb30415576af1a",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/B",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":3.3306690738754696e-16,\"phase_sine_sha\":\"ee1fe8ece98c7fcf5d1175aa1a121497ffa2eef1a4b52231108b55e27597a497\",\"rms\":0.008468525729635856}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"no_flow\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "c167f24ef28494f6d546ee4a8c44394fd07e8814f3631e310e56cec8a19faf75",
+        "receipt_hash": "c8c82e41b3ec468c5a6e6f621f490445a5566c42d22545b1ad9587bd168f0ddf",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:44.599050+00:00"
+      }
+    },
+    "C": {
+      "full": {
+        "accounting": [],
+        "after_hash": "1f681c4219adb0ec604f28675473a16f7f1df44b486800e4e51fc7e88391c12a",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"full\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0004979793733537186,\"phase_sine_sha\":\"a7592fa70621b15f8357332b315ef9248edffcfd8c7d9b8c56ea8b928f15ddd3\",\"rms\":0.00959475189964128}}"
+          }
+        ],
+        "before_hash": "91ee9adbf84a5f6324db5acd49a87418d6c9e906ae14cd3b8c6af7442e803b67",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/C",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0004979793733537186,\"phase_sine_sha\":\"a7592fa70621b15f8357332b315ef9248edffcfd8c7d9b8c56ea8b928f15ddd3\",\"rms\":0.00959475189964128}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"full\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "cf1b84f3850f8e3518b08cf7bd22d502b54834f92d551df190aa55d50349ec21",
+        "receipt_hash": "e625280e9eed8d4a68eee6abd3cf0b57a459980a69dc7b268ddc739af8edc90a",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:45.514024+00:00"
+      },
+      "off": {
+        "accounting": [],
+        "after_hash": "0888aa7c35eef38b48fe522be961b10df6ee6a1e256295dcf960a073b9dabc12",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"off\",\"obs\":{\"flank_rad\":[-3.107958439204703e-18,-3.107958439204703e-18],\"max_brightness_loss\":0.0,\"phase_sine_sha\":\"255c3a22d46b57e3f291eac23e404ce7b331400041930a0b43eb777bf8ed06fb\",\"rms\":0.0}}"
+          }
+        ],
+        "before_hash": "91ee9adbf84a5f6324db5acd49a87418d6c9e906ae14cd3b8c6af7442e803b67",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/C",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[-3.107958439204703e-18,-3.107958439204703e-18],\"max_brightness_loss\":0.0,\"phase_sine_sha\":\"255c3a22d46b57e3f291eac23e404ce7b331400041930a0b43eb777bf8ed06fb\",\"rms\":0.0}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"off\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "cf1b84f3850f8e3518b08cf7bd22d502b54834f92d551df190aa55d50349ec21",
+        "receipt_hash": "c49fc5945092a2862a26f22353682bdc701d78796faa70fda452ece440570a30",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:45.625112+00:00"
+      },
+      "balanced": {
+        "accounting": [],
+        "after_hash": "7af30dc8b9c427d219d51a2a94c8eb0994d00f9bb0fe6134d4e9d80e4ab11af7",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"balanced\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0,\"phase_sine_sha\":\"255c3a22d46b57e3f291eac23e404ce7b331400041930a0b43eb777bf8ed06fb\",\"rms\":0.0}}"
+          }
+        ],
+        "before_hash": "91ee9adbf84a5f6324db5acd49a87418d6c9e906ae14cd3b8c6af7442e803b67",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/C",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0,\"phase_sine_sha\":\"255c3a22d46b57e3f291eac23e404ce7b331400041930a0b43eb777bf8ed06fb\",\"rms\":0.0}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"balanced\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "cf1b84f3850f8e3518b08cf7bd22d502b54834f92d551df190aa55d50349ec21",
+        "receipt_hash": "27b735bf8525884dfe8ed431dac58ade54540d26371dada9ffd9d3a6055056e7",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:45.775927+00:00"
+      },
+      "reverse": {
+        "accounting": [],
+        "after_hash": "8f2f01c874d9a7955c9fed2f77ceff820eafd9ffdb23ae2fda864911dad8f935",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"reverse\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0004979793733537186,\"phase_sine_sha\":\"34d88150c23d2eab733b5d5b2c14dbcfbcaf227a997e582abec7636407de0047\",\"rms\":0.00959475189964128}}"
+          }
+        ],
+        "before_hash": "91ee9adbf84a5f6324db5acd49a87418d6c9e906ae14cd3b8c6af7442e803b67",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/C",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0004979793733537186,\"phase_sine_sha\":\"34d88150c23d2eab733b5d5b2c14dbcfbcaf227a997e582abec7636407de0047\",\"rms\":0.00959475189964128}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"reverse\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "cf1b84f3850f8e3518b08cf7bd22d502b54834f92d551df190aa55d50349ec21",
+        "receipt_hash": "ae5ac6cd51298fd6838201114be06f04bfa833ed2d54544ab0c2c1acc153674a",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:45.927258+00:00"
+      },
+      "no_local": {
+        "accounting": [],
+        "after_hash": "0ff116b25223cfa08430cf22aea983b2730cdf2fdda1b7bec818e5d218bbd43e",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"no_local\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0005079235634883883,\"phase_sine_sha\":\"0159afb0913ba75286447135d6d5a4210755d206da5aa6de964d97370ce6c0e8\",\"rms\":0.009672815705115023}}"
+          }
+        ],
+        "before_hash": "91ee9adbf84a5f6324db5acd49a87418d6c9e906ae14cd3b8c6af7442e803b67",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/C",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0005079235634883883,\"phase_sine_sha\":\"0159afb0913ba75286447135d6d5a4210755d206da5aa6de964d97370ce6c0e8\",\"rms\":0.009672815705115023}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"no_local\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "cf1b84f3850f8e3518b08cf7bd22d502b54834f92d551df190aa55d50349ec21",
+        "receipt_hash": "16f0202b28f493c32d78f72adbcf13abe75a6fff8a680561b3074e907460caf9",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:46.028638+00:00"
+      },
+      "no_flow": {
+        "accounting": [],
+        "after_hash": "ab0f965831a3cf5e031c5dce7805693ec66b43cb9ddd08326a008cf767c0c216",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"no_flow\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":3.3306690738754696e-16,\"phase_sine_sha\":\"12efba0de2fdee9dad7a79f01cb655f29b3037ec88c9030c338ff884fa27138c\",\"rms\":0.00982826313322661}}"
+          }
+        ],
+        "before_hash": "91ee9adbf84a5f6324db5acd49a87418d6c9e906ae14cd3b8c6af7442e803b67",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/C",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":3.3306690738754696e-16,\"phase_sine_sha\":\"12efba0de2fdee9dad7a79f01cb655f29b3037ec88c9030c338ff884fa27138c\",\"rms\":0.00982826313322661}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"no_flow\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "cf1b84f3850f8e3518b08cf7bd22d502b54834f92d551df190aa55d50349ec21",
+        "receipt_hash": "c65c80e680d138a6cbeb9b7f0ebffb437f71e1bcdffce424e517b4b590df78fc",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:46.172085+00:00"
+      }
+    },
+    "D": {
+      "full": {
+        "accounting": [],
+        "after_hash": "895a84df8713e57c81b9ca1ecd0c5f4aeaef484b39cbf5da4a19284a1d103aa8",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"full\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0010958657938540117,\"phase_sine_sha\":\"a356a75a62a93e82ab76683ba0e26fb766b5d44390645aabe30c3503de18f3f2\",\"rms\":0.007235989948961439}}"
+          }
+        ],
+        "before_hash": "6553aff81aadf0540ea3370b86fe697657baa881caf154ccb1f8996ce3d60748",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/D",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0010958657938540117,\"phase_sine_sha\":\"a356a75a62a93e82ab76683ba0e26fb766b5d44390645aabe30c3503de18f3f2\",\"rms\":0.007235989948961439}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"full\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "2289d04bde68f85e9301015332e870697e57b561975f1efa35415d88ef9a359b",
+        "receipt_hash": "a600b99ab2b5ad5110431bdf54afa761570063320908c302556674e6c8bc8a9d",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:47.822770+00:00"
+      },
+      "off": {
+        "accounting": [],
+        "after_hash": "4f493403b8e2d359aea350322818851880b3fe709b4f8dd96a53258fe0a7a6dd",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"off\",\"obs\":{\"flank_rad\":[-3.107958439204703e-18,-3.107958439204703e-18],\"max_brightness_loss\":0.0,\"phase_sine_sha\":\"34b4d54904f0c46c318c50b1278c31ee1df47cfaa6137cf3bfbf9a548748c28a\",\"rms\":0.0}}"
+          }
+        ],
+        "before_hash": "6553aff81aadf0540ea3370b86fe697657baa881caf154ccb1f8996ce3d60748",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/D",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[-3.107958439204703e-18,-3.107958439204703e-18],\"max_brightness_loss\":0.0,\"phase_sine_sha\":\"34b4d54904f0c46c318c50b1278c31ee1df47cfaa6137cf3bfbf9a548748c28a\",\"rms\":0.0}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"off\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "2289d04bde68f85e9301015332e870697e57b561975f1efa35415d88ef9a359b",
+        "receipt_hash": "e943118e6f139cb0438fc15f9886506f679b17fc560e9d4f1b446be691e53563",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:47.952807+00:00"
+      },
+      "balanced": {
+        "accounting": [],
+        "after_hash": "e1d59078207e7085cae0ed3f38dd541bf0b5742bc3f98232ac93b19d1e1b1182",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"balanced\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0,\"phase_sine_sha\":\"34b4d54904f0c46c318c50b1278c31ee1df47cfaa6137cf3bfbf9a548748c28a\",\"rms\":0.0}}"
+          }
+        ],
+        "before_hash": "6553aff81aadf0540ea3370b86fe697657baa881caf154ccb1f8996ce3d60748",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/D",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0,\"phase_sine_sha\":\"34b4d54904f0c46c318c50b1278c31ee1df47cfaa6137cf3bfbf9a548748c28a\",\"rms\":0.0}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"balanced\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "2289d04bde68f85e9301015332e870697e57b561975f1efa35415d88ef9a359b",
+        "receipt_hash": "856a17472c781c47e3f838e92c5a99d1dabb4a8fce4e8cc7b6093a92aed34063",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:48.076882+00:00"
+      },
+      "reverse": {
+        "accounting": [],
+        "after_hash": "17d3522ad8d01df725d502fde4a343bbf554f55fdac968e3d65bf18d96820f39",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"reverse\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0010958657938540117,\"phase_sine_sha\":\"90f3da7a564adddcc3716a37cadebfc94b3aa451704d8166f82154452ce97fd5\",\"rms\":0.007235989948961439}}"
+          }
+        ],
+        "before_hash": "6553aff81aadf0540ea3370b86fe697657baa881caf154ccb1f8996ce3d60748",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/D",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0010958657938540117,\"phase_sine_sha\":\"90f3da7a564adddcc3716a37cadebfc94b3aa451704d8166f82154452ce97fd5\",\"rms\":0.007235989948961439}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"reverse\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "2289d04bde68f85e9301015332e870697e57b561975f1efa35415d88ef9a359b",
+        "receipt_hash": "05f4cf1de790dcadc3194bc4147395341f23347ea045789b7b985e1f2954017f",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:48.218921+00:00"
+      },
+      "no_local": {
+        "accounting": [],
+        "after_hash": "1b8c94cde95dbec6bd93fbbe816217863b9a560e720f98f14450783817b7b399",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"no_local\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0011034072065760903,\"phase_sine_sha\":\"63fc0650dcaedf77a9dbb9113a9232e1cdf780255167b9b11fb19b238e038f3c\",\"rms\":0.0073271209659051435}}"
+          }
+        ],
+        "before_hash": "6553aff81aadf0540ea3370b86fe697657baa881caf154ccb1f8996ce3d60748",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/D",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0011034072065760903,\"phase_sine_sha\":\"63fc0650dcaedf77a9dbb9113a9232e1cdf780255167b9b11fb19b238e038f3c\",\"rms\":0.0073271209659051435}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"no_local\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "2289d04bde68f85e9301015332e870697e57b561975f1efa35415d88ef9a359b",
+        "receipt_hash": "a7cc2335b2e03d0c7223186f881c8df373cf043311ec9fc4a525e03f512f1679",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:48.361026+00:00"
+      },
+      "no_flow": {
+        "accounting": [],
+        "after_hash": "9ce1788cba597abb1a91038aa8d1b8ae2d4455980e21ba31b5e7f1405777c5b3",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"no_flow\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":3.3306690738754696e-16,\"phase_sine_sha\":\"cb32b50d8bdb1e2ca14bc2684d386564ef24bd223b8c0fc8a2977d106ee44283\",\"rms\":0.007299372382143815}}"
+          }
+        ],
+        "before_hash": "6553aff81aadf0540ea3370b86fe697657baa881caf154ccb1f8996ce3d60748",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/D",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":3.3306690738754696e-16,\"phase_sine_sha\":\"cb32b50d8bdb1e2ca14bc2684d386564ef24bd223b8c0fc8a2977d106ee44283\",\"rms\":0.007299372382143815}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"no_flow\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "2289d04bde68f85e9301015332e870697e57b561975f1efa35415d88ef9a359b",
+        "receipt_hash": "a58f41c03fd23eb62728e658e0d027a5eef26c3cb275015d933a39e5d14d9749",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:48.508062+00:00"
+      }
+    },
+    "E": {
+      "full": {
+        "accounting": [],
+        "after_hash": "cce391200a6d231a2aa4475353ab7961a6a379deeeb11d36e0bbf14416085ff1",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"full\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.000562167458350471,\"phase_sine_sha\":\"812096027ef243e7e6c0a2b2e7dd05b2b3c290a725ff1bc0f031bc2d3e5a2f46\",\"rms\":0.009421157391830174}}"
+          }
+        ],
+        "before_hash": "a9714802f014d7a5109db3e10242383eef625a796077204a3ecff95593f4edae",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/E",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.000562167458350471,\"phase_sine_sha\":\"812096027ef243e7e6c0a2b2e7dd05b2b3c290a725ff1bc0f031bc2d3e5a2f46\",\"rms\":0.009421157391830174}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"full\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "28e94c368d10dfb714d25e3f65983b05bfa08adb97518623961ebb25b2c3f6f5",
+        "receipt_hash": "d9d445aa2e18a9fc3f3136ea892d719d4ab6eb7744408d2b0ad7512d00bfc6d5",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:50.172420+00:00"
+      },
+      "off": {
+        "accounting": [],
+        "after_hash": "ebff986d65c09ca8249191f9626caf2217c35b36e3e308defde3ba85bb4fe609",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"off\",\"obs\":{\"flank_rad\":[-3.107958439204703e-18,-3.107958439204703e-18],\"max_brightness_loss\":0.0,\"phase_sine_sha\":\"9914ed659fb101b06905e3030dce17ce3ca751605de20d24a069f49d8c9b5bfe\",\"rms\":0.0}}"
+          }
+        ],
+        "before_hash": "a9714802f014d7a5109db3e10242383eef625a796077204a3ecff95593f4edae",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/E",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[-3.107958439204703e-18,-3.107958439204703e-18],\"max_brightness_loss\":0.0,\"phase_sine_sha\":\"9914ed659fb101b06905e3030dce17ce3ca751605de20d24a069f49d8c9b5bfe\",\"rms\":0.0}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"off\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "28e94c368d10dfb714d25e3f65983b05bfa08adb97518623961ebb25b2c3f6f5",
+        "receipt_hash": "80674ae2a885ce2e97937b7dbffc1deee00027e4a7ba02bde40f2d0bf006998f",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:50.377754+00:00"
+      },
+      "balanced": {
+        "accounting": [],
+        "after_hash": "26298a285de6c6c2f9b30a33ee435543815afd13dcdae44f4c266aa8ad84c4d3",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"balanced\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0,\"phase_sine_sha\":\"9914ed659fb101b06905e3030dce17ce3ca751605de20d24a069f49d8c9b5bfe\",\"rms\":0.0}}"
+          }
+        ],
+        "before_hash": "a9714802f014d7a5109db3e10242383eef625a796077204a3ecff95593f4edae",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/E",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0,\"phase_sine_sha\":\"9914ed659fb101b06905e3030dce17ce3ca751605de20d24a069f49d8c9b5bfe\",\"rms\":0.0}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"balanced\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "28e94c368d10dfb714d25e3f65983b05bfa08adb97518623961ebb25b2c3f6f5",
+        "receipt_hash": "3d66998e6ce414639e694d65bd4acaf5f10ebc488b5e88b46971f03790d5e048",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:50.539324+00:00"
+      },
+      "reverse": {
+        "accounting": [],
+        "after_hash": "b8abc509806a6518fc15cf36e96747bcff2bd91b922fc16270c4b209abe6b58b",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"reverse\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.000562167458350471,\"phase_sine_sha\":\"7755ae5c519bbc2cee539687d0c4f3606b90027c826a9fb2bd2ef806d5785dfd\",\"rms\":0.009421157391830174}}"
+          }
+        ],
+        "before_hash": "a9714802f014d7a5109db3e10242383eef625a796077204a3ecff95593f4edae",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/E",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.000562167458350471,\"phase_sine_sha\":\"7755ae5c519bbc2cee539687d0c4f3606b90027c826a9fb2bd2ef806d5785dfd\",\"rms\":0.009421157391830174}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"reverse\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "28e94c368d10dfb714d25e3f65983b05bfa08adb97518623961ebb25b2c3f6f5",
+        "receipt_hash": "78b4891134476868c42fa02c83559c4c26c4c2c5cecf243fb65a2e08da9bc8b3",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:50.708975+00:00"
+      },
+      "no_local": {
+        "accounting": [],
+        "after_hash": "b0f53d6e651074d5b75daf07da690b81dcc06e225e2a79815ad341d0389f5d32",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"no_local\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0005599094661155046,\"phase_sine_sha\":\"12637321fabf2cf52176c45c32514db42e3c1bb7c0a9d2c35cad8245bc0b8c97\",\"rms\":0.009514536877815635}}"
+          }
+        ],
+        "before_hash": "a9714802f014d7a5109db3e10242383eef625a796077204a3ecff95593f4edae",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/E",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0005599094661155046,\"phase_sine_sha\":\"12637321fabf2cf52176c45c32514db42e3c1bb7c0a9d2c35cad8245bc0b8c97\",\"rms\":0.009514536877815635}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"no_local\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "28e94c368d10dfb714d25e3f65983b05bfa08adb97518623961ebb25b2c3f6f5",
+        "receipt_hash": "0c73892f882a56f5c2c76154d16eeea7ec97dce8fb2791adcce74d38a1ed0d8a",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:50.881715+00:00"
+      },
+      "no_flow": {
+        "accounting": [],
+        "after_hash": "0c0d23334c79d4899c93ed808409baec0077ffcd12cb38464c168eea30df625d",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"no_flow\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":3.3306690738754696e-16,\"phase_sine_sha\":\"1765d3248da727226a6dd7867fcae127e2a628b026ce39f7f5d37c8f6f11b15e\",\"rms\":0.00944269909621595}}"
+          }
+        ],
+        "before_hash": "a9714802f014d7a5109db3e10242383eef625a796077204a3ecff95593f4edae",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/E",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":3.3306690738754696e-16,\"phase_sine_sha\":\"1765d3248da727226a6dd7867fcae127e2a628b026ce39f7f5d37c8f6f11b15e\",\"rms\":0.00944269909621595}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"no_flow\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "28e94c368d10dfb714d25e3f65983b05bfa08adb97518623961ebb25b2c3f6f5",
+        "receipt_hash": "0833e8290a6c63ea78f83dbefadabef083db409a488cf115d2c8fe63d70d834b",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:51.069701+00:00"
+      }
+    },
+    "F": {
+      "full": {
+        "accounting": [],
+        "after_hash": "0892029b44daf6ccd80762413794b3cddbc739e4fbd6c48046695883498a8103",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"full\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.016397136188358807,\"phase_sine_sha\":\"c3c44222bf9593c47564211b2f76290a8ff05df692db9167b4fc5e28f7f5737b\",\"rms\":0.007413455947379994}}"
+          }
+        ],
+        "before_hash": "a5e21ea1e7f554f9951b9d463db73ff25d95a101d420b6b9fa336fc1dd071a6d",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/F",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.016397136188358807,\"phase_sine_sha\":\"c3c44222bf9593c47564211b2f76290a8ff05df692db9167b4fc5e28f7f5737b\",\"rms\":0.007413455947379994}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"full\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "f42cc6e1fce0311c22644fb2f6a36f60980a7a96a5d4849f74f72f0fde666db8",
+        "receipt_hash": "2d10c31244e36fe7f40576746f44205c717e5b3ad158fb1ad700c28cb8921c87",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:52.573224+00:00"
+      },
+      "off": {
+        "accounting": [],
+        "after_hash": "0e0c4645b6b899d1ba1f197c7efdb4fe4d414f8f1da533cd0dc48b69e7e20e37",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"off\",\"obs\":{\"flank_rad\":[-3.107958439204703e-18,-3.107958439204703e-18],\"max_brightness_loss\":0.0,\"phase_sine_sha\":\"74ad040475ba3d4aac1053a289121a2c5922daac47e395648debf7165ec7e08f\",\"rms\":0.0}}"
+          }
+        ],
+        "before_hash": "a5e21ea1e7f554f9951b9d463db73ff25d95a101d420b6b9fa336fc1dd071a6d",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/F",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[-3.107958439204703e-18,-3.107958439204703e-18],\"max_brightness_loss\":0.0,\"phase_sine_sha\":\"74ad040475ba3d4aac1053a289121a2c5922daac47e395648debf7165ec7e08f\",\"rms\":0.0}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"off\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "f42cc6e1fce0311c22644fb2f6a36f60980a7a96a5d4849f74f72f0fde666db8",
+        "receipt_hash": "2c8db9c57c5148859c4f35070095a3af2e44f410a7bf195bba4631d19c707578",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:52.656773+00:00"
+      },
+      "balanced": {
+        "accounting": [],
+        "after_hash": "c7cc7c6f50b84ec410c107d3b110a1c5854cf7da64f9fefff94f6f9b75f52ecf",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"balanced\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0,\"phase_sine_sha\":\"74ad040475ba3d4aac1053a289121a2c5922daac47e395648debf7165ec7e08f\",\"rms\":0.0}}"
+          }
+        ],
+        "before_hash": "a5e21ea1e7f554f9951b9d463db73ff25d95a101d420b6b9fa336fc1dd071a6d",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/F",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.0,\"phase_sine_sha\":\"74ad040475ba3d4aac1053a289121a2c5922daac47e395648debf7165ec7e08f\",\"rms\":0.0}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"balanced\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "f42cc6e1fce0311c22644fb2f6a36f60980a7a96a5d4849f74f72f0fde666db8",
+        "receipt_hash": "ce1dfb125384cd42eeb73fac9a201d33fdced6a195d910a7c34610762849ff8d",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:52.729658+00:00"
+      },
+      "reverse": {
+        "accounting": [],
+        "after_hash": "e47886fa33f2e8c4e591f03027d23b58aee310c6ff9da97687b3206c8e64898a",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"reverse\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.016397136188358807,\"phase_sine_sha\":\"272299c252e100dc94e2174189d812557e855980b666f84d3be72a03979cee96\",\"rms\":0.007413455947379994}}"
+          }
+        ],
+        "before_hash": "a5e21ea1e7f554f9951b9d463db73ff25d95a101d420b6b9fa336fc1dd071a6d",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/F",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.016397136188358807,\"phase_sine_sha\":\"272299c252e100dc94e2174189d812557e855980b666f84d3be72a03979cee96\",\"rms\":0.007413455947379994}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"reverse\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "f42cc6e1fce0311c22644fb2f6a36f60980a7a96a5d4849f74f72f0fde666db8",
+        "receipt_hash": "3c61e4509051b0806366f3b73588a7251d794c8d08d800ad9aa91253b721aa21",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:52.799696+00:00"
+      },
+      "no_local": {
+        "accounting": [],
+        "after_hash": "4aa0e3e81217b4d97c8eff66ababcf36384e2219c828493d4d43e6c3eb3cbd69",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"no_local\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.016130353170640932,\"phase_sine_sha\":\"cc3e3dea5d925eaba324adb47e9accd33693982869f293edbff6f78357c5a1ab\",\"rms\":0.007510885883764556}}"
+          }
+        ],
+        "before_hash": "a5e21ea1e7f554f9951b9d463db73ff25d95a101d420b6b9fa336fc1dd071a6d",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/F",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":0.016130353170640932,\"phase_sine_sha\":\"cc3e3dea5d925eaba324adb47e9accd33693982869f293edbff6f78357c5a1ab\",\"rms\":0.007510885883764556}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"no_local\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "f42cc6e1fce0311c22644fb2f6a36f60980a7a96a5d4849f74f72f0fde666db8",
+        "receipt_hash": "314f77d818fabc3641c52a3d89e76808b5b555ab209fd0977655d316fee07fd8",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:52.863327+00:00"
+      },
+      "no_flow": {
+        "accounting": [],
+        "after_hash": "b40b13cb0577558e7e596865a6f7a30fbf442dc5afeeaf92bab76dd39cfd6611",
+        "applied_events": [
+          {
+            "kind": "replace",
+            "law": "mixture@1",
+            "provenance": "WORLD",
+            "target": "data",
+            "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no measured flow\",\"unknown moment\",\"effective fractions\"],\"mode\":\"no_flow\",\"obs\":{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":3.3306690738754696e-16,\"phase_sine_sha\":\"041185cf6e00adf4e0d0abebb30745e011af1ab87db993e8ba538649e2839f93\",\"rms\":0.0075832298806492145}}"
+          }
+        ],
+        "before_hash": "a5e21ea1e7f554f9951b9d463db73ff25d95a101d420b6b9fa336fc1dd071a6d",
+        "domain": "two_component",
+        "dt": 1.0,
+        "emitted_observation": {
+          "actor": "alice",
+          "channel": "signal",
+          "delivered_revision": 1,
+          "frame": "anatomy/F",
+          "provenance": "counterfactual",
+          "readings_json": "{\"flank_rad\":[0.010033130537613292,-0.010033130537613294],\"max_brightness_loss\":3.3306690738754696e-16,\"phase_sine_sha\":\"041185cf6e00adf4e0d0abebb30745e011af1ab87db993e8ba538649e2839f93\",\"rms\":0.0075832298806492145}",
+          "sampled_revision": 1,
+          "uncertainty": "uncalibrated",
+          "virtual_time": 1.0
+        },
+        "exogenous_events": [],
+        "intent": {
+          "actor": "alice",
+          "expected_revision": null,
+          "kind": "measure",
+          "params_json": "{\"mode\":\"no_flow\"}"
+        },
+        "law_versions": [
+          [
+            "mixture",
+            "1"
+          ]
+        ],
+        "previous_receipt_hash": "f42cc6e1fce0311c22644fb2f6a36f60980a7a96a5d4849f74f72f0fde666db8",
+        "receipt_hash": "a1d695d758da9095197cf2230d8b00a8e93e448e7fd450146f0c912ef212b168",
+        "seed": 233,
+        "sequence": 1,
+        "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+        "uncertainty": [
+          "no measured flow",
+          "unknown moment",
+          "effective fractions"
+        ],
+        "validation": {
+          "accepted": true,
+          "reason": "accepted"
+        },
+        "verifier": {
+          "checks": [
+            "identity",
+            "clock",
+            "resource bounds",
+            "accounting"
+          ],
+          "ok": true
+        },
+        "virtual_time": 1.0,
+        "wall_time": "2026-12-18T09:42:52.924140+00:00"
+      }
+    }
+  },
+  "analytic": [
+    {
+      "shift": -0.1,
+      "contrast": -0.2,
+      "phase": [
+        0.010033130537613294,
+        -0.010033130537613292
+      ]
+    },
+    {
+      "shift": -0.1,
+      "contrast": 0,
+      "phase": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "shift": -0.1,
+      "contrast": 0.2,
+      "phase": [
+        -0.010033130537613294,
+        0.010033130537613292
+      ]
+    },
+    {
+      "shift": 0,
+      "contrast": -0.2,
+      "phase": [
+        3.107958439204703e-18,
+        3.107958439204703e-18
+      ]
+    },
+    {
+      "shift": 0,
+      "contrast": 0,
+      "phase": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "shift": 0,
+      "contrast": 0.2,
+      "phase": [
+        -3.107958439204703e-18,
+        -3.107958439204703e-18
+      ]
+    },
+    {
+      "shift": 0.1,
+      "contrast": -0.2,
+      "phase": [
+        -0.010033130537613292,
+        0.010033130537613294
+      ]
+    },
+    {
+      "shift": 0.1,
+      "contrast": 0,
+      "phase": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "shift": 0.1,
+      "contrast": 0.2,
+      "phase": [
+        0.010033130537613292,
+        -0.010033130537613294
+      ]
+    }
+  ],
+  "pete": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+  "lab": "df8c614599dfd124cff3b0fa500fc4808a2de56e8c20dd1b46cc0267e0435c41",
+  "code": "b9ed894bb038d354d3eafd4bf64e31a65574725648829dba4a7754a79db063fa",
+  "interventions": [
+    {
+      "id": "encoded",
+      "predictions": {
+        "nominal": 1.0,
+        "balanced": 0.0,
+        "reverse": -1.0
+      }
+    },
+    {
+      "id": "boundary",
+      "predictions": {
+        "nominal": 1.0,
+        "balanced": 1.0,
+        "reverse": 1.0
+      }
+    },
+    {
+      "id": "neural",
+      "predictions": {
+        "nominal": 1.0,
+        "balanced": 1.0,
+        "reverse": 1.0
+      }
+    },
+    {
+      "id": "mixture",
+      "predictions": {
+        "nominal": 1.0,
+        "balanced": 0.5,
+        "reverse": 0.0
+      }
+    }
+  ],
+  "decision": {
+    "status": "SELECTED",
+    "choice": {
+      "sensor": "balanced",
+      "separated_pairs": 5,
+      "cost": 1,
+      "resolution": 0.01,
+      "span": 1.0
+    },
+    "choices": [
+      {
+        "sensor": "nominal",
+        "separated_pairs": 0,
+        "cost": 1,
+        "resolution": 0.01,
+        "span": 0.0
+      },
+      {
+        "sensor": "reverse",
+        "separated_pairs": 5,
+        "cost": 1,
+        "resolution": 0.01,
+        "span": 2.0
+      },
+      {
+        "sensor": "balanced",
+        "separated_pairs": 5,
+        "cost": 1,
+        "resolution": 0.01,
+        "span": 1.0
+      }
+    ],
+    "remaining_budget": 0
+  }
+}

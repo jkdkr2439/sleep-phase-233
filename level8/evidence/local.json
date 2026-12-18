@@ -1,0 +1,106 @@
+{
+  "start": "2026-12-18T11:48:33.196470+00:00",
+  "end": "2026-12-18T11:48:55.233162+00:00",
+  "rows": [
+    {
+      "person": "N",
+      "sha": "13bd03e0defdb379213f11bf47b6b12a705dd896e563aa000ad4ebf09a5bda28",
+      "expected": -5.277357344783685e-06,
+      "loops": [
+        {
+          "unscaled_divergence": 4.440892098500626e-16,
+          "scale": 1.741380245925615,
+          "net_vertical": 4.440892098500626e-15,
+          "supported_vertical": 56515
+        },
+        {
+          "unscaled_divergence": 3.3306690738754696e-16,
+          "scale": 2.0,
+          "net_vertical": 8.881784197001252e-16,
+          "supported_vertical": 12908
+        }
+      ],
+      "reg": {
+        "t1": {
+          "before": 0.1262173064400593,
+          "after": 0.4590011360824344,
+          "wrong": 0.41779377572162246,
+          "flag": false
+        },
+        "t2": {
+          "before": 0.12207041358451767,
+          "after": 0.4545670648931922,
+          "wrong": 0.44229832841269034,
+          "flag": false
+        }
+      }
+    },
+    {
+      "person": "O",
+      "sha": "03f5f7ffb2dbc6adb8534f4a6b6849c83dc0f8fd5fb4e4b900766c20da490cea",
+      "expected": 7.76100621921471e-06,
+      "loops": [
+        {
+          "unscaled_divergence": 4.440892098500626e-16,
+          "scale": 1.942279106382055,
+          "net_vertical": 4.440892098500626e-15,
+          "supported_vertical": 62311
+        },
+        {
+          "unscaled_divergence": 3.3306690738754696e-16,
+          "scale": 2.0,
+          "net_vertical": 8.881784197001252e-16,
+          "supported_vertical": 13254
+        }
+      ],
+      "reg": {
+        "t1": {
+          "before": 0.12906130920487338,
+          "after": 0.38461637660676007,
+          "wrong": 0.38749158387013044,
+          "flag": true
+        },
+        "t2": {
+          "before": 0.1186271695978567,
+          "after": 0.435947429917296,
+          "wrong": 0.39823876654658075,
+          "flag": false
+        }
+      }
+    },
+    {
+      "person": "P",
+      "sha": "8f4e54204e3678b7d2fab4148530809dc4c0039feb2df5172a34308d1ac2dd85",
+      "expected": 1.7555849871171472e-06,
+      "loops": [
+        {
+          "unscaled_divergence": 3.3306690738754696e-16,
+          "scale": 1.8048865071999556,
+          "net_vertical": 3.552713678800501e-15,
+          "supported_vertical": 52852
+        },
+        {
+          "unscaled_divergence": 3.3306690738754696e-16,
+          "scale": 2.0,
+          "net_vertical": 6.661338147750939e-16,
+          "supported_vertical": 11253
+        }
+      ],
+      "reg": {
+        "t1": {
+          "before": 0.2609350757596883,
+          "after": 0.5012596132985478,
+          "wrong": 0.42312348853796056,
+          "flag": false
+        },
+        "t2": {
+          "before": 0.21023985879722623,
+          "after": 0.4783072031202209,
+          "wrong": 0.3885861156469673,
+          "flag": false
+        }
+      }
+    }
+  ],
+  "code": "d7ffe8c5d1be5054bf4642621f14344c63df4a9fcaa61360544f7010ca133c3f"
+}

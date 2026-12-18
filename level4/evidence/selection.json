@@ -1,0 +1,1791 @@
+{
+  "utc": "2026-12-18T09:53:54.812231+00:00",
+  "tag": "d2514e77f6aec06b912ec366536d9bc08a62dc92",
+  "code": "55b4148982f10140a8ea5879c4198c7db9abc758484ec72e17e64c7937107926",
+  "candidates": [
+    {
+      "k": "A",
+      "ses": 1,
+      "t": "20160712T2255",
+      "original": "20160713T2255",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00003/ses-1/sub-00003_ses-1_task-sleep_acq-20160712T2255.txt",
+        "size": 1217,
+        "sha": "2fdedf2b0284fc430dd4d89fce94a204545c3d9ad204fde162ba6c9626c056c5"
+      },
+      "image": {
+        "path": "sub-00003/ses-1/func-complex/sub-00003_ses-1_task-sleep_acq-20160712T2255_bold.nii.gz",
+        "size": 2467098492,
+        "sha": "f2a922a9d377bcf26b70b3abd83ba3082652547b594ef66b53823aa9734079da"
+      },
+      "volumes": 940,
+      "eligible": 0
+    },
+    {
+      "k": "A",
+      "ses": 1,
+      "t": "20160712T2350",
+      "original": "20160713T2255",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00003/ses-1/sub-00003_ses-1_task-sleep_acq-20160712T2350.txt",
+        "size": 497,
+        "sha": "00ea9bb455bbac6aa0d38095247aaf58f8d3aec40e38c3ec2f84d9b40f243b53"
+      },
+      "image": {
+        "path": "sub-00003/ses-1/func-complex/sub-00003_ses-1_task-sleep_acq-20160712T2350_bold.nii.gz",
+        "size": 902584963,
+        "sha": "122c2e3b6ade8f000e2ed789a40bd0ce7b3dd7dbd05c6b101889c3ea9549a123"
+      },
+      "volumes": 345,
+      "eligible": 39
+    },
+    {
+      "k": "A",
+      "ses": 1,
+      "t": "20160713T0013",
+      "original": "20160713T2255",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00003/ses-1/sub-00003_ses-1_task-sleep_acq-20160713T0013.txt",
+        "size": 2033,
+        "sha": "2858d8b372d5c9d686aa412b4c3f3ae647d6bde00d471a1f5f86254c1d5b92c6"
+      },
+      "image": {
+        "path": "sub-00003/ses-1/func-complex/sub-00003_ses-1_task-sleep_acq-20160713T0013_bold.nii.gz",
+        "size": 4235700720,
+        "sha": "864fa44a93eefdddc863e91cbc4155ad328c1a40a42aff4a963e36a72efee8c2"
+      },
+      "volumes": 1619,
+      "eligible": 1042
+    },
+    {
+      "k": "A",
+      "ses": 1,
+      "t": "20160713T0142",
+      "original": "20160713T2255",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00003/ses-1/sub-00003_ses-1_task-sleep_acq-20160713T0142.txt",
+        "size": 341,
+        "sha": "145755916a6964e71d10457e75d9135a007ae854710d4112a41b52233748c33d"
+      },
+      "image": {
+        "path": "sub-00003/ses-1/func-complex/sub-00003_ses-1_task-sleep_acq-20160713T0142_bold.nii.gz",
+        "size": 580794190,
+        "sha": "96e7d1a0cd5a1320a52670520d6df8e82fa2808deb8fc6cf53ba195be2f9c577"
+      },
+      "volumes": 222,
+      "eligible": 139
+    },
+    {
+      "k": "A",
+      "ses": 1,
+      "t": "20160713T0222",
+      "original": "20160713T2255",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00003/ses-1/sub-00003_ses-1_task-sleep_acq-20160713T0222.txt",
+        "size": 1073,
+        "sha": "52af0d5747b49692a846194f5be4002c42d32cccfbbbd321b2950c03af1863f2"
+      },
+      "image": {
+        "path": "sub-00003/ses-1/func-complex/sub-00003_ses-1_task-sleep_acq-20160713T0222_bold.nii.gz",
+        "size": 2082573351,
+        "sha": "37e324b21f31bc6b36d59922a88f5aedb5a1531a16f1bc3ebe974c1848a8904a"
+      },
+      "volumes": 796,
+      "eligible": 519
+    },
+    {
+      "k": "A",
+      "ses": 1,
+      "t": "20160713T0310",
+      "original": "20160713T2255",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00003/ses-1/sub-00003_ses-1_task-sleep_acq-20160713T0310.txt",
+        "size": 569,
+        "sha": "b575fdbe0f66190c4d8500b8cc0c404ee0daae9eac3ab4673ad5fa84ed056ba2"
+      },
+      "image": {
+        "path": "sub-00003/ses-1/func-complex/sub-00003_ses-1_task-sleep_acq-20160713T0310_bold.nii.gz",
+        "size": 1104073245,
+        "sha": "46ee6e0ef0fa84c0bc1cbe48f9d43827a23f633e8e21d1ddaf1cb30b4da2355a"
+      },
+      "volumes": 422,
+      "eligible": 349
+    },
+    {
+      "k": "A",
+      "ses": 1,
+      "t": "20160713T0338",
+      "original": "20160713T2255",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00003/ses-1/sub-00003_ses-1_task-sleep_acq-20160713T0338.txt",
+        "size": 1793,
+        "sha": "5ed030a65a4e67e59adbd6753ec6cc353cd8b965c68a078a751e7b53737ede70"
+      },
+      "image": {
+        "path": "sub-00003/ses-1/func-complex/sub-00003_ses-1_task-sleep_acq-20160713T0338_bold.nii.gz",
+        "size": 3790761895,
+        "sha": "3fbebf1bd55030c4c7b269063d624ef4455caf16ddaf0f38c2622a085815453c"
+      },
+      "volumes": 1449,
+      "eligible": 823
+    },
+    {
+      "k": "A",
+      "ses": 1,
+      "t": "20160713T0459",
+      "original": "20160713T2255",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00003/ses-1/sub-00003_ses-1_task-sleep_acq-20160713T0459.txt",
+        "size": 2417,
+        "sha": "2d442ad70093208bba3dd8fb1f000511b1bc0bc056d823b71408efefaafea4cf"
+      },
+      "image": {
+        "path": "sub-00003/ses-1/func-complex/sub-00003_ses-1_task-sleep_acq-20160713T0459_bold.nii.gz",
+        "size": 5077855886,
+        "sha": "79f0410f1aee33c13779e83e80677d37fd896c2995f551f24562ce5bc7c93396"
+      },
+      "volumes": 1941,
+      "eligible": 1141
+    },
+    {
+      "k": "A",
+      "ses": 2,
+      "t": "20160713T2326",
+      "original": "20160713T2255",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00003/ses-2/sub-00003_ses-2_task-sleep_acq-20160713T2326.txt",
+        "size": 857,
+        "sha": "6b0ddc64042546e0420288426f6800e88d696b63a840b089590c89e0ead8f85d"
+      },
+      "image": {
+        "path": "sub-00003/ses-2/func-complex/sub-00003_ses-2_task-sleep_acq-20160713T2326_bold.nii.gz",
+        "size": 1684590856,
+        "sha": "dc3d135fce7c1f7d9d3753b398ffda2369cde47382919de2974d5453cd515aa2"
+      },
+      "volumes": 644,
+      "eligible": 569
+    },
+    {
+      "k": "A",
+      "ses": 2,
+      "t": "20160714T0004",
+      "original": "20160713T2255",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00003/ses-2/sub-00003_ses-2_task-sleep_acq-20160714T0004.txt",
+        "size": 725,
+        "sha": "2be9af72a8a9cdfc866f513a4b55f13a735aedc9cc756c6753fbd6362f8c3fe9"
+      },
+      "image": {
+        "path": "sub-00003/ses-2/func-complex/sub-00003_ses-2_task-sleep_acq-20160714T0004_bold.nii.gz",
+        "size": 1302719330,
+        "sha": "e2b231d532ce0703e06be9662c9899d58f700ab911623c85e98abf3ba2021a0d"
+      },
+      "volumes": 498,
+      "eligible": 469
+    },
+    {
+      "k": "A",
+      "ses": 2,
+      "t": "20160714T0040",
+      "original": "20160713T2255",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00003/ses-2/sub-00003_ses-2_task-sleep_acq-20160714T0040.txt",
+        "size": 1169,
+        "sha": "483c9f1262e68045e000f4a61e0fe9d7883cdae0eb29f2bf0049578cd5c00b19"
+      },
+      "image": {
+        "path": "sub-00003/ses-2/func-complex/sub-00003_ses-2_task-sleep_acq-20160714T0040_bold.nii.gz",
+        "size": 2314866611,
+        "sha": "c4414bc7fdde7f210278acb15fa1d26ba50fc9dc2848f3bd54b0c933f8e94d18"
+      },
+      "volumes": 885,
+      "eligible": 496
+    },
+    {
+      "k": "A",
+      "ses": 2,
+      "t": "20160714T0155",
+      "original": "20160713T2255",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00003/ses-2/sub-00003_ses-2_task-sleep_acq-20160714T0155.txt",
+        "size": 533,
+        "sha": "0457b84d07b740cf4010e729741106d49a49be00b54e0b032170a8826f9a7c00"
+      },
+      "image": {
+        "path": "sub-00003/ses-2/func-complex/sub-00003_ses-2_task-sleep_acq-20160714T0155_bold.nii.gz",
+        "size": 494451434,
+        "sha": "435626417c314367cb4447c3750b06515dd9f24bc01a0943ac531804203c574d"
+      },
+      "volumes": 189,
+      "eligible": 0
+    },
+    {
+      "k": "A",
+      "ses": 2,
+      "t": "20160714T0220",
+      "original": "20160713T2255",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00003/ses-2/sub-00003_ses-2_task-sleep_acq-20160714T0220.txt",
+        "size": 521,
+        "sha": "5aac975c2a2efddfbad822d3b3d843c3e23948e6e376ff0891f34a9ece7b2c82"
+      },
+      "image": {
+        "path": "sub-00003/ses-2/func-complex/sub-00003_ses-2_task-sleep_acq-20160714T0220_bold.nii.gz",
+        "size": 1015073995,
+        "sha": "dca9895d506f1713357a845e8203922e98029e7351680f96210e7d2239c58f4a"
+      },
+      "volumes": 388,
+      "eligible": 349
+    },
+    {
+      "k": "A",
+      "ses": 2,
+      "t": "20160714T0250",
+      "original": "20160713T2255",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00003/ses-2/sub-00003_ses-2_task-sleep_acq-20160714T0250.txt",
+        "size": 3401,
+        "sha": "5c620795220582b65c5a572d70923fdde2d9d100adbfac8f378b71a57e5b1b64"
+      },
+      "image": {
+        "path": "sub-00003/ses-2/func-complex/sub-00003_ses-2_task-sleep_acq-20160714T0250_bold.nii.gz",
+        "size": 6464689804,
+        "sha": "dfe2cde72c9df26624f2570f4d25341c3b3338e44891876931b865f69baf163e"
+      },
+      "volumes": 2471,
+      "eligible": 709
+    },
+    {
+      "k": "B",
+      "ses": 1,
+      "t": "20160831T2245",
+      "original": "20160901T2310",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00006/ses-1/sub-00006_ses-1_task-sleep_acq-20160831T2245.txt",
+        "size": 881,
+        "sha": "1ac014f0487577b0875f80ad7a552473b802571ae33ef71cac16ccda65da7cd0"
+      },
+      "image": {
+        "path": "sub-00006/ses-1/func-complex/sub-00006_ses-1_task-sleep_acq-20160831T2245_bold.nii.gz",
+        "size": 1753276907,
+        "sha": "97358e7393f6315294d25b2843c816700d4863dda2603602d0b417f3236a46c5"
+      },
+      "volumes": 670,
+      "eligible": 310
+    },
+    {
+      "k": "B",
+      "ses": 1,
+      "t": "20160831T2325",
+      "original": "20160901T2310",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00006/ses-1/sub-00006_ses-1_task-sleep_acq-20160831T2325.txt",
+        "size": 449,
+        "sha": "6bc7d9b2b9f7fe22addc84537fbc8c3c03b91ea2833a9a71e348c79c0a32eae1"
+      },
+      "image": {
+        "path": "sub-00006/ses-1/func-complex/sub-00006_ses-1_task-sleep_acq-20160831T2325_bold.nii.gz",
+        "size": 842613289,
+        "sha": "641f2ab7564439cf644abd8ade9535e9b0b633003a86f2a716d58716509ed71d"
+      },
+      "volumes": 322,
+      "eligible": 0
+    },
+    {
+      "k": "B",
+      "ses": 1,
+      "t": "20160831T2345",
+      "original": "20160901T2310",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00006/ses-1/sub-00006_ses-1_task-sleep_acq-20160831T2345.txt",
+        "size": 1117,
+        "sha": "78aafddf1ea879f9c0dd6d6cc93844d3577e94040a7d9976699c2e5e0f3bba89"
+      },
+      "image": {
+        "path": "sub-00006/ses-1/func-complex/sub-00006_ses-1_task-sleep_acq-20160831T2345_bold.nii.gz",
+        "size": 2334168066,
+        "sha": "1a4eb39e015b855ee17c4b74cc2d08d01ed6fa7b6602a53f740867f924d5c634"
+      },
+      "rejected": "score coverage",
+      "eligible": -1
+    },
+    {
+      "k": "B",
+      "ses": 1,
+      "t": "20160901T0037",
+      "original": "20160901T2310",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00006/ses-1/sub-00006_ses-1_task-sleep_acq-20160901T0037.txt",
+        "size": 1321,
+        "sha": "086e08d1d8fc64aa6b4a06c41842c5a0005d1a6c940bbc0a12c03ae800048224"
+      },
+      "image": {
+        "path": "sub-00006/ses-1/func-complex/sub-00006_ses-1_task-sleep_acq-20160901T0037_bold.nii.gz",
+        "size": 2883745410,
+        "sha": "4a4dc00548f312a0601c3b1984fee8a2b5d1d0202b67314397abfd5cd6465c9b"
+      },
+      "rejected": "score coverage",
+      "eligible": -1
+    },
+    {
+      "k": "B",
+      "ses": 1,
+      "t": "20160901T0200",
+      "original": "20160901T2310",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00006/ses-1/sub-00006_ses-1_task-sleep_acq-20160901T0200.txt",
+        "size": 1861,
+        "sha": "70fbce961bec115db27fdf4cd72c1c834ba8711348559be61b0f04c11ef35d4c"
+      },
+      "image": {
+        "path": "sub-00006/ses-1/func-complex/sub-00006_ses-1_task-sleep_acq-20160901T0200_bold.nii.gz",
+        "size": 3933606672,
+        "sha": "0e2b697a6181aa0aeb892923a39d2e813fa4b333d7b2c9730fd2164c2487fecd"
+      },
+      "rejected": "score coverage",
+      "eligible": -1
+    },
+    {
+      "k": "B",
+      "ses": 1,
+      "t": "20160901T0320",
+      "original": "20160901T2310",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00006/ses-1/sub-00006_ses-1_task-sleep_acq-20160901T0320.txt",
+        "size": 1477,
+        "sha": "1dfa11202a19aed748ac50ba5b33e9e8b2fa13ac363a31ef77f0d7acb970bc62"
+      },
+      "image": {
+        "path": "sub-00006/ses-1/func-complex/sub-00006_ses-1_task-sleep_acq-20160901T0320_bold.nii.gz",
+        "size": 3287485662,
+        "sha": "d40afe9dde30196bb82163781b8fb6d2229c79db6d8a6e4a56ce12b8b63b5466"
+      },
+      "rejected": "score coverage",
+      "eligible": -1
+    },
+    {
+      "k": "B",
+      "ses": 1,
+      "t": "20160901T0430",
+      "original": "20160901T2310",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00006/ses-1/sub-00006_ses-1_task-sleep_acq-20160901T0430.txt",
+        "size": 961,
+        "sha": "752fb5a9c4e2ecb64be0d3b59962788a4d17382c0c69c9e04fe775a4060152a1"
+      },
+      "image": {
+        "path": "sub-00006/ses-1/func-complex/sub-00006_ses-1_task-sleep_acq-20160901T0430_bold.nii.gz",
+        "size": 1976167639,
+        "sha": "ed2095f9c4c7ab791e5f3330a3d853802c3adbbb752d45bd7b92655cc93a9075"
+      },
+      "rejected": "score coverage",
+      "eligible": -1
+    },
+    {
+      "k": "B",
+      "ses": 1,
+      "t": "20160901T0545",
+      "original": "20160901T2310",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00006/ses-1/sub-00006_ses-1_task-sleep_acq-20160901T0545.txt",
+        "size": 1925,
+        "sha": "18f306dcb664bbc753d4144e56029651981c32adc9edf35477eed0716cef9679"
+      },
+      "image": {
+        "path": "sub-00006/ses-1/func-complex/sub-00006_ses-1_task-sleep_acq-20160901T0545_bold.nii.gz",
+        "size": 3994547833,
+        "sha": "b6224c6a48ee5dad760a883927fda785c46cb8572f05f998313b2bb9ef2ad62f"
+      },
+      "volumes": 1526,
+      "eligible": 884
+    },
+    {
+      "k": "B",
+      "ses": 2,
+      "t": "20160901T2245",
+      "original": "20160901T2310",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00006/ses-2/sub-00006_ses-2_task-sleep_acq-20160901T2245.txt",
+        "size": 281,
+        "sha": "e9edc325f901337c45b4afd68450946feaa3ee5178e43ef8696e02b39d33cc92"
+      },
+      "image": {
+        "path": "sub-00006/ses-2/func-complex/sub-00006_ses-2_task-sleep_acq-20160901T2245_bold.nii.gz",
+        "size": 287861316,
+        "sha": "821e27c3ba193707c99d403e7496abeaceaf48f66d6b7f6335994bf06cca42af"
+      },
+      "volumes": 110,
+      "eligible": 0
+    },
+    {
+      "k": "B",
+      "ses": 2,
+      "t": "20160901T2300",
+      "original": "20160901T2310",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00006/ses-2/sub-00006_ses-2_task-sleep_acq-20160901T2300.txt",
+        "size": 185,
+        "sha": "4d607e82e11d8c8777a5d9c2149ccb9e3e922fb078cb2b5dcc499c631622a515"
+      },
+      "image": {
+        "path": "sub-00006/ses-2/func-complex/sub-00006_ses-2_task-sleep_acq-20160901T2300_bold.nii.gz",
+        "size": 264323872,
+        "sha": "53cf32ad5d7532bfcdf0c60abe51e0c2a1bdc11f593e7c5ce7cfdb6ee143088b"
+      },
+      "volumes": 101,
+      "eligible": 0
+    },
+    {
+      "k": "B",
+      "ses": 2,
+      "t": "20160901T2340",
+      "original": "20160901T2310",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00006/ses-2/sub-00006_ses-2_task-sleep_acq-20160901T2340.txt",
+        "size": 425,
+        "sha": "6e743dbe13a6d4610b41fe0be98128c4a85c1817cb3ba151e593d56ae8aa6415"
+      },
+      "image": {
+        "path": "sub-00006/ses-2/func-complex/sub-00006_ses-2_task-sleep_acq-20160901T2340_bold.nii.gz",
+        "size": 727575937,
+        "sha": "13a9985cdda760e13244a4acc7ba935eb77f2b2a00753c5e7de2d134605e2d07"
+      },
+      "volumes": 278,
+      "eligible": 159
+    },
+    {
+      "k": "B",
+      "ses": 2,
+      "t": "20160901T2358",
+      "original": "20160901T2310",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00006/ses-2/sub-00006_ses-2_task-sleep_acq-20160901T2358.txt",
+        "size": 737,
+        "sha": "023827ae3888509b7b490ee84069bc75b3b9fb902aaee783b7607e63fab9055d"
+      },
+      "image": {
+        "path": "sub-00006/ses-2/func-complex/sub-00006_ses-2_task-sleep_acq-20160901T2358_bold.nii.gz",
+        "size": 1431525051,
+        "sha": "963dc3eb26b1c44fc116edd3c2438d73334022e7f08ff3b14e16edaf2753d234"
+      },
+      "volumes": 547,
+      "eligible": 406
+    },
+    {
+      "k": "B",
+      "ses": 2,
+      "t": "20160902T0050",
+      "original": "20160901T2310",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00006/ses-2/sub-00006_ses-2_task-sleep_acq-20160902T0050.txt",
+        "size": 1157,
+        "sha": "bdebe374ad07e2825cfff700b22fc92a9eaa980180ceef9f426337b025880a6c"
+      },
+      "image": {
+        "path": "sub-00006/ses-2/func-complex/sub-00006_ses-2_task-sleep_acq-20160902T0050_bold.nii.gz",
+        "size": 2350310197,
+        "sha": "3259ff78ec58f81cd34e0755115725bf92a2394be2c3be6e5d12d4dc55cd6e7e"
+      },
+      "volumes": 898,
+      "eligible": 0
+    },
+    {
+      "k": "B",
+      "ses": 2,
+      "t": "20160902T0140",
+      "original": "20160901T2310",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00006/ses-2/sub-00006_ses-2_task-sleep_acq-20160902T0140.txt",
+        "size": 1565,
+        "sha": "ec35918984eccc0a45435015d8d3963d4dceae2176386ea5fbccc8baf4087d23"
+      },
+      "image": {
+        "path": "sub-00006/ses-2/func-complex/sub-00006_ses-2_task-sleep_acq-20160902T0140_bold.nii.gz",
+        "size": 3219162767,
+        "sha": "ba9121dabfa375e826b701bd9cfb66551ba166e6dfccc503deb5dc3fbf3c4ea5"
+      },
+      "volumes": 1230,
+      "eligible": 912
+    },
+    {
+      "k": "B",
+      "ses": 2,
+      "t": "20160902T0250",
+      "original": "20160901T2310",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00006/ses-2/sub-00006_ses-2_task-sleep_acq-20160902T0250.txt",
+        "size": 4529,
+        "sha": "db63fb45c1d2d6d83c12774c8f3047823741e812bca039f3eb0e8022e1c2699c"
+      },
+      "image": {
+        "path": "sub-00006/ses-2/func-complex/sub-00006_ses-2_task-sleep_acq-20160902T0250_bold.nii.gz",
+        "size": 9458729481,
+        "sha": "ad00a041a1e36ef46ee2d0622540b8756460ac07dc9ac7eb8a596943c74deca1"
+      },
+      "volumes": 3614,
+      "eligible": 1115
+    },
+    {
+      "k": "B",
+      "ses": 2,
+      "t": "20160902T0625",
+      "original": "20160901T2310",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00006/ses-2/sub-00006_ses-2_task-sleep_acq-20160902T0625.txt",
+        "size": 833,
+        "sha": "c49e820fbf878dba1f83a4d823cccbd303eab127fdb12ed994f6dcf5db253b07"
+      },
+      "image": {
+        "path": "sub-00006/ses-2/func-complex/sub-00006_ses-2_task-sleep_acq-20160902T0625_bold.nii.gz",
+        "size": 1596528556,
+        "sha": "215c21826fc42eeec723c5fb76903db302e427cf838bda3514b0a7ab75e1b3bd"
+      },
+      "volumes": 610,
+      "eligible": 274
+    },
+    {
+      "k": "C",
+      "ses": 1,
+      "t": "20170117T2255",
+      "original": "20170119T0025",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00014/ses-1/sub-00014_ses-1_task-sleep_acq-20170117T2255.txt",
+        "size": 1337,
+        "sha": "7016004184aa37f2ce735c7b724d4be3581ee90c919feccc71a5a401294dc314"
+      },
+      "image": {
+        "path": "sub-00014/ses-1/func-complex/sub-00014_ses-1_task-sleep_acq-20170117T2255_bold.nii.gz",
+        "size": 2517146074,
+        "sha": "82db926749c85045e43035a41f4f62d7ee4d94354854c733a67e251e310dad27"
+      },
+      "volumes": 962,
+      "eligible": 816
+    },
+    {
+      "k": "C",
+      "ses": 1,
+      "t": "20170117T2355",
+      "original": "20170119T0025",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00014/ses-1/sub-00014_ses-1_task-sleep_acq-20170117T2355.txt",
+        "size": 257,
+        "sha": "bf7676929084eca2a394b38ef9bb823fc0dfafbf725eb0142eb97393ff83cae7"
+      },
+      "image": {
+        "path": "sub-00014/ses-1/func-complex/sub-00014_ses-1_task-sleep_acq-20170117T2355_bold.nii.gz",
+        "size": 337521572,
+        "sha": "3b0098385e15656882a07dcf2cf2245d81171365f1b8b41e94e13540d995b290"
+      },
+      "volumes": 129,
+      "eligible": 69
+    },
+    {
+      "k": "C",
+      "ses": 1,
+      "t": "20170118T0006",
+      "original": "20170119T0025",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00014/ses-1/sub-00014_ses-1_task-sleep_acq-20170118T0006.txt",
+        "size": 413,
+        "sha": "6c22bbb9ed7aae845d2fcc4ac616baf865f61bcda3c06d56183aaef6293abcad"
+      },
+      "image": {
+        "path": "sub-00014/ses-1/func-complex/sub-00014_ses-1_task-sleep_acq-20170118T0006_bold.nii.gz",
+        "size": 719523690,
+        "sha": "c1d2336eb92148731124890b565e516984aea494378017c7603e3e35948b8f15"
+      },
+      "volumes": 275,
+      "eligible": 98
+    },
+    {
+      "k": "C",
+      "ses": 1,
+      "t": "20170118T0025",
+      "original": "20170119T0025",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00014/ses-1/sub-00014_ses-1_task-sleep_acq-20170118T0025.txt",
+        "size": 701,
+        "sha": "ea624185a7b6b1d4c964df6297c2186af84c4932105450c7b2de5a98efb4f076"
+      },
+      "image": {
+        "path": "sub-00014/ses-1/func-complex/sub-00014_ses-1_task-sleep_acq-20170118T0025_bold.nii.gz",
+        "size": 1386722500,
+        "sha": "8ae5ac5e9e0a8bc7f6884cd6a7bc8ec91c3c264372444727ca5df6764fc65435"
+      },
+      "volumes": 530,
+      "eligible": 0
+    },
+    {
+      "k": "C",
+      "ses": 1,
+      "t": "20170118T0055",
+      "original": "20170119T0025",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00014/ses-1/sub-00014_ses-1_task-sleep_acq-20170118T0055.txt",
+        "size": 677,
+        "sha": "9a77d6584d655c562e02ce627ab6f3a8298c63fffc75917a429938ef0e58fc78"
+      },
+      "image": {
+        "path": "sub-00014/ses-1/func-complex/sub-00014_ses-1_task-sleep_acq-20170118T0055_bold.nii.gz",
+        "size": 1305610571,
+        "sha": "2c4f26b4a25de597d51d3f274c6b55c87bc07e7ee0a22225c6b3ca44fe989e3d"
+      },
+      "volumes": 499,
+      "eligible": 409
+    },
+    {
+      "k": "C",
+      "ses": 1,
+      "t": "20170118T0127",
+      "original": "20170119T0025",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00014/ses-1/sub-00014_ses-1_task-sleep_acq-20170118T0127.txt",
+        "size": 677,
+        "sha": "b42b95649cad24858a71a82e6941bfb57f3e17e36348b95455126e9089e39000"
+      },
+      "image": {
+        "path": "sub-00014/ses-1/func-complex/sub-00014_ses-1_task-sleep_acq-20170118T0127_bold.nii.gz",
+        "size": 1287313235,
+        "sha": "8a5d43d1baec240974d8da8fc697185d02dbc7d6bd2c416521344025792ea54b"
+      },
+      "volumes": 492,
+      "eligible": 0
+    },
+    {
+      "k": "C",
+      "ses": 1,
+      "t": "20170118T0222",
+      "original": "20170119T0025",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00014/ses-1/sub-00014_ses-1_task-sleep_acq-20170118T0222.txt",
+        "size": 2741,
+        "sha": "7359e7dcbdb0b16b738ada1a9fedb42ae83af7cfeea659900bca011e3a0d96f3"
+      },
+      "image": {
+        "path": "sub-00014/ses-1/func-complex/sub-00014_ses-1_task-sleep_acq-20170118T0222_bold.nii.gz",
+        "size": 5685838565,
+        "sha": "c692f8f73ed5ecdd7f23dd105b539a86f4665ea2beef7c1ae72f3f48b5f497cb"
+      },
+      "volumes": 2173,
+      "eligible": 1420
+    },
+    {
+      "k": "C",
+      "ses": 1,
+      "t": "20170118T0418",
+      "original": "20170119T0025",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00014/ses-1/sub-00014_ses-1_task-sleep_acq-20170118T0418.txt",
+        "size": 2153,
+        "sha": "acb4678ad3ebf26b8b5df8d0d7a8df403da31e692926fbad78f700fde855363f"
+      },
+      "image": {
+        "path": "sub-00014/ses-1/func-complex/sub-00014_ses-1_task-sleep_acq-20170118T0418_bold.nii.gz",
+        "size": 4497996469,
+        "sha": "64b69a209f3562586e85cfd463d9984463e41458a4c5d655835d73396b8dfd33"
+      },
+      "volumes": 1719,
+      "eligible": 1478
+    },
+    {
+      "k": "C",
+      "ses": 1,
+      "t": "20170118T0549",
+      "original": "20170119T0025",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00014/ses-1/sub-00014_ses-1_task-sleep_acq-20170118T0549.txt",
+        "size": 293,
+        "sha": "cbc0ac386526503ade89cdb3c4bc6d401a3e6894b54523d124f63d782aface74"
+      },
+      "image": {
+        "path": "sub-00014/ses-1/func-complex/sub-00014_ses-1_task-sleep_acq-20170118T0549_bold.nii.gz",
+        "size": 481477690,
+        "sha": "2688b57e2fcc8399dd86113320c7688e8ab6b19b045e13b626a01274c474ee0d"
+      },
+      "volumes": 184,
+      "eligible": 0
+    },
+    {
+      "k": "C",
+      "ses": 1,
+      "t": "20170118T0625",
+      "original": "20170119T0025",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00014/ses-1/sub-00014_ses-1_task-sleep_acq-20170118T0625.txt",
+        "size": 797,
+        "sha": "31bf3337457ff742b29d03e038bcaacac437ec56ae4e416c9db22713dac90ace"
+      },
+      "image": {
+        "path": "sub-00014/ses-1/func-complex/sub-00014_ses-1_task-sleep_acq-20170118T0625_bold.nii.gz",
+        "size": 1614431721,
+        "sha": "5c0fa144430ce07be9c94ac160ba8b4c533a63134bfaccb314e37bc78fe8dd4a"
+      },
+      "volumes": 617,
+      "eligible": 264
+    },
+    {
+      "k": "C",
+      "ses": 2,
+      "t": "20170118T2235",
+      "original": "20170119T0025",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00014/ses-2/sub-00014_ses-2_task-sleep_acq-20170118T2235.txt",
+        "size": 2597,
+        "sha": "e06a6e047b3ecb228909859fb99dd391954dd354dbc9344c7dd8c926f4e004ae"
+      },
+      "image": {
+        "path": "sub-00014/ses-2/func-complex/sub-00014_ses-2_task-sleep_acq-20170118T2235_bold.nii.gz",
+        "size": 5526605188,
+        "sha": "432d2f23186f3fc6f438d582946799966c3e41fa32f2eb9f6af06f9c1b6515de"
+      },
+      "volumes": 2112,
+      "eligible": 1420
+    },
+    {
+      "k": "C",
+      "ses": 2,
+      "t": "20170119T0055",
+      "original": "20170119T0025",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00014/ses-2/sub-00014_ses-2_task-sleep_acq-20170119T0055.txt",
+        "size": 1109,
+        "sha": "a39ff451ec9166863ddc8dcdbed37382717985b2ba7784ddc4422a244521e16f"
+      },
+      "image": {
+        "path": "sub-00014/ses-2/func-complex/sub-00014_ses-2_task-sleep_acq-20170119T0055_bold.nii.gz",
+        "size": 2261140174,
+        "sha": "de88a1b3709d899458e58f09e98bf0d917defff9abc5bb25bd78bcd69e13e4dd"
+      },
+      "volumes": 864,
+      "eligible": 450
+    },
+    {
+      "k": "C",
+      "ses": 2,
+      "t": "20170119T0140",
+      "original": "20170119T0025",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00014/ses-2/sub-00014_ses-2_task-sleep_acq-20170119T0140.txt",
+        "size": 721,
+        "sha": "91a268e93223a593631437bbb2ca1ccc07db9c279325ca9b3995f9a99260d223"
+      },
+      "image": {
+        "path": "sub-00014/ses-2/func-complex/sub-00014_ses-2_task-sleep_acq-20170119T0140_bold.nii.gz",
+        "size": 1483809572,
+        "sha": "a9d2e2a18bcba37b7b000530c7021ab53fdbe5b42d6f27b4b2f3ebe5db99ae8a"
+      },
+      "rejected": "score coverage",
+      "eligible": -1
+    },
+    {
+      "k": "C",
+      "ses": 2,
+      "t": "20170119T0240",
+      "original": "20170119T0025",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00014/ses-2/sub-00014_ses-2_task-sleep_acq-20170119T0240.txt",
+        "size": 209,
+        "sha": "a5d0a44e8713d5599e18af51c3a9abe390428d09765cced5b288d9daab8ad8b2"
+      },
+      "image": {
+        "path": "sub-00014/ses-2/func-complex/sub-00014_ses-2_task-sleep_acq-20170119T0240_bold.nii.gz",
+        "size": 266915914,
+        "sha": "93487c8d52309887054b15f1ab409e4dec72a81384a292c76750b64e582603a7"
+      },
+      "volumes": 102,
+      "eligible": 0
+    },
+    {
+      "k": "C",
+      "ses": 2,
+      "t": "20170119T0253",
+      "original": "20170119T0025",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00014/ses-2/sub-00014_ses-2_task-sleep_acq-20170119T0253.txt",
+        "size": 173,
+        "sha": "f469403943fef9a77e2658a4e340044f271b9738c7136a704a502533f3ea4d3b"
+      },
+      "image": {
+        "path": "sub-00014/ses-2/func-complex/sub-00014_ses-2_task-sleep_acq-20170119T0253_bold.nii.gz",
+        "size": 266932235,
+        "sha": "87e611d9d55417e9a5caf285b8a00d7fa76bb824c7bfe1233a34f5681142ae11"
+      },
+      "volumes": 102,
+      "eligible": 0
+    },
+    {
+      "k": "C",
+      "ses": 2,
+      "t": "20170119T0303",
+      "original": "20170119T0025",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00014/ses-2/sub-00014_ses-2_task-sleep_acq-20170119T0303.txt",
+        "size": 905,
+        "sha": "9fa7558523fde6ea1267a3579d3abbbc73f042deb1e7f7f339f2bd00c53259a8"
+      },
+      "image": {
+        "path": "sub-00014/ses-2/func-complex/sub-00014_ses-2_task-sleep_acq-20170119T0303_bold.nii.gz",
+        "size": 1829215344,
+        "sha": "07b0405ecf1969b3fbc9996cc1ce4943c908be7eea8a5bd5b13e03536c76e7a2"
+      },
+      "volumes": 699,
+      "eligible": 0
+    },
+    {
+      "k": "D",
+      "ses": 1,
+      "t": "20160518T0022",
+      "original": "20160518T2336",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00029/ses-1/sub-00029_ses-1_task-sleep_acq-20160518T0022.txt",
+        "size": 749,
+        "sha": "84bf53fd384188b0d699ce5d1a88dd07931d2dd3a6d02dcb7253a929e93ec189"
+      },
+      "image": {
+        "path": "sub-00029/ses-1/func-complex/sub-00029_ses-1_task-sleep_acq-20160518T0022_bold.nii.gz",
+        "size": 1490816415,
+        "sha": "35eae1977d62883e5ab7b5a667e8b4ff5b783d133da63bc608a44fabc713f44d"
+      },
+      "volumes": 570,
+      "eligible": 76
+    },
+    {
+      "k": "D",
+      "ses": 1,
+      "t": "20160518T0255",
+      "original": "20160518T2336",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00029/ses-1/sub-00029_ses-1_task-sleep_acq-20160518T0255.txt",
+        "size": 1109,
+        "sha": "1a4944bcbecb65f1825da2b15991fc3fa5c22678600dd71a9b02109884a2a2a6"
+      },
+      "image": {
+        "path": "sub-00029/ses-1/func-complex/sub-00029_ses-1_task-sleep_acq-20160518T0255_bold.nii.gz",
+        "size": 2212427634,
+        "sha": "a0d05d4d0d6563e5d1dc336317408166fddf79d2c2469d144177d719fab4da7c"
+      },
+      "volumes": 846,
+      "eligible": 685
+    },
+    {
+      "k": "D",
+      "ses": 1,
+      "t": "20160518T0354",
+      "original": "20160518T2336",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00029/ses-1/sub-00029_ses-1_task-sleep_acq-20160518T0354.txt",
+        "size": 737,
+        "sha": "d70ed2f7d9a53718a80f137152b166ceb9d119ce2ddf889eff31478a6fc99c23"
+      },
+      "image": {
+        "path": "sub-00029/ses-1/func-complex/sub-00029_ses-1_task-sleep_acq-20160518T0354_bold.nii.gz",
+        "size": 1275291841,
+        "sha": "0e54f4427506c10912d74c445bd48cd91e99d11137da4818354bd1000146b66a"
+      },
+      "volumes": 488,
+      "eligible": 19
+    },
+    {
+      "k": "D",
+      "ses": 1,
+      "t": "20160518T0426",
+      "original": "20160518T2336",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00029/ses-1/sub-00029_ses-1_task-sleep_acq-20160518T0426.txt",
+        "size": 1493,
+        "sha": "9b25c9f0734fa8358c4ff6f447ef562d4562765d186003c74b0c196ba5b0d626"
+      },
+      "image": {
+        "path": "sub-00029/ses-1/func-complex/sub-00029_ses-1_task-sleep_acq-20160518T0426_bold.nii.gz",
+        "size": 2940437084,
+        "sha": "7043eec7f2d17984381f73ed9c07b33a4475f4c6d3db3ed515c40e865010ebd8"
+      },
+      "volumes": 1125,
+      "eligible": 204
+    },
+    {
+      "k": "D",
+      "ses": 2,
+      "t": "20160518T2322",
+      "original": "20160518T2336",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00029/ses-2/sub-00029_ses-2_task-sleep_acq-20160518T2322.txt",
+        "size": 329,
+        "sha": "b09638507723758c973c65aab149381fb81c8acdea82a86d983b71d2c511fd90"
+      },
+      "image": {
+        "path": "sub-00029/ses-2/func-complex/sub-00029_ses-2_task-sleep_acq-20160518T2322_bold.nii.gz",
+        "size": 476220404,
+        "sha": "899521eebd9d2e16b47f2df0861d54e47916abe46cd4d5fc29ddea97db492b19"
+      },
+      "volumes": 182,
+      "eligible": 0
+    },
+    {
+      "k": "D",
+      "ses": 2,
+      "t": "20160519T0005",
+      "original": "20160518T2336",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00029/ses-2/sub-00029_ses-2_task-sleep_acq-20160519T0005.txt",
+        "size": 653,
+        "sha": "127a78af44df4560a415e2f109b0afd070fb069f1ed575a967b42323920a7dfd"
+      },
+      "image": {
+        "path": "sub-00029/ses-2/func-complex/sub-00029_ses-2_task-sleep_acq-20160519T0005_bold.nii.gz",
+        "size": 1236245225,
+        "sha": "18bfa3da2da65d775d8b4c482d4206d28e656ae9ecd13c909db9062ada377412"
+      },
+      "volumes": 473,
+      "eligible": 358
+    },
+    {
+      "k": "D",
+      "ses": 2,
+      "t": "20160519T0035",
+      "original": "20160518T2336",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00029/ses-2/sub-00029_ses-2_task-sleep_acq-20160519T0035.txt",
+        "size": 1385,
+        "sha": "daad32dbdfd04058bd3c95400c68981faae07196ac97ff37ed6c2aec2634f967"
+      },
+      "image": {
+        "path": "sub-00029/ses-2/func-complex/sub-00029_ses-2_task-sleep_acq-20160519T0035_bold.nii.gz",
+        "size": 2796295193,
+        "sha": "8f44a4efe1db2243bd1ffd7f644dc788593407963139e40850cdb63b7a9b844c"
+      },
+      "volumes": 1070,
+      "eligible": 833
+    },
+    {
+      "k": "D",
+      "ses": 2,
+      "t": "20160519T0136",
+      "original": "20160518T2336",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00029/ses-2/sub-00029_ses-2_task-sleep_acq-20160519T0136.txt",
+        "size": 941,
+        "sha": "9fdd6d319d61e97ed5fbd73ffc4c2fcb7f33ed4679052c056290479f451d09df"
+      },
+      "image": {
+        "path": "sub-00029/ses-2/func-complex/sub-00029_ses-2_task-sleep_acq-20160519T0136_bold.nii.gz",
+        "size": 1821448607,
+        "sha": "ae9900e398402ca0330f58c458f32f50e72fed03b9f20e8ca758f79b6be7f64c"
+      },
+      "volumes": 697,
+      "eligible": 286
+    },
+    {
+      "k": "D",
+      "ses": 2,
+      "t": "20160519T0304",
+      "original": "20160518T2336",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00029/ses-2/sub-00029_ses-2_task-sleep_acq-20160519T0304.txt",
+        "size": 517,
+        "sha": "45a4f0bf702d43aab3aff6a02297fb4e14f2e9d591565b4d4076af7247e33fff"
+      },
+      "image": {
+        "path": "sub-00029/ses-2/func-complex/sub-00029_ses-2_task-sleep_acq-20160519T0304_bold.nii.gz",
+        "size": 3182221780,
+        "sha": "5718ba3cd89915ea57704ecdc1bf683ad42170bff3ee4d67d888175ec7ce341e"
+      },
+      "rejected": "score coverage",
+      "eligible": -1
+    },
+    {
+      "k": "D",
+      "ses": 2,
+      "t": "20160519T0416",
+      "original": "20160518T2336",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00029/ses-2/sub-00029_ses-2_task-sleep_acq-20160519T0416.txt",
+        "size": 293,
+        "sha": "954f73563010dc46f83206b22bbd0895ac02ac8ee43117a41d0bdddd67853d60"
+      },
+      "image": {
+        "path": "sub-00029/ses-2/func-complex/sub-00029_ses-2_task-sleep_acq-20160519T0416_bold.nii.gz",
+        "size": 535976489,
+        "sha": "cedb12db24b2e51feed91ba79b057585f90c16c6414361893db341a4cf05448a"
+      },
+      "volumes": 205,
+      "eligible": 0
+    },
+    {
+      "k": "D",
+      "ses": 2,
+      "t": "20160519T0431",
+      "original": "20160518T2336",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00029/ses-2/sub-00029_ses-2_task-sleep_acq-20160519T0431.txt",
+        "size": 3653,
+        "sha": "0daf642aa7ad47755ecfc8844a473f1faea62ecc5761ad041472a5f07d2777f7"
+      },
+      "image": {
+        "path": "sub-00029/ses-2/func-complex/sub-00029_ses-2_task-sleep_acq-20160519T0431_bold.nii.gz",
+        "size": 7848763867,
+        "sha": "f395f7342f78bd9c0614513e5c4776266e992ddcd3d5090517470e503b75e04a"
+      },
+      "volumes": 3002,
+      "eligible": 1562
+    },
+    {
+      "k": "E",
+      "ses": 1,
+      "t": "20160628T2232",
+      "original": "20160630T0000",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00047/ses-1/sub-00047_ses-1_task-sleep_acq-20160628T2232.txt",
+        "size": 1565,
+        "sha": "91eb80813a910f605994b80cb6274f4e1d2797b123e8266e2ce8df0b5ebfb204"
+      },
+      "image": {
+        "path": "sub-00047/ses-1/func-complex/sub-00047_ses-1_task-sleep_acq-20160628T2232_bold.nii.gz",
+        "size": 2823920744,
+        "sha": "6e8e72d346611c733939e8e4c79c0f3ed01560a739bb6f09eec110e408f89266"
+      },
+      "volumes": 1080,
+      "eligible": 135
+    },
+    {
+      "k": "E",
+      "ses": 1,
+      "t": "20160629T0044",
+      "original": "20160630T0000",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00047/ses-1/sub-00047_ses-1_task-sleep_acq-20160629T0044.txt",
+        "size": 545,
+        "sha": "77799b75a3922be8d30b5d5ee2cfb192cf76fb3295f15cb1f98768e3eb2b0773"
+      },
+      "image": {
+        "path": "sub-00047/ses-1/func-complex/sub-00047_ses-1_task-sleep_acq-20160629T0044_bold.nii.gz",
+        "size": 973044873,
+        "sha": "1eb2293c1d8b469f2763196749ec0fefc17a2aede453cd0e542ffcaeb6b5cb82"
+      },
+      "volumes": 372,
+      "eligible": 229
+    },
+    {
+      "k": "E",
+      "ses": 1,
+      "t": "20160629T0107",
+      "original": "20160630T0000",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00047/ses-1/sub-00047_ses-1_task-sleep_acq-20160629T0107.txt",
+        "size": 593,
+        "sha": "efba5902773c13538d1f4b72b7fd32d0fccf8f84de717f02df88b7660b0bc192"
+      },
+      "image": {
+        "path": "sub-00047/ses-1/func-complex/sub-00047_ses-1_task-sleep_acq-20160629T0107_bold.nii.gz",
+        "size": 1181903625,
+        "sha": "0a7b73f39f64e7914cde5f82045be6cfc36ca325568e5cfd6fe86a18b6cd8dad"
+      },
+      "volumes": 452,
+      "eligible": 219
+    },
+    {
+      "k": "E",
+      "ses": 1,
+      "t": "20160629T0135",
+      "original": "20160630T0000",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00047/ses-1/sub-00047_ses-1_task-sleep_acq-20160629T0135.txt",
+        "size": 761,
+        "sha": "eb1d0a22fdbc6bfa856f66d4e2904153ca4ccd72091c1827a5f4919eb08a9646"
+      },
+      "image": {
+        "path": "sub-00047/ses-1/func-complex/sub-00047_ses-1_task-sleep_acq-20160629T0135_bold.nii.gz",
+        "size": 1471923419,
+        "sha": "f2dafcaf34b513c0349246b308564599ea82fc8806ac48f167a67080db098595"
+      },
+      "volumes": 563,
+      "eligible": 346
+    },
+    {
+      "k": "E",
+      "ses": 1,
+      "t": "20160629T0208",
+      "original": "20160630T0000",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00047/ses-1/sub-00047_ses-1_task-sleep_acq-20160629T0208.txt",
+        "size": 521,
+        "sha": "5f5667295f451b2d939fabfb3f0369189f9830110036511c4ee27a26f311a455"
+      },
+      "image": {
+        "path": "sub-00047/ses-1/func-complex/sub-00047_ses-1_task-sleep_acq-20160629T0208_bold.nii.gz",
+        "size": 920035262,
+        "sha": "a4eed4e5f5b9ffd3ab20be0f0acc09be826c1fe086f2851753da5b4aef3f2f1a"
+      },
+      "volumes": 352,
+      "eligible": 269
+    },
+    {
+      "k": "E",
+      "ses": 1,
+      "t": "20160629T0228",
+      "original": "20160630T0000",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00047/ses-1/sub-00047_ses-1_task-sleep_acq-20160629T0228.txt",
+        "size": 197,
+        "sha": "cf1553414fcf76e3959074b89fffc875b16ece2772595fac792d7490b2a20907"
+      },
+      "image": {
+        "path": "sub-00047/ses-1/func-complex/sub-00047_ses-1_task-sleep_acq-20160629T0228_bold.nii.gz",
+        "size": 321616232,
+        "sha": "530bc669d478373218164dc634fa827183c5a282e44fa039c5f8cd091100e0e0"
+      },
+      "volumes": 123,
+      "eligible": 0
+    },
+    {
+      "k": "E",
+      "ses": 1,
+      "t": "20160629T0408",
+      "original": "20160630T0000",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00047/ses-1/sub-00047_ses-1_task-sleep_acq-20160629T0408.txt",
+        "size": 3917,
+        "sha": "167813aa3526e7d697b885446234fc67573e97de5bf3181c50d6c5592b1d7e74"
+      },
+      "image": {
+        "path": "sub-00047/ses-1/func-complex/sub-00047_ses-1_task-sleep_acq-20160629T0408_bold.nii.gz",
+        "size": 8402739803,
+        "sha": "4b6ba5fd0c7b8c4a2a783d161afae6eeb19a75a14d9bf4a459c2c5832e35d3d1"
+      },
+      "volumes": 3216,
+      "eligible": 1565
+    },
+    {
+      "k": "E",
+      "ses": 2,
+      "t": "20160630T0031",
+      "original": "20160630T0000",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0031.txt",
+        "size": 833,
+        "sha": "b4d72456fba74842f32a3b83433fe59e9671d9023812efe3ffe3f998e4c9f198"
+      },
+      "image": {
+        "path": "sub-00047/ses-2/func-complex/sub-00047_ses-2_task-sleep_acq-20160630T0031_bold.nii.gz",
+        "size": 1543170019,
+        "sha": "38d2783fe0702b8f906b6bbd9af247d907dbc188d53af1f8137f281ec0bdff26"
+      },
+      "volumes": 590,
+      "eligible": 379
+    },
+    {
+      "k": "E",
+      "ses": 2,
+      "t": "20160630T0124",
+      "original": "20160630T0000",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0124.txt",
+        "size": 749,
+        "sha": "843a187333e685a36f409feafc1ca92b42378aff5e83b8729a9f59a844e95a2c"
+      },
+      "image": {
+        "path": "sub-00047/ses-2/func-complex/sub-00047_ses-2_task-sleep_acq-20160630T0124_bold.nii.gz",
+        "size": 1499029057,
+        "sha": "8e94290521390f86294d3b9d1ccc89de78bd5393eaaed7234fea74232e871953"
+      },
+      "volumes": 573,
+      "eligible": 499
+    },
+    {
+      "k": "E",
+      "ses": 2,
+      "t": "20160630T0204",
+      "original": "20160630T0000",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0204.txt",
+        "size": 3305,
+        "sha": "09a5f4fac44d58ed3bf806169684bb315f08af6b53e41a0935968c97c66d33e7"
+      },
+      "image": {
+        "path": "sub-00047/ses-2/func-complex/sub-00047_ses-2_task-sleep_acq-20160630T0204_bold.nii.gz",
+        "size": 6713577457,
+        "sha": "6034d8789f8278420b9d3084f73a18aee21cea80b3ddb59c60dd0e3fdf0cf0f8"
+      },
+      "volumes": 2566,
+      "eligible": 1393
+    },
+    {
+      "k": "E",
+      "ses": 2,
+      "t": "20160630T0437",
+      "original": "20160630T0000",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0437.txt",
+        "size": 1913,
+        "sha": "1c1db76db866ef5ab5675145e386bac09d45a2c19222aa401368ec26d3a4feec"
+      },
+      "image": {
+        "path": "sub-00047/ses-2/func-complex/sub-00047_ses-2_task-sleep_acq-20160630T0437_bold.nii.gz",
+        "size": 4059812266,
+        "sha": "57947700b4570ae8288da1018e83599a3dbdb2c41e3cc079f1372cb4728dc090"
+      },
+      "volumes": 1552,
+      "eligible": 767
+    },
+    {
+      "k": "E",
+      "ses": 2,
+      "t": "20160630T0600",
+      "original": "20160630T0000",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0600.txt",
+        "size": 245,
+        "sha": "664df9d6e070db7628978a62a6973db391a1a18ea65400633cde97cda50a3161"
+      },
+      "image": {
+        "path": "sub-00047/ses-2/func-complex/sub-00047_ses-2_task-sleep_acq-20160630T0600_bold.nii.gz",
+        "size": 282481744,
+        "sha": "0793cd211e45a427918f85d3bd497f7ab2b27d43939085df1a4255ebb8701dc9"
+      },
+      "volumes": 108,
+      "eligible": 49
+    },
+    {
+      "k": "E",
+      "ses": 2,
+      "t": "20160630T0609",
+      "original": "20160630T0000",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0609.txt",
+        "size": 1181,
+        "sha": "632836534123cfb15afc5f3b8773d87dfd0f407f9fb38f218e4db38e5008b6f5"
+      },
+      "image": {
+        "path": "sub-00047/ses-2/func-complex/sub-00047_ses-2_task-sleep_acq-20160630T0609_bold.nii.gz",
+        "size": 2396027387,
+        "sha": "7c70eef9202a621c6b18beb47f8e41a9204f6a0eb5d07679a7e24e8a16893990"
+      },
+      "volumes": 916,
+      "eligible": 681
+    },
+    {
+      "k": "F",
+      "ses": 1,
+      "t": "20160920T2250",
+      "original": "20160922T0015",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00056/ses-1/sub-00056_ses-1_task-sleep_acq-20160920T2250.txt",
+        "size": 341,
+        "sha": "ff6bd40ea185b0d878e17f2b5a0635beb4d3ed96226dbc7093dd348bb2bfe397"
+      },
+      "image": {
+        "path": "sub-00056/ses-1/func-complex/sub-00056_ses-1_task-sleep_acq-20160920T2250_bold.nii.gz",
+        "size": 562531519,
+        "sha": "cfc85b8b15ee818138a4a63681589f18ff6010463faf62c7cc04d51cda0588ca"
+      },
+      "volumes": 215,
+      "eligible": 0
+    },
+    {
+      "k": "F",
+      "ses": 1,
+      "t": "20160920T2304",
+      "original": "20160922T0015",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00056/ses-1/sub-00056_ses-1_task-sleep_acq-20160920T2304.txt",
+        "size": 1421,
+        "sha": "30fcf7a6ee03226c91e6c7f4745392655a0548e0e9e0974f348267e27eefd5ef"
+      },
+      "image": {
+        "path": "sub-00056/ses-1/func-complex/sub-00056_ses-1_task-sleep_acq-20160920T2304_bold.nii.gz",
+        "size": 2904348058,
+        "sha": "282dd2dc28ae35ab2d0c1c3b2a7ea91dd9608cb943c3a1c2863267255a2f9e46"
+      },
+      "volumes": 1110,
+      "eligible": 0
+    },
+    {
+      "k": "F",
+      "ses": 1,
+      "t": "20160921T0005",
+      "original": "20160922T0015",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00056/ses-1/sub-00056_ses-1_task-sleep_acq-20160921T0005.txt",
+        "size": 1421,
+        "sha": "d488e0247f5b4d7630da6328d8580bce10d916dec39f01f48d5331b45bb28b1e"
+      },
+      "image": {
+        "path": "sub-00056/ses-1/func-complex/sub-00056_ses-1_task-sleep_acq-20160921T0005_bold.nii.gz",
+        "size": 2933059312,
+        "sha": "eff4cdbec758c66295c6f11175e30616baa2a00c1bfe2437be2ea47cabf34800"
+      },
+      "volumes": 1122,
+      "eligible": 626
+    },
+    {
+      "k": "F",
+      "ses": 1,
+      "t": "20160921T0105",
+      "original": "20160922T0015",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00056/ses-1/sub-00056_ses-1_task-sleep_acq-20160921T0105.txt",
+        "size": 1817,
+        "sha": "a5ab279a8fe625a72136d434deeba4ee47ebe17b10e5ea298263d1143ea93818"
+      },
+      "image": {
+        "path": "sub-00056/ses-1/func-complex/sub-00056_ses-1_task-sleep_acq-20160921T0105_bold.nii.gz",
+        "size": 3765247387,
+        "sha": "dca3b849845409964b5fee7e0933fcff7539cb917dd7704ef0218640b66149f6"
+      },
+      "volumes": 1439,
+      "eligible": 888
+    },
+    {
+      "k": "F",
+      "ses": 1,
+      "t": "20160921T0225",
+      "original": "20160922T0015",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00056/ses-1/sub-00056_ses-1_task-sleep_acq-20160921T0225.txt",
+        "size": 581,
+        "sha": "7892cdd24cdec6e207bfc73aacfdf8484d4ad5c79286b62e88ba241094ec1319"
+      },
+      "image": {
+        "path": "sub-00056/ses-1/func-complex/sub-00056_ses-1_task-sleep_acq-20160921T0225_bold.nii.gz",
+        "size": 1109513827,
+        "sha": "575fb3f41d0f791f436f3b5228e217c131b4cfcbb6720f1bf5906d7c2cdc9569"
+      },
+      "volumes": 424,
+      "eligible": 338
+    },
+    {
+      "k": "F",
+      "ses": 1,
+      "t": "20160921T0250",
+      "original": "20160922T0015",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00056/ses-1/sub-00056_ses-1_task-sleep_acq-20160921T0250.txt",
+        "size": 557,
+        "sha": "64789eb506c9b2fbd6306f09c5f742fa95d214d62bfc576f3c0e05606c68e787"
+      },
+      "image": {
+        "path": "sub-00056/ses-1/func-complex/sub-00056_ses-1_task-sleep_acq-20160921T0250_bold.nii.gz",
+        "size": 1025767885,
+        "sha": "855e296d6ea241dcd10013d60b6e6e702b1a059d12a544e150fc930a58ab28a0"
+      },
+      "volumes": 392,
+      "eligible": 279
+    },
+    {
+      "k": "F",
+      "ses": 1,
+      "t": "20160921T0314",
+      "original": "20160922T0015",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00056/ses-1/sub-00056_ses-1_task-sleep_acq-20160921T0314.txt",
+        "size": 485,
+        "sha": "01c3fcceb36eee7b4a8d52dce329000e09cb90e52b0eaba74e97971714947f55"
+      },
+      "image": {
+        "path": "sub-00056/ses-1/func-complex/sub-00056_ses-1_task-sleep_acq-20160921T0314_bold.nii.gz",
+        "size": 834764066,
+        "sha": "d35d4b2505269002f00c1185434c7d9d1647ab9408a5f97b46801d9d392bbbfd"
+      },
+      "volumes": 319,
+      "eligible": 198
+    },
+    {
+      "k": "F",
+      "ses": 1,
+      "t": "20160921T0336",
+      "original": "20160922T0015",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00056/ses-1/sub-00056_ses-1_task-sleep_acq-20160921T0336.txt",
+        "size": 2165,
+        "sha": "b8bc75e5498ca8e17727e66e6d3d564356023aec1db471c5bed753f4db44a1fd"
+      },
+      "image": {
+        "path": "sub-00056/ses-1/func-complex/sub-00056_ses-1_task-sleep_acq-20160921T0336_bold.nii.gz",
+        "size": 4521476664,
+        "sha": "ba416dd553b7310473a501e6434145e5b65c58cf3c16a2f8e038e7461dbc0337"
+      },
+      "volumes": 1728,
+      "eligible": 660
+    },
+    {
+      "k": "F",
+      "ses": 1,
+      "t": "20160921T0508",
+      "original": "20160922T0015",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00056/ses-1/sub-00056_ses-1_task-sleep_acq-20160921T0508.txt",
+        "size": 2021,
+        "sha": "e35323eb919936bfbbd0502f598852d2a93c828187a8f301838301665d84d704"
+      },
+      "image": {
+        "path": "sub-00056/ses-1/func-complex/sub-00056_ses-1_task-sleep_acq-20160921T0508_bold.nii.gz",
+        "size": 4184376267,
+        "sha": "d6faee190d276e0f8a684e030c3fb69ccde0adc5635e82d9f2a25308cf7b97a3"
+      },
+      "volumes": 1599,
+      "eligible": 194
+    },
+    {
+      "k": "F",
+      "ses": 2,
+      "t": "20160921T2250",
+      "original": "20160922T0015",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160921T2250.txt",
+        "size": 377,
+        "sha": "6a0a238d197546d03b2cc9d506543fafa8a49c8f2ec5a6d56c6f2885c374014e"
+      },
+      "image": {
+        "path": "sub-00056/ses-2/func-complex/sub-00056_ses-2_task-sleep_acq-20160921T2250_bold.nii.gz",
+        "size": 544245239,
+        "sha": "1db959c711739934546fe8354f422520019efc978c5a55d691fbe5ab296e80f8"
+      },
+      "volumes": 208,
+      "eligible": 19
+    },
+    {
+      "k": "F",
+      "ses": 2,
+      "t": "20160921T2305",
+      "original": "20160922T0015",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160921T2305.txt",
+        "size": 701,
+        "sha": "86b283bcdd262b68a9295af0b6a629fedff4412a96489cdcfd58c040192cf8fa"
+      },
+      "image": {
+        "path": "sub-00056/ses-2/func-complex/sub-00056_ses-2_task-sleep_acq-20160921T2305_bold.nii.gz",
+        "size": 1350094158,
+        "sha": "4eec8b3e001401e401f40fed2e90b6f741109ed0af540650a06cc55ab1713bb8"
+      },
+      "volumes": 516,
+      "eligible": 256
+    },
+    {
+      "k": "F",
+      "ses": 2,
+      "t": "20160921T2336",
+      "original": "20160922T0015",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160921T2336.txt",
+        "size": 197,
+        "sha": "c0c241c9c51429a3f8b7c9b8937ee8ffe04b907f4cf2ac1c4efa3caf769782bb"
+      },
+      "image": {
+        "path": "sub-00056/ses-2/func-complex/sub-00056_ses-2_task-sleep_acq-20160921T2336_bold.nii.gz",
+        "size": 282591714,
+        "sha": "067cf9d3bdc8d31cd6a3500881f0e47c875e3d033a1b05515b6ac2d937e3d8ba"
+      },
+      "volumes": 108,
+      "eligible": 58
+    },
+    {
+      "k": "F",
+      "ses": 2,
+      "t": "20160921T2345",
+      "original": "20160922T0015",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160921T2345.txt",
+        "size": 701,
+        "sha": "f1ceb3d55ca3ad3637cee276681eb654d07207f0d148e64e37215d80966f954f"
+      },
+      "image": {
+        "path": "sub-00056/ses-2/func-complex/sub-00056_ses-2_task-sleep_acq-20160921T2345_bold.nii.gz",
+        "size": 1360589967,
+        "sha": "cf0739c0c73130dcd8a31534d291cbe408d1e66265ecacf80ec688fd7fc652c5"
+      },
+      "volumes": 520,
+      "eligible": 256
+    },
+    {
+      "k": "F",
+      "ses": 2,
+      "t": "20160922T0035",
+      "original": "20160922T0015",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160922T0035.txt",
+        "size": 617,
+        "sha": "f3eeb0d3e4ea65b25cc52d979cfd555adf12d007de2399064ef55b9e5be08ade"
+      },
+      "image": {
+        "path": "sub-00056/ses-2/func-complex/sub-00056_ses-2_task-sleep_acq-20160922T0035_bold.nii.gz",
+        "size": 1130342472,
+        "sha": "b2a1178372f255424e22037356063937982d22f41648c626f32700f2faec70f3"
+      },
+      "volumes": 432,
+      "eligible": 345
+    },
+    {
+      "k": "F",
+      "ses": 2,
+      "t": "20160922T0101",
+      "original": "20160922T0015",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160922T0101.txt",
+        "size": 1325,
+        "sha": "51ff0c0bcc6e9bf9d773f0e06f1bcd36c05dae9869bfd4c058c5c5d457fc9c8b"
+      },
+      "image": {
+        "path": "sub-00056/ses-2/func-complex/sub-00056_ses-2_task-sleep_acq-20160922T0101_bold.nii.gz",
+        "size": 2731467606,
+        "sha": "0f2b4d2f6019726a2ae0912c2f5c942c67f41b81fa7d21ae0b2c81cf6de8192e"
+      },
+      "volumes": 1044,
+      "eligible": 885
+    },
+    {
+      "k": "F",
+      "ses": 2,
+      "t": "20160922T0222",
+      "original": "20160922T0015",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160922T0222.txt",
+        "size": 3425,
+        "sha": "d99891d98cd6699ecd68254613a3dee3814a4735166338a6b36fd549a859f9b8"
+      },
+      "image": {
+        "path": "sub-00056/ses-2/func-complex/sub-00056_ses-2_task-sleep_acq-20160922T0222_bold.nii.gz",
+        "size": 7234399074,
+        "sha": "f3ba1443543d9e02fc6b7fa2af6f86dff4f32cb5ba1c6371a1dee743398adba8"
+      },
+      "volumes": 2765,
+      "eligible": 1460
+    },
+    {
+      "k": "F",
+      "ses": 2,
+      "t": "20160922T0455",
+      "original": "20160922T0015",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160922T0455.txt",
+        "size": 1961,
+        "sha": "d5f63175e360f497713d5e09de9d9cfe9904d26c3521e3dabac54b21935d7045"
+      },
+      "image": {
+        "path": "sub-00056/ses-2/func-complex/sub-00056_ses-2_task-sleep_acq-20160922T0455_bold.nii.gz",
+        "size": 4016004834,
+        "sha": "9dbe06ffb92fb050b736deb4bb2f44e1344e96c7608c518074d4f013d903e9db"
+      },
+      "volumes": 1535,
+      "eligible": 1191
+    }
+  ],
+  "selected": {
+    "A1": {
+      "k": "A",
+      "ses": 1,
+      "t": "20160713T0142",
+      "original": "20160713T2255",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00003/ses-1/sub-00003_ses-1_task-sleep_acq-20160713T0142.txt",
+        "size": 341,
+        "sha": "145755916a6964e71d10457e75d9135a007ae854710d4112a41b52233748c33d"
+      },
+      "image": {
+        "path": "sub-00003/ses-1/func-complex/sub-00003_ses-1_task-sleep_acq-20160713T0142_bold.nii.gz",
+        "size": 580794190,
+        "sha": "96e7d1a0cd5a1320a52670520d6df8e82fa2808deb8fc6cf53ba195be2f9c577"
+      },
+      "volumes": 222,
+      "eligible": 139
+    },
+    "A2": {
+      "k": "A",
+      "ses": 2,
+      "t": "20160713T2326",
+      "original": "20160713T2255",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00003/ses-2/sub-00003_ses-2_task-sleep_acq-20160713T2326.txt",
+        "size": 857,
+        "sha": "6b0ddc64042546e0420288426f6800e88d696b63a840b089590c89e0ead8f85d"
+      },
+      "image": {
+        "path": "sub-00003/ses-2/func-complex/sub-00003_ses-2_task-sleep_acq-20160713T2326_bold.nii.gz",
+        "size": 1684590856,
+        "sha": "dc3d135fce7c1f7d9d3753b398ffda2369cde47382919de2974d5453cd515aa2"
+      },
+      "volumes": 644,
+      "eligible": 569
+    },
+    "B1": {
+      "k": "B",
+      "ses": 1,
+      "t": "20160831T2245",
+      "original": "20160901T2310",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00006/ses-1/sub-00006_ses-1_task-sleep_acq-20160831T2245.txt",
+        "size": 881,
+        "sha": "1ac014f0487577b0875f80ad7a552473b802571ae33ef71cac16ccda65da7cd0"
+      },
+      "image": {
+        "path": "sub-00006/ses-1/func-complex/sub-00006_ses-1_task-sleep_acq-20160831T2245_bold.nii.gz",
+        "size": 1753276907,
+        "sha": "97358e7393f6315294d25b2843c816700d4863dda2603602d0b417f3236a46c5"
+      },
+      "volumes": 670,
+      "eligible": 310
+    },
+    "B2": {
+      "k": "B",
+      "ses": 2,
+      "t": "20160901T2340",
+      "original": "20160901T2310",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00006/ses-2/sub-00006_ses-2_task-sleep_acq-20160901T2340.txt",
+        "size": 425,
+        "sha": "6e743dbe13a6d4610b41fe0be98128c4a85c1817cb3ba151e593d56ae8aa6415"
+      },
+      "image": {
+        "path": "sub-00006/ses-2/func-complex/sub-00006_ses-2_task-sleep_acq-20160901T2340_bold.nii.gz",
+        "size": 727575937,
+        "sha": "13a9985cdda760e13244a4acc7ba935eb77f2b2a00753c5e7de2d134605e2d07"
+      },
+      "volumes": 278,
+      "eligible": 159
+    },
+    "C1": {
+      "k": "C",
+      "ses": 1,
+      "t": "20170118T0055",
+      "original": "20170119T0025",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00014/ses-1/sub-00014_ses-1_task-sleep_acq-20170118T0055.txt",
+        "size": 677,
+        "sha": "9a77d6584d655c562e02ce627ab6f3a8298c63fffc75917a429938ef0e58fc78"
+      },
+      "image": {
+        "path": "sub-00014/ses-1/func-complex/sub-00014_ses-1_task-sleep_acq-20170118T0055_bold.nii.gz",
+        "size": 1305610571,
+        "sha": "2c4f26b4a25de597d51d3f274c6b55c87bc07e7ee0a22225c6b3ca44fe989e3d"
+      },
+      "volumes": 499,
+      "eligible": 409
+    },
+    "C2": {
+      "k": "C",
+      "ses": 2,
+      "t": "20170119T0055",
+      "original": "20170119T0025",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00014/ses-2/sub-00014_ses-2_task-sleep_acq-20170119T0055.txt",
+        "size": 1109,
+        "sha": "a39ff451ec9166863ddc8dcdbed37382717985b2ba7784ddc4422a244521e16f"
+      },
+      "image": {
+        "path": "sub-00014/ses-2/func-complex/sub-00014_ses-2_task-sleep_acq-20170119T0055_bold.nii.gz",
+        "size": 2261140174,
+        "sha": "de88a1b3709d899458e58f09e98bf0d917defff9abc5bb25bd78bcd69e13e4dd"
+      },
+      "volumes": 864,
+      "eligible": 450
+    },
+    "D1": {
+      "k": "D",
+      "ses": 1,
+      "t": "20160518T0255",
+      "original": "20160518T2336",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00029/ses-1/sub-00029_ses-1_task-sleep_acq-20160518T0255.txt",
+        "size": 1109,
+        "sha": "1a4944bcbecb65f1825da2b15991fc3fa5c22678600dd71a9b02109884a2a2a6"
+      },
+      "image": {
+        "path": "sub-00029/ses-1/func-complex/sub-00029_ses-1_task-sleep_acq-20160518T0255_bold.nii.gz",
+        "size": 2212427634,
+        "sha": "a0d05d4d0d6563e5d1dc336317408166fddf79d2c2469d144177d719fab4da7c"
+      },
+      "volumes": 846,
+      "eligible": 685
+    },
+    "D2": {
+      "k": "D",
+      "ses": 2,
+      "t": "20160519T0005",
+      "original": "20160518T2336",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00029/ses-2/sub-00029_ses-2_task-sleep_acq-20160519T0005.txt",
+        "size": 653,
+        "sha": "127a78af44df4560a415e2f109b0afd070fb069f1ed575a967b42323920a7dfd"
+      },
+      "image": {
+        "path": "sub-00029/ses-2/func-complex/sub-00029_ses-2_task-sleep_acq-20160519T0005_bold.nii.gz",
+        "size": 1236245225,
+        "sha": "18bfa3da2da65d775d8b4c482d4206d28e656ae9ecd13c909db9062ada377412"
+      },
+      "volumes": 473,
+      "eligible": 358
+    },
+    "E1": {
+      "k": "E",
+      "ses": 1,
+      "t": "20160629T0208",
+      "original": "20160630T0000",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00047/ses-1/sub-00047_ses-1_task-sleep_acq-20160629T0208.txt",
+        "size": 521,
+        "sha": "5f5667295f451b2d939fabfb3f0369189f9830110036511c4ee27a26f311a455"
+      },
+      "image": {
+        "path": "sub-00047/ses-1/func-complex/sub-00047_ses-1_task-sleep_acq-20160629T0208_bold.nii.gz",
+        "size": 920035262,
+        "sha": "a4eed4e5f5b9ffd3ab20be0f0acc09be826c1fe086f2851753da5b4aef3f2f1a"
+      },
+      "volumes": 352,
+      "eligible": 269
+    },
+    "E2": {
+      "k": "E",
+      "ses": 2,
+      "t": "20160630T0031",
+      "original": "20160630T0000",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0031.txt",
+        "size": 833,
+        "sha": "b4d72456fba74842f32a3b83433fe59e9671d9023812efe3ffe3f998e4c9f198"
+      },
+      "image": {
+        "path": "sub-00047/ses-2/func-complex/sub-00047_ses-2_task-sleep_acq-20160630T0031_bold.nii.gz",
+        "size": 1543170019,
+        "sha": "38d2783fe0702b8f906b6bbd9af247d907dbc188d53af1f8137f281ec0bdff26"
+      },
+      "volumes": 590,
+      "eligible": 379
+    },
+    "F1": {
+      "k": "F",
+      "ses": 1,
+      "t": "20160921T0314",
+      "original": "20160922T0015",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00056/ses-1/sub-00056_ses-1_task-sleep_acq-20160921T0314.txt",
+        "size": 485,
+        "sha": "01c3fcceb36eee7b4a8d52dce329000e09cb90e52b0eaba74e97971714947f55"
+      },
+      "image": {
+        "path": "sub-00056/ses-1/func-complex/sub-00056_ses-1_task-sleep_acq-20160921T0314_bold.nii.gz",
+        "size": 834764066,
+        "sha": "d35d4b2505269002f00c1185434c7d9d1647ab9408a5f97b46801d9d392bbbfd"
+      },
+      "volumes": 319,
+      "eligible": 198
+    },
+    "F2": {
+      "k": "F",
+      "ses": 2,
+      "t": "20160922T0035",
+      "original": "20160922T0015",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160922T0035.txt",
+        "size": 617,
+        "sha": "f3eeb0d3e4ea65b25cc52d979cfd555adf12d007de2399064ef55b9e5be08ade"
+      },
+      "image": {
+        "path": "sub-00056/ses-2/func-complex/sub-00056_ses-2_task-sleep_acq-20160922T0035_bold.nii.gz",
+        "size": 1130342472,
+        "sha": "b2a1178372f255424e22037356063937982d22f41648c626f32700f2faec70f3"
+      },
+      "volumes": 432,
+      "eligible": 345
+    }
+  }
+}

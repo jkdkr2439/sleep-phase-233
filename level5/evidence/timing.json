@@ -1,0 +1,129 @@
+{
+  "utc": "2026-12-18T10:34:19.985530+00:00",
+  "code": "4224b4254fafb90b73b9928676e89c8d231c8604c60f407dad7d5f001376ce85",
+  "rows": [
+    {
+      "run": "G1",
+      "score": 245,
+      "header": 245,
+      "delta": 0,
+      "head_sha": "a7d6bb6603bcd987822a37688255c15d0284bfa0e14d0214b4d7dbfbad88db33",
+      "last_included": 234,
+      "compatible": true
+    },
+    {
+      "run": "G2",
+      "score": 272,
+      "header": 272,
+      "delta": 0,
+      "head_sha": "5b22a1b9462474b6355d4da2e5048b8806e88ca071cac12be7ba7fb044fbe682",
+      "last_included": 247,
+      "compatible": true
+    },
+    {
+      "run": "H1",
+      "score": 534,
+      "header": 534,
+      "delta": 0,
+      "head_sha": "b02d8c98487b19992d3921143bbdd76295e00140fadeae7accd4afa904145390",
+      "last_included": 531,
+      "compatible": true
+    },
+    {
+      "run": "H2",
+      "score": 417,
+      "header": 417,
+      "delta": 0,
+      "head_sha": "09747ba4f98b44275d661f50a4958ea015c842348757311c2c502a22e71c1454",
+      "last_included": 409,
+      "compatible": true
+    },
+    {
+      "run": "I1",
+      "score": 358,
+      "header": 358,
+      "delta": 0,
+      "head_sha": "0713497a95bcb527827427ff0325303e9768594961001af9d5079194a542eae9",
+      "last_included": 353,
+      "compatible": true
+    },
+    {
+      "run": "I2",
+      "score": 442,
+      "header": 442,
+      "delta": 0,
+      "head_sha": "05bbaf49fed06346cea587a760534cf5012dd3e01b4eb65da0e471319c5205f4",
+      "last_included": 433,
+      "compatible": true
+    },
+    {
+      "run": "J1",
+      "score": 298,
+      "header": 298,
+      "delta": 0,
+      "head_sha": "7afce1ba17db6afd359e1a68d8235677c196fbc9efb2d68bd92fda8d2b52ffe5",
+      "last_included": 296,
+      "compatible": true
+    },
+    {
+      "run": "J2",
+      "score": 489,
+      "header": 489,
+      "delta": 0,
+      "head_sha": "0876473c7fcfa3a30dc59ddf6b2c0b772bc45a50d519ae0b81412073a74eabec",
+      "last_included": 483,
+      "compatible": true
+    },
+    {
+      "run": "K1",
+      "score": 228,
+      "header": 228,
+      "delta": 0,
+      "head_sha": "62bec1ea3c499d677d1ad2d46b2f4032b1fee8ea65a100b3de8d41cc4283dad4",
+      "last_included": 222,
+      "compatible": true
+    },
+    {
+      "run": "K2",
+      "score": 358,
+      "header": 358,
+      "delta": 0,
+      "head_sha": "b31ce932213b549a25e286520859125af49722fe995285576da7fc3efc03af97",
+      "last_included": 347,
+      "compatible": true
+    },
+    {
+      "run": "L1",
+      "score": 439,
+      "header": 439,
+      "delta": 0,
+      "head_sha": "aacb35dd4faab76e5cc76980927a8477384683423fd6e71fc5a78dbb20181e1d",
+      "last_included": 435,
+      "compatible": true
+    },
+    {
+      "run": "L2",
+      "score": 1143,
+      "header": 1144,
+      "delta": 1,
+      "head_sha": "a32af9f06b4ee8812d563baa0db0e1a64e0a7a76e55b91e8bfa5d4b4cdef0e65",
+      "last_included": 1139,
+      "compatible": true,
+      "motion": {
+        "path": "derivatives/afni_proc_motionpars/sub-00105/ses-2/sub-00105_ses-2_task-sleep_acq-20170413T0303.1D",
+        "size": 61776,
+        "sha": "e8cf4ad094b989139bf3eb33592de5b6a20b92e81c1ce3c4ad171782529b5980"
+      },
+      "motion_len": 1144,
+      "markers": {
+        "path": "derivatives/eeg_gac_cbc/sub-00105/ses-2/sub-00105_ses-2_task-sleep_acq-20170413T0303_eeg.vmrk",
+        "size": 619911,
+        "sha": "2185f664ed9d531aeb9e03d3f4dd0328380f4562a802da034b59c258f85924b4"
+      },
+      "triggers": 1144,
+      "spacings": [
+        750
+      ]
+    }
+  ]
+}

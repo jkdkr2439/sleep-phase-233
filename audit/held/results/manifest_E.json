@@ -1,0 +1,44 @@
+[
+  {
+    "file": "E.dat",
+    "source": "https://s3.amazonaws.com/openneuro.org/ds005127/derivatives/eeg_gac_cbc/sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0000_eeg.dat",
+    "bytes": 134994600,
+    "sha256": "94e449d3a1a91be37bcb1da820881341d585edc4c27837940ac4b1f761284a15"
+  },
+  {
+    "file": "E.vhdr",
+    "source": "https://s3.amazonaws.com/openneuro.org/ds005127/derivatives/eeg_gac_cbc/sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0000_eeg.vhdr",
+    "bytes": 3929,
+    "sha256": "bdc14b984dd8a8141d01870934cfde226c9a89adb5214f3d99f079d0930822a5"
+  },
+  {
+    "file": "E.vmrk",
+    "source": "https://s3.amazonaws.com/openneuro.org/ds005127/derivatives/eeg_gac_cbc/sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0000_eeg.vmrk",
+    "bytes": 284706,
+    "sha256": "befa0f56692a091622c0238fd18be833c399703f549c88004022894369df7224"
+  },
+  {
+    "file": "E.1D",
+    "source": "https://s3.amazonaws.com/openneuro.org/ds005127/derivatives/afni_proc_motionpars/sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0000.1D",
+    "bytes": 29052,
+    "sha256": "c2115961af041e2a42d835f714bcf1e117864c4160c3b5956984497e86175297"
+  },
+  {
+    "file": "20160630T0000.txt",
+    "source": "https://s3.amazonaws.com/openneuro.org/ds005127/derivatives/sleep_scoring_mr/sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0000.txt",
+    "bytes": 857,
+    "sha256": "411f87422d2e51d51287cbf65630bcc1cb186697b57665e2e99106919d0c0fca"
+  },
+  {
+    "file": "E.json",
+    "source": "https://s3.amazonaws.com/openneuro.org/ds005127/sub-00047/ses-2/func-complex/sub-00047_ses-2_task-sleep_acq-20160630T0000_bold.json",
+    "bytes": 1704,
+    "sha256": "8fcc0668622d9d94fc4222c4c8ca58238c5b0367a6132c5b4a1c00b9d5040c6b"
+  },
+  {
+    "file": "E.nii.gz",
+    "source": "https://s3.amazonaws.com/openneuro.org/ds005127/sub-00047/ses-2/func-complex/sub-00047_ses-2_task-sleep_acq-20160630T0000_bold.nii.gz",
+    "bytes": 1407359993,
+    "sha256": "bab533c1bdb2a85bc1c705d5f7dc852da298c8744cb3e055e0dc3e163be92c01"
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "tag": "1362946bb5b692bccb38e203c52f11fa375bb881",
+  "objects": [
+    {
+      "url": "https://s3.amazonaws.com/openneuro.org/ds008792/sub-001/ses-1/func/sub-001_ses-1_task-VOB_acq-ME_echo-1_part-phase_bold.nii.gz",
+      "bytes": 372136086,
+      "sha256": "3e923d6162ee82d6203ba942815fc72fd74006ff1e8631d4294b037cb533ad9e",
+      "file": "VOB_1_phase.nii.gz",
+      "meta_sha": "2a1a378ba0708ff124b0c30f3b01d9d862d59c7ed0b18fed941e08aecb45752c"
+    },
+    {
+      "url": "https://s3.amazonaws.com/openneuro.org/ds008792/sub-001/ses-1/func/sub-001_ses-1_task-VOB_acq-ME_echo-2_part-phase_bold.nii.gz",
+      "bytes": 373023868,
+      "sha256": "20a4248bac372df943e1e7e7fec3b5b6f48de691c781e9af659c503a5f692535",
+      "file": "VOB_2_phase.nii.gz",
+      "meta_sha": "98d0d05b23bde35aeb06a9c34641952f30c2a5b006f2513f07f26d28df259a28"
+    },
+    {
+      "url": "https://s3.amazonaws.com/openneuro.org/ds008792/sub-001/ses-1/func/sub-001_ses-1_task-VOB_acq-ME_echo-3_part-phase_bold.nii.gz",
+      "bytes": 373254824,
+      "sha256": "773c4300b3b2054e9015517fb5eb01b762a97aa43d65d6766c397dc5a1990c79",
+      "file": "VOB_3_phase.nii.gz",
+      "meta_sha": "e5ee125ef1b26d0372677efec5ae1fbcaa620af1b96fba4e5106452f89b30074"
+    },
+    {
+      "url": "https://s3.amazonaws.com/openneuro.org/ds008792/sub-001/ses-1/func/sub-001_ses-1_task-VOB_acq-ME_echo-1_part-mag_bold.nii.gz",
+      "bytes": 342603865,
+      "sha256": "180c420d2ae6e5fe88fcccaedd0a92061d97d9379abf65c8d63baa8b6f64b979",
+      "file": "VOB_1_mag.nii.gz",
+      "meta_sha": "d8455046053fc3401ce96d18e40e5bb061e86d05529913b8ea24b9d5e23e6509"
+    }
+  ],
+  "events_sha": "4354bf204b7e3b58c364816aab8385c181e013cf4f81a372eb85deb4b7dadcda",
+  "utc": "2026-12-18T09:11:18.183417+00:00"
+}

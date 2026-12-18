@@ -1,0 +1,186 @@
+{
+  "max_complex_difference": 0.0,
+  "simulation": {
+    "neural": {
+      "mean_slope": 0.6690325659089712,
+      "slope_quantiles": [
+        0.5336108565280695,
+        0.8134762680462955
+      ],
+      "passes": 283,
+      "trials": 300,
+      "example": {
+        "slope": 0.6600514949082057,
+        "max_lag_samples": 0,
+        "magnitude_r": -0.033936499101818535,
+        "swap_slope": -0.09650539873681804
+      }
+    },
+    "artifact": {
+      "mean_slope": 0.6690325659089712,
+      "slope_quantiles": [
+        0.5336108565280695,
+        0.8134762680462955
+      ],
+      "passes": 283,
+      "trials": 300,
+      "example": {
+        "slope": 0.6600514949082057,
+        "max_lag_samples": 0,
+        "magnitude_r": -0.033936499101818535,
+        "swap_slope": -0.09650539873681804
+      }
+    },
+    "mixed": {
+      "mean_slope": 0.6690325659089711,
+      "slope_quantiles": [
+        0.5336108565280694,
+        0.8134762680462954
+      ],
+      "passes": 283,
+      "trials": 300,
+      "example": {
+        "slope": 0.6600514949082057,
+        "max_lag_samples": 0,
+        "magnitude_r": -0.033936499101818535,
+        "swap_slope": -0.09650539873681804
+      }
+    },
+    "partial": {
+      "mean_slope": 0.40073711585364236,
+      "slope_quantiles": [
+        0.2577014097419671,
+        0.5497448465265072
+      ],
+      "passes": 267,
+      "trials": 300,
+      "example": {
+        "slope": 0.3768300033163493,
+        "max_lag_samples": 0,
+        "magnitude_r": -0.03393649910181836,
+        "swap_slope": -0.15631738250812435
+      }
+    },
+    "independent": {
+      "mean_slope": -0.0013367466601898177,
+      "slope_quantiles": [
+        -0.14627595195455848,
+        0.154170479955775
+      ],
+      "passes": 1,
+      "trials": 300,
+      "example": {
+        "slope": -0.028975369581614854,
+        "max_lag_samples": 4,
+        "magnitude_r": -0.03393649910181894,
+        "swap_slope": -0.18323197063164684
+      }
+    },
+    "off": {
+      "mean_slope": -0.000967434091028872,
+      "slope_quantiles": [
+        -0.13638914347193054,
+        0.14347626804629554
+      ],
+      "passes": 1,
+      "trials": 300,
+      "example": {
+        "slope": -0.009948505091794521,
+        "max_lag_samples": -5,
+        "magnitude_r": -0.03393649910181824,
+        "swap_slope": -0.1204285830982099
+      }
+    }
+  },
+  "pete_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+  "adapter_hash": "c3f4cabc79a27eef8b345f4d16343b1e344aafea56f182a8417d230bc4ab4e56",
+  "lab_hash": "df8c614599dfd124cff3b0fa500fc4808a2de56e8c20dd1b46cc0267e0435c41",
+  "seed_interval": [
+    5000,
+    5299
+  ],
+  "replayed": 6,
+  "retained_parent": "0eafd96a17420d5a079b3c0bd2a89e76d154471b6bb23d05f5e922c8428845ac",
+  "existing": {
+    "status": "UNKNOWN",
+    "reason": "no affordable discriminating observation",
+    "choices": [
+      {
+        "sensor": "phase",
+        "separated_pairs": 0,
+        "cost": 1,
+        "resolution": 0.05,
+        "span": 1.1102230246251565e-16
+      },
+      {
+        "sensor": "magnitude",
+        "separated_pairs": 0,
+        "cost": 1,
+        "resolution": 0.05,
+        "span": 0.0
+      },
+      {
+        "sensor": "swap",
+        "separated_pairs": 0,
+        "cost": 1,
+        "resolution": 0.05,
+        "span": 0.0
+      }
+    ]
+  },
+  "compatibility": {
+    "status": "UNKNOWN",
+    "compatible": [
+      "neural",
+      "artifact",
+      "mixed"
+    ],
+    "observation": {
+      "sensor": "phase",
+      "value": 0.67,
+      "resolution": 0.05
+    },
+    "scope": "Compatibility within supplied hypotheses; an unmodeled alternative remains possible."
+  },
+  "with_hypothetical_monitor": {
+    "status": "SELECTED",
+    "choice": {
+      "sensor": "artifact_channel",
+      "separated_pairs": 3,
+      "cost": 1,
+      "resolution": 0.05,
+      "span": 0.67
+    },
+    "choices": [
+      {
+        "sensor": "phase",
+        "separated_pairs": 0,
+        "cost": 1,
+        "resolution": 0.05,
+        "span": 1.1102230246251565e-16
+      },
+      {
+        "sensor": "magnitude",
+        "separated_pairs": 0,
+        "cost": 1,
+        "resolution": 0.05,
+        "span": 0.0
+      },
+      {
+        "sensor": "swap",
+        "separated_pairs": 0,
+        "cost": 1,
+        "resolution": 0.05,
+        "span": 0.0
+      },
+      {
+        "sensor": "artifact_channel",
+        "separated_pairs": 3,
+        "cost": 1,
+        "resolution": 0.05,
+        "span": 0.67
+      }
+    ],
+    "remaining_budget": 0
+  }
+}

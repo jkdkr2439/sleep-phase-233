@@ -1,0 +1,10 @@
+{
+  "start": "2026-12-18T09:35:14.507118+00:00",
+  "end": "2026-12-18T09:35:24.200716+00:00",
+  "frames": 279,
+  "cells": 22835,
+  "error": 1.6667667565584132e-08,
+  "sha": "afb57dd9a1ad680a1a9164b3e05ada0ee6a56eac5c2a19c76dce6c6ab1e0d49e",
+  "source": "32c172a1005d7e4d6518ae12dcf7cef5a72fbd10ee29e2eed97a6451edd20c20",
+  "code": "5ce69e6bcdb798fd954260b8583afbc9f7fd0a9cdb208c1f02fb5fbf10216073"
+}

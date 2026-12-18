@@ -1,0 +1,5 @@
+# C118 · Diagnostic addition after seeing predictions, before any target acquisition
+
+The primary scalar is almost identical across people because normalization to the development median is active in all three. Keep every primary gate. Tiny differences from the constant baseline must not be interpreted as personalization. O's T1 mutual-information flag stays. The omitted-person scores were already required.
+
+Add a diagnostic with unconstrained sign of the predicted coefficient but fixed positive physical orientation. Use the existing C59 four-edge circulation loops independently of t, on the 24 interior candidate slices of the full image with registered C59 weights f and valid−f. Use C59's central Gaussian tissue weighting and peripheral fluid weighting, z peak speed 0.3 and 1 mm/s respectively at unit drive, positive frontal EEG level normalized by full eligible peak. No subject-specific amplitude matching. This velocity convention caps only the sampled axial component. Do not use this test as a substitute for a failed primary. Save all three forecasts and digests before acquiring outcomes.

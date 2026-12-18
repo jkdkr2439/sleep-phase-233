@@ -1,0 +1,128 @@
+{
+  "start": "2026-12-18T09:33:28.270141+00:00",
+  "end": "2026-12-18T09:33:35.768561+00:00",
+  "source": {
+    "files": [
+      {
+        "tag": "d2514e77f6aec06b912ec366536d9bc08a62dc92",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005127/sub-00029/ses-1/anat/sub-00029_ses-1_acq-mprage_T1w.nii.gz",
+        "size": 8836286,
+        "sha256": "b981b41d6336cadf3148d911d3676ef5bfc86d6b2ebe9a214a4f12ff3f997f13",
+        "name": "D_T1w.nii.gz"
+      },
+      {
+        "tag": "d2514e77f6aec06b912ec366536d9bc08a62dc92",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005127/sub-00029/ses-1/anat/sub-00029_ses-1_acq-t2_T2w.nii.gz",
+        "size": 6315641,
+        "sha256": "314013111891e7b9cfc645caf9be1cecbb3f68d2ebf87a61d4936a7278088e10",
+        "name": "D_T2w.nii.gz"
+      }
+    ],
+    "utc": "2026-12-18T09:32:18.504202+00:00"
+  },
+  "align": {
+    "D_T1w.nii.gz": {
+      "MI_before": 0.3529177497127527,
+      "MI_after": 0.5568142010036754,
+      "parameters_rad_mm": [
+        -0.014405384589270718,
+        0.006160061765506941,
+        0.01888075287804181,
+        -2.3420855515528958,
+        -2.078738929004589,
+        17.867006425105878
+      ],
+      "center_mm": [
+        -1.25,
+        19.20519256591797,
+        -0.7845008373260498
+      ],
+      "stop": "RegularStepGradientDescentOptimizerv4: Gradient magnitude tolerance met after 12 iterations. Gradient magnitude (4.10257e-05) is less than gradient magnitude tolerance (0.0001).",
+      "wrong_shift_MI": [
+        0.4479062199947219,
+        0.4350071319241119,
+        0.4160095998758733,
+        0.42527956076259316,
+        0.4360926574993689,
+        0.4455807168645673
+      ],
+      "shape": [
+        256,
+        256,
+        176
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flag": false
+    },
+    "D_T2w.nii.gz": {
+      "MI_before": 0.32114193945060476,
+      "MI_after": 0.5229508125591209,
+      "parameters_rad_mm": [
+        -0.018115545381819902,
+        0.009735942481161622,
+        0.024846440127055957,
+        -2.031929497451973,
+        -1.2777781226008065,
+        19.358198758504056
+      ],
+      "center_mm": [
+        -1.25,
+        19.20519256591797,
+        -0.7845008373260498
+      ],
+      "stop": "RegularStepGradientDescentOptimizerv4: Step too small after 15 iterations. Current step (0.0188478) is less than minimum step (0.025).",
+      "wrong_shift_MI": [
+        0.3915414509158285,
+        0.3995512013145029,
+        0.371459813247231,
+        0.36476509037109656,
+        0.38286745702815494,
+        0.3967727746291474
+      ],
+      "shape": [
+        256,
+        256,
+        100
+      ],
+      "spacing": [
+        0.859375,
+        0.859375,
+        1.7000000476837158
+      ],
+      "flag": false
+    }
+  },
+  "orientation": [
+    [
+      -0.0,
+      -2.5,
+      -0.0,
+      90.0
+    ],
+    [
+      -2.5,
+      -0.0,
+      -0.0,
+      99.54480743408203
+    ],
+    [
+      0.0,
+      0.0,
+      2.4000000953674316,
+      -59.584503173828125
+    ]
+  ],
+  "percentile_limits": [
+    0.1345010954799738,
+    1.895415670263866
+  ],
+  "fraction_valid": 0.9932319391634981,
+  "map_mean": 0.0877034772015896,
+  "cache": "378f22c01f02d206e9f8bd9055228b228bb3e4356c6aadfa878224f75ff4a33c",
+  "code": "7bb71fb0aad7fd9429761383db58c68a8a32da666d6e034c029b4b9ca03f8489",
+  "simpleitk": "2.6.0"
+}

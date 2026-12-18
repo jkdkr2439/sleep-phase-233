@@ -1,0 +1,956 @@
+{
+  "start": "2026-12-18T11:36:27.522836+00:00",
+  "end": "2026-12-18T11:36:37.091072+00:00",
+  "code": "d8d4f32b415b32c2c88ac9080a184fa09c9aa8c6cae0a1f081a9405b8dbc412d",
+  "parent": "b0af01aee0acdfd58cdc2e586cbbc777f517edf7b2b23e3e970adb192cea9220",
+  "rows": [
+    {
+      "person": "A",
+      "blocks": 1,
+      "samples": 299250,
+      "peak_ratio": 1.0047272659830608,
+      "half_span_s": 0.14480659576604615,
+      "pairs": 3226,
+      "required_sampled": 0.004004693888369111,
+      "required_continuous": 0.00402362514156017,
+      "fluid_only_continuous_scalar": 0.22354079088228407,
+      "rate_lower_s": 0.0008016357081678983,
+      "strain_min_percent": 0.011553596868969025
+    },
+    {
+      "person": "B",
+      "blocks": 2,
+      "samples": 201000,
+      "peak_ratio": 1.0155658282419775,
+      "half_span_s": 0.16694849253615374,
+      "pairs": 3192,
+      "required_sampled": 0.05439849020403553,
+      "required_continuous": 0.05524524775917444,
+      "fluid_only_continuous_scalar": 4.228461490241864,
+      "rate_lower_s": 0.01836979581695083,
+      "strain_min_percent": 0.3019803969916719
+    },
+    {
+      "person": "C",
+      "blocks": 5,
+      "samples": 183750,
+      "peak_ratio": 1.0285997953872643,
+      "half_span_s": 0.15820808519713792,
+      "pairs": 3103,
+      "required_sampled": 0.023410566083995454,
+      "required_continuous": 0.024080103483897754,
+      "fluid_only_continuous_scalar": 1.9375173782058495,
+      "rate_lower_s": 0.007338234283838152,
+      "strain_min_percent": 0.11286877558991971
+    },
+    {
+      "person": "D",
+      "blocks": 1,
+      "samples": 209250,
+      "peak_ratio": 1.105698718078989,
+      "half_span_s": 0.15250493348187438,
+      "pairs": 3899,
+      "required_sampled": 0.016526154763823426,
+      "required_continuous": 0.01827294813713454,
+      "fluid_only_continuous_scalar": 1.7851020483116025,
+      "rate_lower_s": 0.00833722653649758,
+      "strain_min_percent": 0.11499228113250379
+    },
+    {
+      "person": "E",
+      "blocks": 2,
+      "samples": 246000,
+      "peak_ratio": 1.0145643117585992,
+      "half_span_s": 0.15772207073458278,
+      "pairs": 2656,
+      "required_sampled": 0.011691633207351487,
+      "required_continuous": 0.011861913798350544,
+      "fluid_only_continuous_scalar": 0.5444630599152673,
+      "rate_lower_s": 0.0020011064270335265,
+      "strain_min_percent": 0.031108786872754392
+    },
+    {
+      "person": "F",
+      "blocks": 1,
+      "samples": 195000,
+      "peak_ratio": 1.0095819952953866,
+      "half_span_s": 0.16054225394987015,
+      "pairs": 3136,
+      "required_sampled": 0.014459734776855917,
+      "required_continuous": 0.014598287887460287,
+      "fluid_only_continuous_scalar": 0.8772928165175742,
+      "rate_lower_s": 0.0035575124937298674,
+      "strain_min_percent": 0.056571043942905595
+    }
+  ],
+  "details": [
+    {
+      "person": "A",
+      "slot": 2,
+      "cells": 1,
+      "difference": 0.0,
+      "dual": 0.0
+    },
+    {
+      "person": "A",
+      "slot": 3,
+      "cells": 2,
+      "difference": 6.938893903907228e-18,
+      "dual": 0.0
+    },
+    {
+      "person": "A",
+      "slot": 4,
+      "cells": 11,
+      "difference": 0.0005665538033752804,
+      "dual": 0.0005665538033750167
+    },
+    {
+      "person": "A",
+      "slot": 5,
+      "cells": 31,
+      "difference": 0.0058619659408624125,
+      "dual": 0.0058619659408623605
+    },
+    {
+      "person": "A",
+      "slot": 6,
+      "cells": 37,
+      "difference": 0.01449514469941622,
+      "dual": 0.0144951446994162
+    },
+    {
+      "person": "A",
+      "slot": 7,
+      "cells": 47,
+      "difference": 0.019490976336322713,
+      "dual": 0.019490976336322505
+    },
+    {
+      "person": "A",
+      "slot": 8,
+      "cells": 68,
+      "difference": 0.05964678801519682,
+      "dual": 0.05964678801519673
+    },
+    {
+      "person": "A",
+      "slot": 9,
+      "cells": 89,
+      "difference": 0.027992379557540845,
+      "dual": 0.02799237955754084
+    },
+    {
+      "person": "A",
+      "slot": 10,
+      "cells": 113,
+      "difference": 0.1117394076988597,
+      "dual": 0.1117394076988596
+    },
+    {
+      "person": "A",
+      "slot": 11,
+      "cells": 159,
+      "difference": 0.24864576019791124,
+      "dual": 0.24864576019791118
+    },
+    {
+      "person": "A",
+      "slot": 12,
+      "cells": 185,
+      "difference": 0.2964062415447679,
+      "dual": 0.2964062415447678
+    },
+    {
+      "person": "A",
+      "slot": 13,
+      "cells": 229,
+      "difference": 0.3490310707365549,
+      "dual": 0.3490310707365549
+    },
+    {
+      "person": "A",
+      "slot": 14,
+      "cells": 282,
+      "difference": 0.40105780802125146,
+      "dual": 0.40105780802125124
+    },
+    {
+      "person": "A",
+      "slot": 15,
+      "cells": 307,
+      "difference": 0.4502813785438674,
+      "dual": 0.4502813785438671
+    },
+    {
+      "person": "A",
+      "slot": 16,
+      "cells": 313,
+      "difference": 0.4698100541899457,
+      "dual": 0.46981005418994537
+    },
+    {
+      "person": "A",
+      "slot": 17,
+      "cells": 308,
+      "difference": 0.47815729147595226,
+      "dual": 0.47815729147595204
+    },
+    {
+      "person": "A",
+      "slot": 18,
+      "cells": 275,
+      "difference": 0.3924267553464706,
+      "dual": 0.3924267553464706
+    },
+    {
+      "person": "A",
+      "slot": 19,
+      "cells": 233,
+      "difference": 0.3080777886929045,
+      "dual": 0.30807778869290436
+    },
+    {
+      "person": "A",
+      "slot": 20,
+      "cells": 201,
+      "difference": 0.196710409024492,
+      "dual": 0.196710409024492
+    },
+    {
+      "person": "A",
+      "slot": 21,
+      "cells": 178,
+      "difference": 0.12655073891683266,
+      "dual": 0.12655073891683263
+    },
+    {
+      "person": "A",
+      "slot": 22,
+      "cells": 157,
+      "difference": 0.1114759863481362,
+      "dual": 0.11147598634813619
+    },
+    {
+      "person": "B",
+      "slot": 3,
+      "cells": 7,
+      "difference": 0.0006471265777022207,
+      "dual": 0.000647126577702219
+    },
+    {
+      "person": "B",
+      "slot": 4,
+      "cells": 13,
+      "difference": 0.008708100701135438,
+      "dual": 0.008708100701135193
+    },
+    {
+      "person": "B",
+      "slot": 5,
+      "cells": 29,
+      "difference": 0.020438020042527497,
+      "dual": 0.02043802004252747
+    },
+    {
+      "person": "B",
+      "slot": 6,
+      "cells": 40,
+      "difference": 0.00861508123561093,
+      "dual": 0.008615081235610896
+    },
+    {
+      "person": "B",
+      "slot": 7,
+      "cells": 44,
+      "difference": 0.029807933133610964,
+      "dual": 0.029807933133610787
+    },
+    {
+      "person": "B",
+      "slot": 8,
+      "cells": 49,
+      "difference": 0.018776631220458168,
+      "dual": 0.018776631220458175
+    },
+    {
+      "person": "B",
+      "slot": 9,
+      "cells": 69,
+      "difference": 0.03134148542672094,
+      "dual": 0.03134148542672093
+    },
+    {
+      "person": "B",
+      "slot": 10,
+      "cells": 92,
+      "difference": 0.029306346076033274,
+      "dual": 0.02930634607603319
+    },
+    {
+      "person": "B",
+      "slot": 11,
+      "cells": 119,
+      "difference": 0.033053656191606384,
+      "dual": 0.03305365619160627
+    },
+    {
+      "person": "B",
+      "slot": 12,
+      "cells": 149,
+      "difference": 0.22156668365288085,
+      "dual": 0.2215666836528808
+    },
+    {
+      "person": "B",
+      "slot": 13,
+      "cells": 193,
+      "difference": 0.5395342283204126,
+      "dual": 0.5395342283204123
+    },
+    {
+      "person": "B",
+      "slot": 14,
+      "cells": 258,
+      "difference": 0.43697378136164167,
+      "dual": 0.4369737813616416
+    },
+    {
+      "person": "B",
+      "slot": 15,
+      "cells": 286,
+      "difference": 0.13613435457463288,
+      "dual": 0.13613435457463288
+    },
+    {
+      "person": "B",
+      "slot": 16,
+      "cells": 323,
+      "difference": 0.44482197620219566,
+      "dual": 0.44482197620219555
+    },
+    {
+      "person": "B",
+      "slot": 17,
+      "cells": 344,
+      "difference": 0.3976715077323605,
+      "dual": 0.3976715077323604
+    },
+    {
+      "person": "B",
+      "slot": 18,
+      "cells": 309,
+      "difference": 0.33349826829833784,
+      "dual": 0.3334982682983378
+    },
+    {
+      "person": "B",
+      "slot": 19,
+      "cells": 276,
+      "difference": 0.7980326226948722,
+      "dual": 0.7980326226948712
+    },
+    {
+      "person": "B",
+      "slot": 20,
+      "cells": 241,
+      "difference": 0.2725277126327274,
+      "dual": 0.2725277126327273
+    },
+    {
+      "person": "B",
+      "slot": 21,
+      "cells": 190,
+      "difference": 0.18810917561708038,
+      "dual": 0.18810917561708027
+    },
+    {
+      "person": "B",
+      "slot": 22,
+      "cells": 161,
+      "difference": 0.1658954585473564,
+      "dual": 0.16589545854735635
+    },
+    {
+      "person": "C",
+      "slot": 2,
+      "cells": 10,
+      "difference": 0.004838690084411616,
+      "dual": 0.004838690084411535
+    },
+    {
+      "person": "C",
+      "slot": 3,
+      "cells": 11,
+      "difference": 0.0009033661411238514,
+      "dual": 0.0009033661411238297
+    },
+    {
+      "person": "C",
+      "slot": 4,
+      "cells": 16,
+      "difference": 0.006122923931803182,
+      "dual": 0.0061229239318031335
+    },
+    {
+      "person": "C",
+      "slot": 5,
+      "cells": 28,
+      "difference": 0.014317866356018463,
+      "dual": 0.014317866356018453
+    },
+    {
+      "person": "C",
+      "slot": 6,
+      "cells": 13,
+      "difference": 0.012843092007347068,
+      "dual": 0.012843092007347068
+    },
+    {
+      "person": "C",
+      "slot": 7,
+      "cells": 29,
+      "difference": 0.022070423610936418,
+      "dual": 0.022070423610936384
+    },
+    {
+      "person": "C",
+      "slot": 8,
+      "cells": 62,
+      "difference": 0.015475435327657827,
+      "dual": 0.01547543532765773
+    },
+    {
+      "person": "C",
+      "slot": 9,
+      "cells": 88,
+      "difference": 0.03988866383179285,
+      "dual": 0.03988866383179211
+    },
+    {
+      "person": "C",
+      "slot": 10,
+      "cells": 123,
+      "difference": 0.06651468293356683,
+      "dual": 0.06651468293356677
+    },
+    {
+      "person": "C",
+      "slot": 11,
+      "cells": 159,
+      "difference": 0.09785245316377389,
+      "dual": 0.09785245316377383
+    },
+    {
+      "person": "C",
+      "slot": 12,
+      "cells": 185,
+      "difference": 0.4582150717109319,
+      "dual": 0.45821507171093184
+    },
+    {
+      "person": "C",
+      "slot": 13,
+      "cells": 239,
+      "difference": 0.09849771620192621,
+      "dual": 0.09849771620192621
+    },
+    {
+      "person": "C",
+      "slot": 14,
+      "cells": 280,
+      "difference": 0.32764144418518915,
+      "dual": 0.3276414441851891
+    },
+    {
+      "person": "C",
+      "slot": 15,
+      "cells": 305,
+      "difference": 0.7313823336759521,
+      "dual": 0.7313823336759518
+    },
+    {
+      "person": "C",
+      "slot": 16,
+      "cells": 316,
+      "difference": 0.44316884182884914,
+      "dual": 0.44316884182884864
+    },
+    {
+      "person": "C",
+      "slot": 17,
+      "cells": 288,
+      "difference": 0.3846693422028878,
+      "dual": 0.3846693422028876
+    },
+    {
+      "person": "C",
+      "slot": 18,
+      "cells": 245,
+      "difference": 0.34682090621167944,
+      "dual": 0.3468209062116793
+    },
+    {
+      "person": "C",
+      "slot": 19,
+      "cells": 210,
+      "difference": 0.26853681694862197,
+      "dual": 0.2685368169486217
+    },
+    {
+      "person": "C",
+      "slot": 20,
+      "cells": 184,
+      "difference": 0.20234248112688275,
+      "dual": 0.20234248112688272
+    },
+    {
+      "person": "C",
+      "slot": 21,
+      "cells": 155,
+      "difference": 0.4852959375661126,
+      "dual": 0.4852959375661125
+    },
+    {
+      "person": "C",
+      "slot": 22,
+      "cells": 157,
+      "difference": 0.1050800522496075,
+      "dual": 0.10508005224960741
+    },
+    {
+      "person": "D",
+      "slot": 2,
+      "cells": 5,
+      "difference": 7.492692443746788e-05,
+      "dual": 7.492692443732206e-05
+    },
+    {
+      "person": "D",
+      "slot": 3,
+      "cells": 5,
+      "difference": 0.00013005656242623398,
+      "dual": 0.00013005656242619408
+    },
+    {
+      "person": "D",
+      "slot": 4,
+      "cells": 5,
+      "difference": 0.00025415120062647137,
+      "dual": 0.0002541512006260518
+    },
+    {
+      "person": "D",
+      "slot": 5,
+      "cells": 12,
+      "difference": 0.01019251475596604,
+      "dual": 0.010192514755966003
+    },
+    {
+      "person": "D",
+      "slot": 6,
+      "cells": 22,
+      "difference": 0.012572685641806941,
+      "dual": 0.012572685641806837
+    },
+    {
+      "person": "D",
+      "slot": 7,
+      "cells": 34,
+      "difference": 0.013874024050553296,
+      "dual": 0.01387402405055322
+    },
+    {
+      "person": "D",
+      "slot": 8,
+      "cells": 80,
+      "difference": 0.041145465507819105,
+      "dual": 0.0411454655078191
+    },
+    {
+      "person": "D",
+      "slot": 9,
+      "cells": 128,
+      "difference": 0.0865898685051511,
+      "dual": 0.08658986850515102
+    },
+    {
+      "person": "D",
+      "slot": 10,
+      "cells": 180,
+      "difference": 0.11494059024535616,
+      "dual": 0.11494059024535609
+    },
+    {
+      "person": "D",
+      "slot": 11,
+      "cells": 221,
+      "difference": 0.28652927779502135,
+      "dual": 0.28652927779502113
+    },
+    {
+      "person": "D",
+      "slot": 12,
+      "cells": 320,
+      "difference": 0.28256184673329726,
+      "dual": 0.2825618467332971
+    },
+    {
+      "person": "D",
+      "slot": 13,
+      "cells": 363,
+      "difference": 0.3677077892494779,
+      "dual": 0.3677077892494778
+    },
+    {
+      "person": "D",
+      "slot": 14,
+      "cells": 346,
+      "difference": 0.5105540193624937,
+      "dual": 0.5105540193624936
+    },
+    {
+      "person": "D",
+      "slot": 15,
+      "cells": 342,
+      "difference": 0.4523492326531283,
+      "dual": 0.4523492326531282
+    },
+    {
+      "person": "D",
+      "slot": 16,
+      "cells": 314,
+      "difference": 0.510800089687798,
+      "dual": 0.5108000896877979
+    },
+    {
+      "person": "D",
+      "slot": 17,
+      "cells": 304,
+      "difference": 0.44739555861827396,
+      "dual": 0.44739555861827396
+    },
+    {
+      "person": "D",
+      "slot": 18,
+      "cells": 279,
+      "difference": 1.0950254735814045,
+      "dual": 1.095025473581404
+    },
+    {
+      "person": "D",
+      "slot": 19,
+      "cells": 291,
+      "difference": 0.44365503334817935,
+      "dual": 0.4436550333481793
+    },
+    {
+      "person": "D",
+      "slot": 20,
+      "cells": 251,
+      "difference": 0.36241617755032685,
+      "dual": 0.36241617755032685
+    },
+    {
+      "person": "D",
+      "slot": 21,
+      "cells": 216,
+      "difference": 0.24072471856284355,
+      "dual": 0.24072471856284325
+    },
+    {
+      "person": "D",
+      "slot": 22,
+      "cells": 181,
+      "difference": 0.6868050889981362,
+      "dual": 0.6868050889981362
+    },
+    {
+      "person": "E",
+      "slot": 3,
+      "cells": 4,
+      "difference": 0.00019043764713429223,
+      "dual": 0.0001904376471342853
+    },
+    {
+      "person": "E",
+      "slot": 4,
+      "cells": 14,
+      "difference": 0.007148047035674704,
+      "dual": 0.0071480470356746085
+    },
+    {
+      "person": "E",
+      "slot": 5,
+      "cells": 18,
+      "difference": 0.008114607925236966,
+      "dual": 0.00811460792523669
+    },
+    {
+      "person": "E",
+      "slot": 6,
+      "cells": 38,
+      "difference": 0.04226019929156086,
+      "dual": 0.04226019929156082
+    },
+    {
+      "person": "E",
+      "slot": 7,
+      "cells": 46,
+      "difference": 0.017098848521784032,
+      "dual": 0.0170988485217839
+    },
+    {
+      "person": "E",
+      "slot": 8,
+      "cells": 69,
+      "difference": 0.06081697610656604,
+      "dual": 0.060816976106549556
+    },
+    {
+      "person": "E",
+      "slot": 9,
+      "cells": 90,
+      "difference": 0.06022033304949301,
+      "dual": 0.06022033304949285
+    },
+    {
+      "person": "E",
+      "slot": 10,
+      "cells": 104,
+      "difference": 0.06953032106472065,
+      "dual": 0.06953032106472064
+    },
+    {
+      "person": "E",
+      "slot": 11,
+      "cells": 142,
+      "difference": 0.22236048374565237,
+      "dual": 0.22236048374565198
+    },
+    {
+      "person": "E",
+      "slot": 12,
+      "cells": 155,
+      "difference": 0.15864540338991107,
+      "dual": 0.15864540338991107
+    },
+    {
+      "person": "E",
+      "slot": 13,
+      "cells": 175,
+      "difference": 0.12549343185068823,
+      "dual": 0.12549343185068795
+    },
+    {
+      "person": "E",
+      "slot": 14,
+      "cells": 214,
+      "difference": 0.40488031750393394,
+      "dual": 0.4048803175039339
+    },
+    {
+      "person": "E",
+      "slot": 15,
+      "cells": 232,
+      "difference": 0.06615658880595535,
+      "dual": 0.0661565888059552
+    },
+    {
+      "person": "E",
+      "slot": 16,
+      "cells": 254,
+      "difference": 0.3810428035263341,
+      "dual": 0.38104280352633396
+    },
+    {
+      "person": "E",
+      "slot": 17,
+      "cells": 253,
+      "difference": 0.36011980927516296,
+      "dual": 0.3601198092751628
+    },
+    {
+      "person": "E",
+      "slot": 18,
+      "cells": 237,
+      "difference": 0.2568606397499208,
+      "dual": 0.2568606397499207
+    },
+    {
+      "person": "E",
+      "slot": 19,
+      "cells": 206,
+      "difference": 0.19446451905463627,
+      "dual": 0.1944645190546362
+    },
+    {
+      "person": "E",
+      "slot": 20,
+      "cells": 160,
+      "difference": 0.15325530877825255,
+      "dual": 0.1532553087782525
+    },
+    {
+      "person": "E",
+      "slot": 21,
+      "cells": 128,
+      "difference": 0.09449112860519789,
+      "dual": 0.09449112860519786
+    },
+    {
+      "person": "E",
+      "slot": 22,
+      "cells": 117,
+      "difference": 0.07567642358544646,
+      "dual": 0.07567642358544645
+    },
+    {
+      "person": "F",
+      "slot": 2,
+      "cells": 4,
+      "difference": 0.0002215630135000094,
+      "dual": 0.00022156301349996203
+    },
+    {
+      "person": "F",
+      "slot": 3,
+      "cells": 11,
+      "difference": 0.0031389429549805448,
+      "dual": 0.003138942954980517
+    },
+    {
+      "person": "F",
+      "slot": 4,
+      "cells": 20,
+      "difference": 0.016699747603358364,
+      "dual": 0.016699747603358347
+    },
+    {
+      "person": "F",
+      "slot": 5,
+      "cells": 29,
+      "difference": 0.007231511992283557,
+      "dual": 0.007231511992283545
+    },
+    {
+      "person": "F",
+      "slot": 6,
+      "cells": 38,
+      "difference": 0.005046504313796565,
+      "dual": 0.005046504313796509
+    },
+    {
+      "person": "F",
+      "slot": 7,
+      "cells": 29,
+      "difference": 0.016273156817577655,
+      "dual": 0.016273156817577517
+    },
+    {
+      "person": "F",
+      "slot": 8,
+      "cells": 62,
+      "difference": 0.020203326137026207,
+      "dual": 0.020203326137026134
+    },
+    {
+      "person": "F",
+      "slot": 9,
+      "cells": 91,
+      "difference": 0.021212593082848508,
+      "dual": 0.02121259308284836
+    },
+    {
+      "person": "F",
+      "slot": 10,
+      "cells": 110,
+      "difference": 0.15633262452212676,
+      "dual": 0.15633262452212676
+    },
+    {
+      "person": "F",
+      "slot": 11,
+      "cells": 150,
+      "difference": 0.2118764245864878,
+      "dual": 0.2118764245864878
+    },
+    {
+      "person": "F",
+      "slot": 12,
+      "cells": 194,
+      "difference": 0.2952229654901768,
+      "dual": 0.2952229654901766
+    },
+    {
+      "person": "F",
+      "slot": 13,
+      "cells": 220,
+      "difference": 0.3489734042038863,
+      "dual": 0.34897340420388623
+    },
+    {
+      "person": "F",
+      "slot": 14,
+      "cells": 262,
+      "difference": 0.530462904362776,
+      "dual": 0.5304629043627759
+    },
+    {
+      "person": "F",
+      "slot": 15,
+      "cells": 306,
+      "difference": 0.44736012518604173,
+      "dual": 0.4473601251860418
+    },
+    {
+      "person": "F",
+      "slot": 16,
+      "cells": 305,
+      "difference": 0.46660650853029456,
+      "dual": 0.4666065085302944
+    },
+    {
+      "person": "F",
+      "slot": 17,
+      "cells": 301,
+      "difference": 0.4628409821545053,
+      "dual": 0.4628409821545053
+    },
+    {
+      "person": "F",
+      "slot": 18,
+      "cells": 281,
+      "difference": 0.3704580607561875,
+      "dual": 0.3704580607561873
+    },
+    {
+      "person": "F",
+      "slot": 19,
+      "cells": 226,
+      "difference": 0.2602505560987862,
+      "dual": 0.26025055609878606
+    },
+    {
+      "person": "F",
+      "slot": 20,
+      "cells": 190,
+      "difference": 0.2254377967739763,
+      "dual": 0.22543779677397624
+    },
+    {
+      "person": "F",
+      "slot": 21,
+      "cells": 158,
+      "difference": 0.2513023227514539,
+      "dual": 0.25130232275145375
+    },
+    {
+      "person": "F",
+      "slot": 22,
+      "cells": 149,
+      "difference": 0.5848651602689465,
+      "dual": 0.5848651602689464
+    }
+  ]
+}

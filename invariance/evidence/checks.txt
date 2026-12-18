@@ -1,0 +1,11 @@
+Python 3.12.10 NumPy 2.4.6 SciPy 1.17.1
+Discrete n=1..5 all 3-point triples and weights u,v in [-2,2], centered. OK
+A OK 8531130 voxel pairs 5 donor rounds
+B OK 5672982 voxel pairs 5 donor rounds
+C planned match unavailable 3
+C OK 5685120 voxel pairs 1 donor rounds
+D OK 6348130 voxel pairs 5 donor rounds
+E OK 6492942 voxel pairs 5 donor rounds
+F OK 5089350 voxel pairs 5 donor rounds
+TOTAL 1779 volumes 1767 adjacent pairs 37819654 voxel pairs 205790 donor links
+PASS engineering checks only

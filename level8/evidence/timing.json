@@ -1,0 +1,48 @@
+{
+  "utc": "2026-12-18T11:58:27.868103+00:00",
+  "faq_sha": "c646cba79d4b823d103eff3236236eb14255661350ed41ecdc02502fb3d1c341",
+  "faq_lines": [
+    89,
+    93
+  ],
+  "rows": [
+    {
+      "person": "N",
+      "stages": 464,
+      "frames": 464,
+      "markers": 465,
+      "unused": 1,
+      "step_samples": 750,
+      "start_sample": 22252,
+      "last_sample": 370252,
+      "first_index": 91,
+      "last_index": 459
+    },
+    {
+      "person": "O",
+      "stages": 402,
+      "frames": 402,
+      "markers": 403,
+      "unused": 1,
+      "step_samples": 750,
+      "start_sample": 67743,
+      "last_sample": 369243,
+      "first_index": 130,
+      "last_index": 398
+    },
+    {
+      "person": "P",
+      "stages": 167,
+      "frames": 167,
+      "markers": 168,
+      "unused": 1,
+      "step_samples": 750,
+      "start_sample": 7517,
+      "last_sample": 132767,
+      "first_index": 20,
+      "last_index": 158
+    }
+  ],
+  "source": "7e978d59c88642f962eb2f1da2ad0cb4de2c8dbbdd299243c6d1eb8cae08113b",
+  "code": "33f26c6c7846e068a75a71997823ff42fbc9ffe5eef1e1684b9097a3973d191a"
+}

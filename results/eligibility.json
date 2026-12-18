@@ -1,0 +1,58 @@
+[
+  {
+    "subject": "03",
+    "stamp": "20160713T2255",
+    "bytes": 1166724292,
+    "epochs": 40,
+    "eligible": true
+  },
+  {
+    "subject": "06",
+    "stamp": "20160901T2245",
+    "bytes": 287861316,
+    "epochs": 0,
+    "eligible": false
+  },
+  {
+    "subject": "06",
+    "stamp": "20160901T2300",
+    "bytes": 264323872,
+    "epochs": 0,
+    "eligible": false
+  },
+  {
+    "subject": "06",
+    "stamp": "20160901T2310",
+    "bytes": 1083385628,
+    "epochs": 27,
+    "eligible": true
+  },
+  {
+    "subject": "14",
+    "stamp": "20170118T2235",
+    "bytes": 5526605188,
+    "epochs": 142,
+    "eligible": false
+  },
+  {
+    "subject": "14",
+    "stamp": "20170119T0025",
+    "bytes": 1318966403,
+    "epochs": 25,
+    "eligible": true
+  },
+  {
+    "subject": "29",
+    "stamp": "20160518T2322",
+    "bytes": 476220404,
+    "epochs": 0,
+    "eligible": false
+  },
+  {
+    "subject": "29",
+    "stamp": "20160518T2336",
+    "bytes": 1139481913,
+    "epochs": 28,
+    "eligible": true
+  }
+]

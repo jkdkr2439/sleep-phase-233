@@ -1,0 +1,162 @@
+{
+  "plane_error_check": "independent QR agrees with least squares",
+  "median_overlap": 0.30051275698989693,
+  "slice_metrics": [
+    {
+      "slice": 12,
+      "squared_weight_fraction": 0.47248204037264546,
+      "remaining_norm_ratio": 0.7263043161288181
+    },
+    {
+      "slice": 13,
+      "squared_weight_fraction": 0.4360475495154709,
+      "remaining_norm_ratio": 0.7509676760583838
+    },
+    {
+      "slice": 14,
+      "squared_weight_fraction": 0.40246095397647835,
+      "remaining_norm_ratio": 0.7730064980474122
+    },
+    {
+      "slice": 15,
+      "squared_weight_fraction": 0.3834277493043557,
+      "remaining_norm_ratio": 0.7852211476365358
+    },
+    {
+      "slice": 16,
+      "squared_weight_fraction": 0.38519038339593814,
+      "remaining_norm_ratio": 0.7840979636525405
+    },
+    {
+      "slice": 17,
+      "squared_weight_fraction": 0.37710455491564604,
+      "remaining_norm_ratio": 0.7892372552562097
+    },
+    {
+      "slice": 18,
+      "squared_weight_fraction": 0.35793679666351014,
+      "remaining_norm_ratio": 0.801288464497329
+    },
+    {
+      "slice": 19,
+      "squared_weight_fraction": 0.3315442881994069,
+      "remaining_norm_ratio": 0.8175914088348716
+    },
+    {
+      "slice": 20,
+      "squared_weight_fraction": 0.3069141254884704,
+      "remaining_norm_ratio": 0.8325177923092879
+    },
+    {
+      "slice": 21,
+      "squared_weight_fraction": 0.3071244922877785,
+      "remaining_norm_ratio": 0.8323914389950331
+    },
+    {
+      "slice": 22,
+      "squared_weight_fraction": 0.2943073235010504,
+      "remaining_norm_ratio": 0.8400551627714407
+    },
+    {
+      "slice": 23,
+      "squared_weight_fraction": 0.3013185942549481,
+      "remaining_norm_ratio": 0.8358716443001584
+    },
+    {
+      "slice": 24,
+      "squared_weight_fraction": 0.3071074063509213,
+      "remaining_norm_ratio": 0.8324017020940534
+    },
+    {
+      "slice": 25,
+      "squared_weight_fraction": 0.287578265323945,
+      "remaining_norm_ratio": 0.8440507891567032
+    },
+    {
+      "slice": 26,
+      "squared_weight_fraction": 0.30371435636315414,
+      "remaining_norm_ratio": 0.8344373215747555
+    },
+    {
+      "slice": 27,
+      "squared_weight_fraction": 0.28443610308706335,
+      "remaining_norm_ratio": 0.8459100997818477
+    },
+    {
+      "slice": 28,
+      "squared_weight_fraction": 0.28417340202656716,
+      "remaining_norm_ratio": 0.8460653627075343
+    },
+    {
+      "slice": 29,
+      "squared_weight_fraction": 0.29970691972484576,
+      "remaining_norm_ratio": 0.8368351571696503
+    },
+    {
+      "slice": 30,
+      "squared_weight_fraction": 0.28760435354208047,
+      "remaining_norm_ratio": 0.8440353348396749
+    },
+    {
+      "slice": 31,
+      "squared_weight_fraction": 0.2815294168917265,
+      "remaining_norm_ratio": 0.8476264407793551
+    },
+    {
+      "slice": 32,
+      "squared_weight_fraction": 0.27009753358889244,
+      "remaining_norm_ratio": 0.8543432954094651
+    },
+    {
+      "slice": 33,
+      "squared_weight_fraction": 0.2557638467779038,
+      "remaining_norm_ratio": 0.8626912270459774
+    },
+    {
+      "slice": 34,
+      "squared_weight_fraction": 0.24864077708732196,
+      "remaining_norm_ratio": 0.8668097962717535
+    },
+    {
+      "slice": 35,
+      "squared_weight_fraction": 0.2652136189163206,
+      "remaining_norm_ratio": 0.8571968158385093
+    },
+    {
+      "slice": 36,
+      "squared_weight_fraction": 0.25966376145141595,
+      "remaining_norm_ratio": 0.860427939195715
+    },
+    {
+      "slice": 37,
+      "squared_weight_fraction": 0.24769553909484437,
+      "remaining_norm_ratio": 0.8673548644615715
+    }
+  ],
+  "spatial_subsample": 999,
+  "volumes": 504,
+  "reconstruction": {
+    "valid": 999,
+    "r_q05_median_q95": [
+      0.9947878852117262,
+      0.9987651197070927,
+      0.9999266881740166
+    ]
+  },
+  "difference": {
+    "valid": 999,
+    "r_q05_median_q95": [
+      0.9943119094778363,
+      0.9980466951323417,
+      0.9998647676655198
+    ]
+  },
+  "next_volume_control": {
+    "valid": 999,
+    "r_q05_median_q95": [
+      0.16340365657654643,
+      0.5220269936032449,
+      0.805512134295597
+    ]
+  }
+}

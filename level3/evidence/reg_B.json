@@ -1,0 +1,128 @@
+{
+  "start": "2026-12-18T09:33:13.278474+00:00",
+  "end": "2026-12-18T09:33:20.885880+00:00",
+  "source": {
+    "files": [
+      {
+        "tag": "d2514e77f6aec06b912ec366536d9bc08a62dc92",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005127/sub-00006/ses-2/anat/sub-00006_ses-2_acq-mprage_T1w.nii.gz",
+        "size": 10248982,
+        "sha256": "c3034a7feaf80a69f5888abdd29f4f090c636582e4820b741429c5ac82cffe31",
+        "name": "B_T1w.nii.gz"
+      },
+      {
+        "tag": "d2514e77f6aec06b912ec366536d9bc08a62dc92",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds005127/sub-00006/ses-2/anat/sub-00006_ses-2_acq-t2_T2w.nii.gz",
+        "size": 6606536,
+        "sha256": "f73b5adfc2b4e569a6ebd0af73aacf6e284ee928b59a9b1a2f38af8ba214f15b",
+        "name": "B_T2w.nii.gz"
+      }
+    ],
+    "utc": "2026-12-18T09:32:06.427874+00:00"
+  },
+  "align": {
+    "B_T1w.nii.gz": {
+      "MI_before": 0.16671760669037985,
+      "MI_after": 0.49350107316779923,
+      "parameters_rad_mm": [
+        -0.06691506908859401,
+        -0.007028793709526035,
+        0.001956382015997713,
+        -4.756338844245892,
+        -33.32561474125857,
+        13.671537814690039
+      ],
+      "center_mm": [
+        5.650083106360398,
+        45.167940102517605,
+        -4.35642863297835
+      ],
+      "stop": "RegularStepGradientDescentOptimizerv4: Gradient magnitude tolerance met after 10 iterations. Gradient magnitude (3.05702e-05) is less than gradient magnitude tolerance (0.0001).",
+      "wrong_shift_MI": [
+        0.3922866517456431,
+        0.39475710462318525,
+        0.3699219427487278,
+        0.37538892390290524,
+        0.3774823146103592,
+        0.388523204527219
+      ],
+      "shape": [
+        256,
+        256,
+        176
+      ],
+      "spacing": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "flag": false
+    },
+    "B_T2w.nii.gz": {
+      "MI_before": 0.15199004338031785,
+      "MI_after": 0.4764056712972773,
+      "parameters_rad_mm": [
+        -0.054816578576472874,
+        -0.017512233308971177,
+        0.012348149873778563,
+        -3.7764948346115417,
+        -32.15924758631932,
+        13.877234726341175
+      ],
+      "center_mm": [
+        5.650083106360398,
+        45.167940102517605,
+        -4.35642863297835
+      ],
+      "stop": "RegularStepGradientDescentOptimizerv4: Gradient magnitude tolerance met after 13 iterations. Gradient magnitude (5.49478e-05) is less than gradient magnitude tolerance (0.0001).",
+      "wrong_shift_MI": [
+        0.3511964285651218,
+        0.3664321286782277,
+        0.34201558239221186,
+        0.3304602965752421,
+        0.3395689202158328,
+        0.3519011907778005
+      ],
+      "shape": [
+        256,
+        256,
+        100
+      ],
+      "spacing": [
+        0.859375,
+        0.859375,
+        1.7000000476837158
+      ],
+      "flag": false
+    }
+  },
+  "orientation": [
+    [
+      -0.038500163704156876,
+      -2.4997000694274902,
+      -0.0023826591204851866,
+      84.97640228271484
+    ],
+    [
+      -2.489260673522949,
+      0.038249239325523376,
+      0.21918338537216187,
+      66.34410095214844
+    ],
+    [
+      0.22825099527835846,
+      -0.005999880842864513,
+      2.3899693489074707,
+      -73.53960418701172
+    ]
+  ],
+  "percentile_limits": [
+    0.14139291083899003,
+    2.1087694142022944
+  ],
+  "fraction_valid": 0.9901941557168072,
+  "map_mean": 0.08577881663462134,
+  "cache": "27213cbde06b27fadf7b0f76b90b3eaeed28a5aecf812154d2fd8cc157d3ff8b",
+  "code": "7bb71fb0aad7fd9429761383db58c68a8a32da666d6e034c029b4b9ca03f8489",
+  "simpleitk": "2.6.0"
+}

@@ -1,0 +1,2178 @@
+{
+  "utc": "2026-12-18T10:24:58.594980+00:00",
+  "code": "ff384c098b0d0b43df313f52686d0def06332a956e3d750f74942b61a3542b05",
+  "release": "d2514e77f6aec06b912ec366536d9bc08a62dc92",
+  "subjects": [
+    "00002",
+    "00003",
+    "00006",
+    "00014",
+    "00029",
+    "00040",
+    "00047",
+    "00053",
+    "00056",
+    "00060",
+    "00063",
+    "00065",
+    "00067",
+    "00078",
+    "00086",
+    "00105"
+  ],
+  "old": [
+    "00003",
+    "00006",
+    "00014",
+    "00029",
+    "00047",
+    "00056"
+  ],
+  "excluded": {
+    "00002": "unpaired",
+    "00003": "development",
+    "00006": "development",
+    "00014": "development",
+    "00029": "development",
+    "00040": "unpaired",
+    "00047": "development",
+    "00056": "development",
+    "00067": "unpaired",
+    "00086": "unpaired"
+  },
+  "candidates": [
+    {
+      "sub": "00053",
+      "code": "G",
+      "ses": "1",
+      "t": "20160906T2300",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00053/ses-1/sub-00053_ses-1_task-sleep_acq-20160906T2300.txt",
+        "size": 613,
+        "sha": "bee44b711db65dd4d3e52a4996b2ea29f87b04d83a6becaa92d09b09e0a689fb"
+      },
+      "image": {
+        "path": "sub-00053/ses-1/func-complex/sub-00053_ses-1_task-sleep_acq-20160906T2300_bold.nii.gz",
+        "size": 1242714928,
+        "sha": "578fe7248453d7c4be2cbe5db1126746561a3701ad2c7f1ff92f71761ed20e77"
+      },
+      "rejected": "score coverage"
+    },
+    {
+      "sub": "00053",
+      "code": "G",
+      "ses": "1",
+      "t": "20160906T2328",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00053/ses-1/sub-00053_ses-1_task-sleep_acq-20160906T2328.txt",
+        "size": 425,
+        "sha": "48aac90d3a66ce60ed7f809617947574697cf24ac42a0ec454b68077f46a224e"
+      },
+      "image": {
+        "path": "sub-00053/ses-1/func-complex/sub-00053_ses-1_task-sleep_acq-20160906T2328_bold.nii.gz",
+        "size": 588665664,
+        "sha": "8f275f067345f762c150439fc82a5caf4a6c074b9a2a52704029d54a04ea5dca"
+      },
+      "volumes": 225,
+      "eligible": 0,
+      "adjacent": 0
+    },
+    {
+      "sub": "00053",
+      "code": "G",
+      "ses": "1",
+      "t": "20160906T2345",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00053/ses-1/sub-00053_ses-1_task-sleep_acq-20160906T2345.txt",
+        "size": 1309,
+        "sha": "ea29a4fbe2596b754e89c23250ca41a888a47acdfd5f32755bb96a9b863ff51a"
+      },
+      "image": {
+        "path": "sub-00053/ses-1/func-complex/sub-00053_ses-1_task-sleep_acq-20160906T2345_bold.nii.gz",
+        "size": 2584210761,
+        "sha": "13f70627dad0589e43667f379f359c9cbb9c8aa4001c64cc6b85cc7d21522c1f"
+      },
+      "rejected": "score coverage"
+    },
+    {
+      "sub": "00053",
+      "code": "G",
+      "ses": "1",
+      "t": "20160907T0057",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00053/ses-1/sub-00053_ses-1_task-sleep_acq-20160907T0057.txt",
+        "size": 1333,
+        "sha": "9071eb71ac00f2e977b441a64c523f2e4a17ae3067dc4377ca8e5fae1ee7e786"
+      },
+      "image": {
+        "path": "sub-00053/ses-1/func-complex/sub-00053_ses-1_task-sleep_acq-20160907T0057_bold.nii.gz",
+        "size": 2658689246,
+        "sha": "e140cb46e646089a8d3cf439fcf274dca6a9f339d74d8ce71a79c288b61c4142"
+      },
+      "rejected": "score coverage"
+    },
+    {
+      "sub": "00053",
+      "code": "G",
+      "ses": "1",
+      "t": "20160907T0154",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00053/ses-1/sub-00053_ses-1_task-sleep_acq-20160907T0154.txt",
+        "size": 1105,
+        "sha": "68a03ffac71f38964e5e131433671585af97ae14a14a3969aa8c2468d8a5f136"
+      },
+      "image": {
+        "path": "sub-00053/ses-1/func-complex/sub-00053_ses-1_task-sleep_acq-20160907T0154_bold.nii.gz",
+        "size": 2291965748,
+        "sha": "e0806d3e68640ad23f818fd6ceffc66ba8499e7104f527ae9e7298a47ce73e38"
+      },
+      "rejected": "score coverage"
+    },
+    {
+      "sub": "00053",
+      "code": "G",
+      "ses": "1",
+      "t": "20160907T0300",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00053/ses-1/sub-00053_ses-1_task-sleep_acq-20160907T0300.txt",
+        "size": 1441,
+        "sha": "a82e7046e41db7b1ffd03119e443c2cf019ac54076c6148f09660b7a89089e1d"
+      },
+      "image": {
+        "path": "sub-00053/ses-1/func-complex/sub-00053_ses-1_task-sleep_acq-20160907T0300_bold.nii.gz",
+        "size": 3124503597,
+        "sha": "5d9ab99e6f0fe8827f5a9401d6fefac4580dc70478c5a464f58a4fb807918f92"
+      },
+      "rejected": "score coverage"
+    },
+    {
+      "sub": "00053",
+      "code": "G",
+      "ses": "1",
+      "t": "20160907T0413",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00053/ses-1/sub-00053_ses-1_task-sleep_acq-20160907T0413.txt",
+        "size": 653,
+        "sha": "7bb73132c7a2a3df762e77943a417def3be3e00e46c5447fd0af3bd2d19ba383"
+      },
+      "image": {
+        "path": "sub-00053/ses-1/func-complex/sub-00053_ses-1_task-sleep_acq-20160907T0413_bold.nii.gz",
+        "size": 1205723612,
+        "sha": "06300970622e9d9760c10751bee93166cabaad361bdab7946146808e5517aaac"
+      },
+      "volumes": 461,
+      "eligible": 0,
+      "adjacent": 0
+    },
+    {
+      "sub": "00053",
+      "code": "G",
+      "ses": "1",
+      "t": "20160907T0455",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00053/ses-1/sub-00053_ses-1_task-sleep_acq-20160907T0455.txt",
+        "size": 389,
+        "sha": "ec2e0de5515fa013c28fef36b3c543e045a25a2a18fe449d95b833057735304c"
+      },
+      "image": {
+        "path": "sub-00053/ses-1/func-complex/sub-00053_ses-1_task-sleep_acq-20160907T0455_bold.nii.gz",
+        "size": 641126983,
+        "sha": "f25bb3e449f214f67f900f0cb11bd6edd44a0f2bae2d7d6d0c3ba5373317af8d"
+      },
+      "volumes": 245,
+      "eligible": 87,
+      "adjacent": 84
+    },
+    {
+      "sub": "00053",
+      "code": "G",
+      "ses": "1",
+      "t": "20160907T0515",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00053/ses-1/sub-00053_ses-1_task-sleep_acq-20160907T0515.txt",
+        "size": 1669,
+        "sha": "b37c106c3d6529d947cc7d8d5619eb08403180e6996455849b36f3b3703c0bdb"
+      },
+      "image": {
+        "path": "sub-00053/ses-1/func-complex/sub-00053_ses-1_task-sleep_acq-20160907T0515_bold.nii.gz",
+        "size": 3583080373,
+        "sha": "474f99689dc194b9d44f3bee8e30ab0884456f08a673e0638d81d0103e597a86"
+      },
+      "rejected": "score coverage"
+    },
+    {
+      "sub": "00053",
+      "code": "G",
+      "ses": "1",
+      "t": "20160907T0628",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00053/ses-1/sub-00053_ses-1_task-sleep_acq-20160907T0628.txt",
+        "size": 317,
+        "sha": "8c7cb65d35a948efd419c6570b1e025f78828f186c1c2c8f7f84e494ddfe74db"
+      },
+      "image": {
+        "path": "sub-00053/ses-1/func-complex/sub-00053_ses-1_task-sleep_acq-20160907T0628_bold.nii.gz",
+        "size": 536527726,
+        "sha": "a7a87a6e317eae77d24e896cf4c4584b265a79e2c598546f301a70701ba84880"
+      },
+      "volumes": 205,
+      "eligible": 0,
+      "adjacent": 0
+    },
+    {
+      "sub": "00053",
+      "code": "G",
+      "ses": "1",
+      "t": "20160907T0653",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00053/ses-1/sub-00053_ses-1_task-sleep_acq-20160907T0653.txt",
+        "size": 245,
+        "sha": "3e4bf2cb154861d7fada92d53f0bcf14d6ebccf79aac889af904d852ef8b163b"
+      },
+      "image": {
+        "path": "sub-00053/ses-1/func-complex/sub-00053_ses-1_task-sleep_acq-20160907T0653_bold.nii.gz",
+        "size": 387251089,
+        "sha": "b933644069002f48331f7fa0076c7a74ddfe2b84a87ce6e93c0d42be5d7deadb"
+      },
+      "volumes": 148,
+      "eligible": 0,
+      "adjacent": 0
+    },
+    {
+      "sub": "00053",
+      "code": "G",
+      "ses": "2",
+      "t": "20160907T2255",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00053/ses-2/sub-00053_ses-2_task-sleep_acq-20160907T2255.txt",
+        "size": 1097,
+        "sha": "cbcce7af760966c9c07559e42561f8489d23ea21c8a74ce2783653e3a194a1dc"
+      },
+      "image": {
+        "path": "sub-00053/ses-2/func-complex/sub-00053_ses-2_task-sleep_acq-20160907T2255_bold.nii.gz",
+        "size": 2095872810,
+        "sha": "c2dc2f38807cf5809c6590ead75c7d835238299cd031d404ca04c6acbfd49336"
+      },
+      "volumes": 801,
+      "eligible": 420,
+      "adjacent": 410
+    },
+    {
+      "sub": "00053",
+      "code": "G",
+      "ses": "2",
+      "t": "20160907T2343",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00053/ses-2/sub-00053_ses-2_task-sleep_acq-20160907T2343.txt",
+        "size": 329,
+        "sha": "ef76d9994e30c5a78ba9cdeca13c47ac691dc68186142ce5e1cffd7686ac1279"
+      },
+      "image": {
+        "path": "sub-00053/ses-2/func-complex/sub-00053_ses-2_task-sleep_acq-20160907T2343_bold.nii.gz",
+        "size": 544281361,
+        "sha": "11093bde24d137e5a4ecab7dd83aa12c1967979030468b6b176261793cfc1f69"
+      },
+      "volumes": 208,
+      "eligible": 97,
+      "adjacent": 94
+    },
+    {
+      "sub": "00053",
+      "code": "G",
+      "ses": "2",
+      "t": "20160907T2358",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00053/ses-2/sub-00053_ses-2_task-sleep_acq-20160907T2358.txt",
+        "size": 545,
+        "sha": "e933b4b479f5e092442062c9b380269cf2b45910a8d48bc2d359beb75b4e09dd"
+      },
+      "image": {
+        "path": "sub-00053/ses-2/func-complex/sub-00053_ses-2_task-sleep_acq-20160907T2358_bold.nii.gz",
+        "size": 1049105943,
+        "sha": "76872e3bf10967592a85140b5b548ea246b869c437bdac542a6ac51d8b46af34"
+      },
+      "volumes": 401,
+      "eligible": 234,
+      "adjacent": 228
+    },
+    {
+      "sub": "00053",
+      "code": "G",
+      "ses": "2",
+      "t": "20160908T0022",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00053/ses-2/sub-00053_ses-2_task-sleep_acq-20160908T0022.txt",
+        "size": 617,
+        "sha": "dd640725a7f8db41b32bd0ffb5913d4ada99ab2e81eee91e01b79408a3c62ed4"
+      },
+      "image": {
+        "path": "sub-00053/ses-2/func-complex/sub-00053_ses-2_task-sleep_acq-20160908T0022_bold.nii.gz",
+        "size": 1140769282,
+        "sha": "2b1a255d8cd81d11f1e89dd96fed64449d408a6e7128e6fade215fd4fc69aed0"
+      },
+      "volumes": 436,
+      "eligible": 316,
+      "adjacent": 312
+    },
+    {
+      "sub": "00053",
+      "code": "G",
+      "ses": "2",
+      "t": "20160908T0105",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00053/ses-2/sub-00053_ses-2_task-sleep_acq-20160908T0105.txt",
+        "size": 233,
+        "sha": "719444347d0cea593ea91f603a32ce5e183029d02339b8293087a8a5c203e398"
+      },
+      "image": {
+        "path": "sub-00053/ses-2/func-complex/sub-00053_ses-2_task-sleep_acq-20160908T0105_bold.nii.gz",
+        "size": 303552564,
+        "sha": "0227077081e9e6761af6d8938cce2524139f29cfbda5fc2fbfda431f899fc2aa"
+      },
+      "volumes": 116,
+      "eligible": 78,
+      "adjacent": 76
+    },
+    {
+      "sub": "00053",
+      "code": "G",
+      "ses": "2",
+      "t": "20160908T0115",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00053/ses-2/sub-00053_ses-2_task-sleep_acq-20160908T0115.txt",
+        "size": 389,
+        "sha": "b917cfd5b929d5633f7800c37f2d8d4eb963993109c7eea64f2af570963e019e"
+      },
+      "image": {
+        "path": "sub-00053/ses-2/func-complex/sub-00053_ses-2_task-sleep_acq-20160908T0115_bold.nii.gz",
+        "size": 711655856,
+        "sha": "239ac09bcd0e2164aaf376ab6ad208e10e463ac340e80bce2fd83bb91514fb0f"
+      },
+      "volumes": 272,
+      "eligible": 198,
+      "adjacent": 196
+    },
+    {
+      "sub": "00053",
+      "code": "G",
+      "ses": "2",
+      "t": "20160908T0150",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00053/ses-2/sub-00053_ses-2_task-sleep_acq-20160908T0150.txt",
+        "size": 797,
+        "sha": "44f68ab69edbe2c06319718ea2698f8ae9800795d0b747a82e18881f781c81d5"
+      },
+      "image": {
+        "path": "sub-00053/ses-2/func-complex/sub-00053_ses-2_task-sleep_acq-20160908T0150_bold.nii.gz",
+        "size": 1483823865,
+        "sha": "2493f1201a466a330b323b5be9e691576bbc1260910bb68a0a4ce62786aa2863"
+      },
+      "volumes": 567,
+      "eligible": 477,
+      "adjacent": 474
+    },
+    {
+      "sub": "00060",
+      "code": "H",
+      "ses": "1",
+      "t": "20160802T2230",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00060/ses-1/sub-00060_ses-1_task-sleep_acq-20160802T2230.txt",
+        "size": 2161,
+        "sha": "a9c59737a9249c600465404a580be65d39b72f4a37ac469d668f34a3e22f2b5e"
+      },
+      "image": {
+        "path": "sub-00060/ses-1/func-complex/sub-00060_ses-1_task-sleep_acq-20160802T2230_bold.nii.gz",
+        "size": 4627694174,
+        "sha": "9eebe57da7bdcc8386cdf1c6f8903e3d1b6c209dc68208d9e6f16b1d58c81627"
+      },
+      "rejected": "score coverage"
+    },
+    {
+      "sub": "00060",
+      "code": "H",
+      "ses": "1",
+      "t": "20160803T0003",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00060/ses-1/sub-00060_ses-1_task-sleep_acq-20160803T0003.txt",
+        "size": 629,
+        "sha": "d2c56154877c428ef32a86fc990b6c22d3d73ed400e2d5e94b9360c83853394a"
+      },
+      "image": {
+        "path": "sub-00060/ses-1/func-complex/sub-00060_ses-1_task-sleep_acq-20160803T0003_bold.nii.gz",
+        "size": 1085569153,
+        "sha": "04b134e18cb0197de09e63283ed3a83ba878c24662048b57b7c45d1f6506dc92"
+      },
+      "volumes": 415,
+      "eligible": 0,
+      "adjacent": 0
+    },
+    {
+      "sub": "00060",
+      "code": "H",
+      "ses": "1",
+      "t": "20160803T0030",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00060/ses-1/sub-00060_ses-1_task-sleep_acq-20160803T0030.txt",
+        "size": 1201,
+        "sha": "83dfb93148323a88a70a3aef4c62c234457fab447a63a82ae558eab35fc4c6d6"
+      },
+      "image": {
+        "path": "sub-00060/ses-1/func-complex/sub-00060_ses-1_task-sleep_acq-20160803T0030_bold.nii.gz",
+        "size": 2482629499,
+        "sha": "d93a53a805a7de45c5123d81d8a6f2e720b9a4c82d72bfd914b878e95776b6de"
+      },
+      "volumes": 939,
+      "eligible": 297,
+      "adjacent": 294
+    },
+    {
+      "sub": "00060",
+      "code": "H",
+      "ses": "1",
+      "t": "20160803T0215",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00060/ses-1/sub-00060_ses-1_task-sleep_acq-20160803T0215.txt",
+        "size": 1349,
+        "sha": "196981ab1d7932703e2af867caf071130d5652ee30ec00612d932ef734a35780"
+      },
+      "image": {
+        "path": "sub-00060/ses-1/func-complex/sub-00060_ses-1_task-sleep_acq-20160803T0215_bold.nii.gz",
+        "size": 2733777302,
+        "sha": "92f33aa57bacd06d36fa895b7b98950678351ed4a444ee65472071202b772cc6"
+      },
+      "volumes": 1045,
+      "eligible": 602,
+      "adjacent": 594
+    },
+    {
+      "sub": "00060",
+      "code": "H",
+      "ses": "1",
+      "t": "20160803T0315",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00060/ses-1/sub-00060_ses-1_task-sleep_acq-20160803T0315.txt",
+        "size": 701,
+        "sha": "d218dd46ea1468c0476d8e5b11e304f52e023cf9196b6a4635d3e56a991b75ba"
+      },
+      "image": {
+        "path": "sub-00060/ses-1/func-complex/sub-00060_ses-1_task-sleep_acq-20160803T0315_bold.nii.gz",
+        "size": 1397019289,
+        "sha": "d27bbb757631fa3eaa2fddfb05443a00c0e4b80b12529a41cf0dcdadec77c0b0"
+      },
+      "volumes": 534,
+      "eligible": 456,
+      "adjacent": 452
+    },
+    {
+      "sub": "00060",
+      "code": "H",
+      "ses": "1",
+      "t": "20160803T0348",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00060/ses-1/sub-00060_ses-1_task-sleep_acq-20160803T0348.txt",
+        "size": 749,
+        "sha": "0e0726e460e9483083e4f8f020bf597b4746579c6fdf01d00c2a1ea74c4d762f"
+      },
+      "image": {
+        "path": "sub-00060/ses-1/func-complex/sub-00060_ses-1_task-sleep_acq-20160803T0348_bold.nii.gz",
+        "size": 1444070530,
+        "sha": "e67a82af4de0e43a29675621601c90b7b8fdcfbfa793c585324e3d8820e1356f"
+      },
+      "volumes": 552,
+      "eligible": 57,
+      "adjacent": 54
+    },
+    {
+      "sub": "00060",
+      "code": "H",
+      "ses": "1",
+      "t": "20160803T0455",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00060/ses-1/sub-00060_ses-1_task-sleep_acq-20160803T0455.txt",
+        "size": 905,
+        "sha": "750440f5bddbe683b5df98595f1d5cd7943563edbc2c419d744b8f896d9271ac"
+      },
+      "image": {
+        "path": "sub-00060/ses-1/func-complex/sub-00060_ses-1_task-sleep_acq-20160803T0455_bold.nii.gz",
+        "size": 1771017889,
+        "sha": "d7fb8795816695b3f562bf9396326b5e878ce49003161e3703b82c9446eb586a"
+      },
+      "volumes": 677,
+      "eligible": 474,
+      "adjacent": 468
+    },
+    {
+      "sub": "00060",
+      "code": "H",
+      "ses": "1",
+      "t": "20160803T0535",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00060/ses-1/sub-00060_ses-1_task-sleep_acq-20160803T0535.txt",
+        "size": 1385,
+        "sha": "9c3d8f3396f94a89cc6430fd1db2044c156fce7a2ba78c9eb3bd21cd6182e452"
+      },
+      "image": {
+        "path": "sub-00060/ses-1/func-complex/sub-00060_ses-1_task-sleep_acq-20160803T0535_bold.nii.gz",
+        "size": 2880153659,
+        "sha": "534d42aa89593352817adcff92e76d05a3b0ac7cc73f97e5f2a4e224f877c906"
+      },
+      "volumes": 1101,
+      "eligible": 312,
+      "adjacent": 304
+    },
+    {
+      "sub": "00060",
+      "code": "H",
+      "ses": "2",
+      "t": "20160804T0012",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00060/ses-2/sub-00060_ses-2_task-sleep_acq-20160804T0012.txt",
+        "size": 1277,
+        "sha": "a5576ac5bec8bdc8562e03710377005db46f54e9d5e998e646079ddc65f18a1c"
+      },
+      "image": {
+        "path": "sub-00060/ses-2/func-complex/sub-00060_ses-2_task-sleep_acq-20160804T0012_bold.nii.gz",
+        "size": 2602584530,
+        "sha": "f863d2da3303ac5725d743d550dcad19bef27258f3f416d02263fd3dc6001d60"
+      },
+      "volumes": 995,
+      "eligible": 344,
+      "adjacent": 338
+    },
+    {
+      "sub": "00060",
+      "code": "H",
+      "ses": "2",
+      "t": "20160804T0110",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00060/ses-2/sub-00060_ses-2_task-sleep_acq-20160804T0110.txt",
+        "size": 569,
+        "sha": "82c6bc260eeb99b13a1552fe9c2f03257ecbf26f2863f68dab8bde1b20d8cc43"
+      },
+      "image": {
+        "path": "sub-00060/ses-2/func-complex/sub-00060_ses-2_task-sleep_acq-20160804T0110_bold.nii.gz",
+        "size": 1090751946,
+        "sha": "98e9cb30d821741e44b4e76881082d8c13ee0b054b4bc8ad040e6fc97f1064c9"
+      },
+      "volumes": 417,
+      "eligible": 349,
+      "adjacent": 348
+    },
+    {
+      "sub": "00060",
+      "code": "H",
+      "ses": "2",
+      "t": "20160804T0137",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00060/ses-2/sub-00060_ses-2_task-sleep_acq-20160804T0137.txt",
+        "size": 353,
+        "sha": "3652e8d123d032e8b8b8540048fc7064373fe7afc1810845050c53095560b8dc"
+      },
+      "image": {
+        "path": "sub-00060/ses-2/func-complex/sub-00060_ses-2_task-sleep_acq-20160804T0137_bold.nii.gz",
+        "size": 651248724,
+        "sha": "62aab062e7841b63597736c3350b41de154c832704bfc7d921973bfa1f0588bd"
+      },
+      "volumes": 249,
+      "eligible": 57,
+      "adjacent": 54
+    },
+    {
+      "sub": "00060",
+      "code": "H",
+      "ses": "2",
+      "t": "20160804T0225",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00060/ses-2/sub-00060_ses-2_task-sleep_acq-20160804T0225.txt",
+        "size": 389,
+        "sha": "ac27fa23d1a3c780d0b12120fadac930b2bf068b707cd073ae423ea0c9ec69fc"
+      },
+      "image": {
+        "path": "sub-00060/ses-2/func-complex/sub-00060_ses-2_task-sleep_acq-20160804T0225_bold.nii.gz",
+        "size": 648783823,
+        "sha": "91a2690e40a689c7f33c2e9c82ceef13e73c086e23f113de155bc85310491d0a"
+      },
+      "volumes": 248,
+      "eligible": 0,
+      "adjacent": 0
+    },
+    {
+      "sub": "00060",
+      "code": "H",
+      "ses": "2",
+      "t": "20160804T0240",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00060/ses-2/sub-00060_ses-2_task-sleep_acq-20160804T0240.txt",
+        "size": 461,
+        "sha": "67ba6bd62665e7d20be18efcb64264ee8d8e3765a818d166e8ea5993f964bae5"
+      },
+      "image": {
+        "path": "sub-00060/ses-2/func-complex/sub-00060_ses-2_task-sleep_acq-20160804T0240_bold.nii.gz",
+        "size": 776995185,
+        "sha": "3a544b5325b67879b9df2a5efaf233e6300944d92be4f48c5f3d6c5cecc0f8d5"
+      },
+      "volumes": 297,
+      "eligible": 0,
+      "adjacent": 0
+    },
+    {
+      "sub": "00060",
+      "code": "H",
+      "ses": "2",
+      "t": "20160804T0322",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00060/ses-2/sub-00060_ses-2_task-sleep_acq-20160804T0322.txt",
+        "size": 2537,
+        "sha": "9f4f58e405a5979dd2ffa3e82a19b1db57f852a435bc71c96181dc00b968b88d"
+      },
+      "image": {
+        "path": "sub-00060/ses-2/func-complex/sub-00060_ses-2_task-sleep_acq-20160804T0322_bold.nii.gz",
+        "size": 5161380665,
+        "sha": "4276ed6754653237c5ef342fd97bea8449e4ce9b3ecb245ae486708a294aaae7"
+      },
+      "volumes": 1973,
+      "eligible": 706,
+      "adjacent": 682
+    },
+    {
+      "sub": "00060",
+      "code": "H",
+      "ses": "2",
+      "t": "20160804T0545",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00060/ses-2/sub-00060_ses-2_task-sleep_acq-20160804T0545.txt",
+        "size": 869,
+        "sha": "07a168ace5a5efa561cb6c89754478a808d091a6e59d67edbc0280bb0bb079e6"
+      },
+      "image": {
+        "path": "sub-00060/ses-2/func-complex/sub-00060_ses-2_task-sleep_acq-20160804T0545_bold.nii.gz",
+        "size": 1640080757,
+        "sha": "6c221798e892bd6421e71d93a86a9769e6f0ccf9161b99f58156f183e3c8763a"
+      },
+      "volumes": 627,
+      "eligible": 0,
+      "adjacent": 0
+    },
+    {
+      "sub": "00060",
+      "code": "H",
+      "ses": "2",
+      "t": "20160804T0635",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00060/ses-2/sub-00060_ses-2_task-sleep_acq-20160804T0635.txt",
+        "size": 329,
+        "sha": "783b4bf503e437a9f0da9d8c32aee9b36a5466729dc14e7907472fb60cf3db0c"
+      },
+      "image": {
+        "path": "sub-00060/ses-2/func-complex/sub-00060_ses-2_task-sleep_acq-20160804T0635_bold.nii.gz",
+        "size": 528512087,
+        "sha": "274b4f2e59b166cbd2f372eacf1553ca1e06e7c2917b2e89d166e1bb10302277"
+      },
+      "volumes": 202,
+      "eligible": 0,
+      "adjacent": 0
+    },
+    {
+      "sub": "00063",
+      "code": "I",
+      "ses": "1",
+      "t": "20170221T2255",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00063/ses-1/sub-00063_ses-1_task-sleep_acq-20170221T2255.txt",
+        "size": 485,
+        "sha": "80b721e9ceb8b7246ce5cbece266b68032e12506afbabd95245f3d2738e5a32c"
+      },
+      "image": {
+        "path": "sub-00063/ses-1/func-complex/sub-00063_ses-1_task-sleep_acq-20170221T2255_bold.nii.gz",
+        "size": 881936911,
+        "sha": "31e88cc12d08f02a70bce4f63ef3f46fbe51f189a4a88c8e8723605c6b3848b0"
+      },
+      "volumes": 337,
+      "eligible": 0,
+      "adjacent": 0
+    },
+    {
+      "sub": "00063",
+      "code": "I",
+      "ses": "1",
+      "t": "20170221T2318",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00063/ses-1/sub-00063_ses-1_task-sleep_acq-20170221T2318.txt",
+        "size": 941,
+        "sha": "55c939571fc77f3cc95e79aad71d7b9386758bff58e593beb55b835a2b6bbd84"
+      },
+      "image": {
+        "path": "sub-00063/ses-1/func-complex/sub-00063_ses-1_task-sleep_acq-20170221T2318_bold.nii.gz",
+        "size": 1816281143,
+        "sha": "27f5bcb554a3bf07a67d1f1064b81a5acc4883405da2ab30a531ba59ebf8c7eb"
+      },
+      "volumes": 694,
+      "eligible": 0,
+      "adjacent": 0
+    },
+    {
+      "sub": "00063",
+      "code": "I",
+      "ses": "1",
+      "t": "20170222T0030",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00063/ses-1/sub-00063_ses-1_task-sleep_acq-20170222T0030.txt",
+        "size": 521,
+        "sha": "82a01a2178e854faf83d2c4fad81875468215df1ef394df4e78bb12f9bdadcde"
+      },
+      "image": {
+        "path": "sub-00063/ses-1/func-complex/sub-00063_ses-1_task-sleep_acq-20170222T0030_bold.nii.gz",
+        "size": 937051014,
+        "sha": "865855490335a3e3200ebb681c575f7fa38549d843066d7b88ca3fc7d72fed7a"
+      },
+      "volumes": 358,
+      "eligible": 329,
+      "adjacent": 328
+    },
+    {
+      "sub": "00063",
+      "code": "I",
+      "ses": "1",
+      "t": "20170222T0055",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00063/ses-1/sub-00063_ses-1_task-sleep_acq-20170222T0055.txt",
+        "size": 197,
+        "sha": "ecb3b70d3e58d70f62781b772e7ad5bb9aee6ccf94e074d1f6317160858cb9f0"
+      },
+      "image": {
+        "path": "sub-00063/ses-1/func-complex/sub-00063_ses-1_task-sleep_acq-20170222T0055_bold.nii.gz",
+        "size": 282687751,
+        "sha": "f2523400ee6e4108982fd0f77808e3c89c11505fdf7ac69e3932da78de9c1c7b"
+      },
+      "volumes": 108,
+      "eligible": 19,
+      "adjacent": 18
+    },
+    {
+      "sub": "00063",
+      "code": "I",
+      "ses": "1",
+      "t": "20170222T0110",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00063/ses-1/sub-00063_ses-1_task-sleep_acq-20170222T0110.txt",
+        "size": 1541,
+        "sha": "17ef0c273b62f917c65d938cccaff936aace0b14544af5a15989038817d55ca8"
+      },
+      "image": {
+        "path": "sub-00063/ses-1/func-complex/sub-00063_ses-1_task-sleep_acq-20170222T0110_bold.nii.gz",
+        "size": 3248343331,
+        "sha": "08fbced1d88912b70f62c0940778684f91068155fa77b5eb01b212f3e586cee4"
+      },
+      "volumes": 1241,
+      "eligible": 964,
+      "adjacent": 958
+    },
+    {
+      "sub": "00063",
+      "code": "I",
+      "ses": "1",
+      "t": "20170222T0220",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00063/ses-1/sub-00063_ses-1_task-sleep_acq-20170222T0220.txt",
+        "size": 437,
+        "sha": "ee09c0b50a31741c16adc9796a21280f0c01240a3387464b8778336cd7b82b61"
+      },
+      "image": {
+        "path": "sub-00063/ses-1/func-complex/sub-00063_ses-1_task-sleep_acq-20170222T0220_bold.nii.gz",
+        "size": 793172912,
+        "sha": "97f442d7a7d1eae8a9909a72b25ade90157d88b000a0fc69e09baff5b977e099"
+      },
+      "volumes": 303,
+      "eligible": 0,
+      "adjacent": 0
+    },
+    {
+      "sub": "00063",
+      "code": "I",
+      "ses": "1",
+      "t": "20170222T0255",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00063/ses-1/sub-00063_ses-1_task-sleep_acq-20170222T0255.txt",
+        "size": 1037,
+        "sha": "378f6aabac5c27ceed34e7be35e20fc9669068907d54b9ba5e236b0c7815c641"
+      },
+      "image": {
+        "path": "sub-00063/ses-1/func-complex/sub-00063_ses-1_task-sleep_acq-20170222T0255_bold.nii.gz",
+        "size": 2036215085,
+        "sha": "59cdf199f05156793c7e8c13fc2eb7c19c14d1a7bb864a7a563c5134c2306764"
+      },
+      "volumes": 778,
+      "eligible": 649,
+      "adjacent": 648
+    },
+    {
+      "sub": "00063",
+      "code": "I",
+      "ses": "1",
+      "t": "20170222T0340",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00063/ses-1/sub-00063_ses-1_task-sleep_acq-20170222T0340.txt",
+        "size": 1097,
+        "sha": "a565ebe46be1540701fc1f952563da6578a751312d817745b9ef069881aff4f4"
+      },
+      "image": {
+        "path": "sub-00063/ses-1/func-complex/sub-00063_ses-1_task-sleep_acq-20170222T0340_bold.nii.gz",
+        "size": 2159293196,
+        "sha": "db8e3acddef054bef33cfd0200bab034a6639bac318d68f5aa1dfb58314571b1"
+      },
+      "volumes": 825,
+      "eligible": 627,
+      "adjacent": 624
+    },
+    {
+      "sub": "00063",
+      "code": "I",
+      "ses": "1",
+      "t": "20170222T0436",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00063/ses-1/sub-00063_ses-1_task-sleep_acq-20170222T0436.txt",
+        "size": 2441,
+        "sha": "e10b045ce4158e659bf2877fb498c212874cab69f765058e86eac6353ba23b56"
+      },
+      "image": {
+        "path": "sub-00063/ses-1/func-complex/sub-00063_ses-1_task-sleep_acq-20170222T0436_bold.nii.gz",
+        "size": 5075001944,
+        "sha": "0cf4ac967f7d55c416acd8e987ebc3b0222db754197a9806415154a46f7efbb1"
+      },
+      "volumes": 1939,
+      "eligible": 0,
+      "adjacent": 0
+    },
+    {
+      "sub": "00063",
+      "code": "I",
+      "ses": "2",
+      "t": "20170222T2305",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00063/ses-2/sub-00063_ses-2_task-sleep_acq-20170222T2305.txt",
+        "size": 365,
+        "sha": "638c99a5457c4193ef69e2b255b64bc6fc62513b6c65eda59a430d033432483b"
+      },
+      "image": {
+        "path": "sub-00063/ses-2/func-complex/sub-00063_ses-2_task-sleep_acq-20170222T2305_bold.nii.gz",
+        "size": 643790482,
+        "sha": "c2de2521830f1ce5c4358140f58316f977c57244321b53074b86111f76258b01"
+      },
+      "volumes": 246,
+      "eligible": 98,
+      "adjacent": 96
+    },
+    {
+      "sub": "00063",
+      "code": "I",
+      "ses": "2",
+      "t": "20170222T2323",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00063/ses-2/sub-00063_ses-2_task-sleep_acq-20170222T2323.txt",
+        "size": 581,
+        "sha": "f936a191c9edaf12666351ca22ae1bc970dc8244f810d6d338d45f247574ab37"
+      },
+      "image": {
+        "path": "sub-00063/ses-2/func-complex/sub-00063_ses-2_task-sleep_acq-20170222T2323_bold.nii.gz",
+        "size": 1156725831,
+        "sha": "a8efea252db6d9fcf9fa59d57104ae2364e076202f1b9c39afacf8ed4a278038"
+      },
+      "volumes": 442,
+      "eligible": 369,
+      "adjacent": 368
+    },
+    {
+      "sub": "00063",
+      "code": "I",
+      "ses": "2",
+      "t": "20170222T2350",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00063/ses-2/sub-00063_ses-2_task-sleep_acq-20170222T2350.txt",
+        "size": 941,
+        "sha": "9dd749882c86c4a81e6ac288c0917d10d391ddd0d779a0f7f98e8fb73f25b7a0"
+      },
+      "image": {
+        "path": "sub-00063/ses-2/func-complex/sub-00063_ses-2_task-sleep_acq-20170222T2350_bold.nii.gz",
+        "size": 1944333108,
+        "sha": "ba7e4e1415a369643bdf1813bf2d16e81e81d343df530c92be283131cf9ab110"
+      },
+      "volumes": 743,
+      "eligible": 355,
+      "adjacent": 350
+    },
+    {
+      "sub": "00063",
+      "code": "I",
+      "ses": "2",
+      "t": "20170223T0035",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00063/ses-2/sub-00063_ses-2_task-sleep_acq-20170223T0035.txt",
+        "size": 1517,
+        "sha": "7ee1994b33526812b6075ecf6b9dd567ed6f09c0a76f7a78493b7af52ed09f33"
+      },
+      "image": {
+        "path": "sub-00063/ses-2/func-complex/sub-00063_ses-2_task-sleep_acq-20170223T0035_bold.nii.gz",
+        "size": 3108976917,
+        "sha": "3ae4ab8fbe592b9199c4f22ec3c1912c99e8d816a25b9526bde3a350f3f15ee0"
+      },
+      "volumes": 1188,
+      "eligible": 642,
+      "adjacent": 634
+    },
+    {
+      "sub": "00063",
+      "code": "I",
+      "ses": "2",
+      "t": "20170223T0155",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00063/ses-2/sub-00063_ses-2_task-sleep_acq-20170223T0155.txt",
+        "size": 953,
+        "sha": "6524a112d3e7c64db1a151e8a9c192958335109582e557a3e5d1ed80cc9e6cd2"
+      },
+      "image": {
+        "path": "sub-00063/ses-2/func-complex/sub-00063_ses-2_task-sleep_acq-20170223T0155_bold.nii.gz",
+        "size": 1829383950,
+        "sha": "604e7cdb67d953034437fe023d24f18c29277acab652aa6ac929be53173b2271"
+      },
+      "volumes": 699,
+      "eligible": 478,
+      "adjacent": 476
+    },
+    {
+      "sub": "00063",
+      "code": "I",
+      "ses": "2",
+      "t": "20170223T0239",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00063/ses-2/sub-00063_ses-2_task-sleep_acq-20170223T0239.txt",
+        "size": 941,
+        "sha": "c96bc0b53ab19d27e9ab470682c24d8d5201bb66c4fde153549d70c3134b90c2"
+      },
+      "image": {
+        "path": "sub-00063/ses-2/func-complex/sub-00063_ses-2_task-sleep_acq-20170223T0239_bold.nii.gz",
+        "size": 1842550531,
+        "sha": "6662f6f943d1b44597130878416f57d2b5be8905e6f51a9436725b6d1ed9ca0d"
+      },
+      "volumes": 704,
+      "eligible": 516,
+      "adjacent": 512
+    },
+    {
+      "sub": "00063",
+      "code": "I",
+      "ses": "2",
+      "t": "20170223T0320",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00063/ses-2/sub-00063_ses-2_task-sleep_acq-20170223T0320.txt",
+        "size": 1349,
+        "sha": "95237e681558733ebe571091d0d702ac196dff81215037829b77adf0a30280e9"
+      },
+      "image": {
+        "path": "sub-00063/ses-2/func-complex/sub-00063_ses-2_task-sleep_acq-20170223T0320_bold.nii.gz",
+        "size": 2745459560,
+        "sha": "605157bdd773142dea4d9c40229a5c861bdb3e16218f8792cda7ae300b615b74"
+      },
+      "volumes": 1049,
+      "eligible": 357,
+      "adjacent": 354
+    },
+    {
+      "sub": "00063",
+      "code": "I",
+      "ses": "2",
+      "t": "20170223T0434",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00063/ses-2/sub-00063_ses-2_task-sleep_acq-20170223T0434.txt",
+        "size": 3113,
+        "sha": "713d9941bf7c596fc1aa079fb29b3add169b0cae1aa98d8931e9b94a3eabe9f0"
+      },
+      "image": {
+        "path": "sub-00063/ses-2/func-complex/sub-00063_ses-2_task-sleep_acq-20170223T0434_bold.nii.gz",
+        "size": 6643103320,
+        "sha": "c27bc893c13977f3fc316e94e506c2483c45819a6805dea7934326ea15e6813b"
+      },
+      "volumes": 2538,
+      "eligible": 1452,
+      "adjacent": 1444
+    },
+    {
+      "sub": "00065",
+      "code": "J",
+      "ses": "1",
+      "t": "20161026T2230",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00065/ses-1/sub-00065_ses-1_task-sleep_acq-20161026T2230.txt",
+        "size": 2129,
+        "sha": "627c560f57debfa25b96af1683843b7da37dd311f0a44d001a2aee386668bd31"
+      },
+      "image": {
+        "path": "sub-00065/ses-1/func-complex/sub-00065_ses-1_task-sleep_acq-20161026T2230_bold.nii.gz",
+        "size": 4425114814,
+        "sha": "56013babe782244cbbbd9a321cc187cdff57609f531e6f049bc32f85c838b62b"
+      },
+      "volumes": 1692,
+      "eligible": 485,
+      "adjacent": 470
+    },
+    {
+      "sub": "00065",
+      "code": "J",
+      "ses": "1",
+      "t": "20161027T0000",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00065/ses-1/sub-00065_ses-1_task-sleep_acq-20161027T0000.txt",
+        "size": 977,
+        "sha": "7eb428d036272530135940a1a9ee0c248565c5030d32cd2c98c06bd2ac126dc7"
+      },
+      "image": {
+        "path": "sub-00065/ses-1/func-complex/sub-00065_ses-1_task-sleep_acq-20161027T0000_bold.nii.gz",
+        "size": 1909127566,
+        "sha": "b997486b416cbfebc389cff2ceb086e766fa641e3019cf87322965f714296931"
+      },
+      "volumes": 730,
+      "eligible": 369,
+      "adjacent": 368
+    },
+    {
+      "sub": "00065",
+      "code": "J",
+      "ses": "1",
+      "t": "20161027T0045",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00065/ses-1/sub-00065_ses-1_task-sleep_acq-20161027T0045.txt",
+        "size": 1697,
+        "sha": "a4c10a06c21192fef91726fa597d249d49236c3efcca17da1b251bc157828df0"
+      },
+      "image": {
+        "path": "sub-00065/ses-1/func-complex/sub-00065_ses-1_task-sleep_acq-20161027T0045_bold.nii.gz",
+        "size": 3541552812,
+        "sha": "c8811b5b39b857ef3a3cf7a4a5ff06d2b7e2ab71559ec327036c7695a36d87a8"
+      },
+      "volumes": 1354,
+      "eligible": 707,
+      "adjacent": 694
+    },
+    {
+      "sub": "00065",
+      "code": "J",
+      "ses": "1",
+      "t": "20161027T0214",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00065/ses-1/sub-00065_ses-1_task-sleep_acq-20161027T0214.txt",
+        "size": 437,
+        "sha": "310edf04fb289e723d2ca63c3968a44bd09bcc87bf92f4755904082ed09586f0"
+      },
+      "image": {
+        "path": "sub-00065/ses-1/func-complex/sub-00065_ses-1_task-sleep_acq-20161027T0214_bold.nii.gz",
+        "size": 779407435,
+        "sha": "87a6007c6611e8824a2e52646962340f9377a1914f90400b224cbe0d8881615a"
+      },
+      "volumes": 298,
+      "eligible": 170,
+      "adjacent": 169
+    },
+    {
+      "sub": "00065",
+      "code": "J",
+      "ses": "1",
+      "t": "20161027T0236",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00065/ses-1/sub-00065_ses-1_task-sleep_acq-20161027T0236.txt",
+        "size": 1685,
+        "sha": "addca0eed1b08b05af2880ce56f6318b8daa3e9c9d82b386fa7bbee425e68211"
+      },
+      "image": {
+        "path": "sub-00065/ses-1/func-complex/sub-00065_ses-1_task-sleep_acq-20161027T0236_bold.nii.gz",
+        "size": 3486062257,
+        "sha": "b3d4f1d07e362fe94e7fcb1f0e70294e634da483cf6e087fc26b25b9d92a3279"
+      },
+      "volumes": 1333,
+      "eligible": 1074,
+      "adjacent": 1068
+    },
+    {
+      "sub": "00065",
+      "code": "J",
+      "ses": "1",
+      "t": "20161027T0349",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00065/ses-1/sub-00065_ses-1_task-sleep_acq-20161027T0349.txt",
+        "size": 497,
+        "sha": "98648f2b2ac397302cc8ebcdd4ae6669f4e0bc9e8b6530e66561163ba5859c0d"
+      },
+      "image": {
+        "path": "sub-00065/ses-1/func-complex/sub-00065_ses-1_task-sleep_acq-20161027T0349_bold.nii.gz",
+        "size": 931014290,
+        "sha": "ff8b6ae749e4e1f37ff38fd4358b96472a86c7ac2b573d88a594c9c530dac677"
+      },
+      "volumes": 356,
+      "eligible": 0,
+      "adjacent": 0
+    },
+    {
+      "sub": "00065",
+      "code": "J",
+      "ses": "1",
+      "t": "20161027T0412",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00065/ses-1/sub-00065_ses-1_task-sleep_acq-20161027T0412.txt",
+        "size": 797,
+        "sha": "e3dcd87e05fae48702ec3d629614c7858b25f024d764a8ff6af6cf0095700934"
+      },
+      "image": {
+        "path": "sub-00065/ses-1/func-complex/sub-00065_ses-1_task-sleep_acq-20161027T0412_bold.nii.gz",
+        "size": 1589957148,
+        "sha": "2da00d0d4cad4309984fd2b18dab2d7d5444ccb98d26c0f72e436249585304eb"
+      },
+      "volumes": 608,
+      "eligible": 406,
+      "adjacent": 402
+    },
+    {
+      "sub": "00065",
+      "code": "J",
+      "ses": "1",
+      "t": "20161027T0447",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00065/ses-1/sub-00065_ses-1_task-sleep_acq-20161027T0447.txt",
+        "size": 1037,
+        "sha": "26b082d20b271e17a9e9539ec2f8c6006e2fbe1415da4083cf012c4ed062067f"
+      },
+      "image": {
+        "path": "sub-00065/ses-1/func-complex/sub-00065_ses-1_task-sleep_acq-20161027T0447_bold.nii.gz",
+        "size": 2113028626,
+        "sha": "4b2d45576f89b0613dce70b6fb1ded60bce93b732568492e7289d05ebf9f8d4b"
+      },
+      "volumes": 808,
+      "eligible": 536,
+      "adjacent": 532
+    },
+    {
+      "sub": "00065",
+      "code": "J",
+      "ses": "1",
+      "t": "20161027T0535",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00065/ses-1/sub-00065_ses-1_task-sleep_acq-20161027T0535.txt",
+        "size": 389,
+        "sha": "9a5e63dbe49f4fcb4803370d93e665011c9b4c595acaa007fe06622d577c0ae9"
+      },
+      "image": {
+        "path": "sub-00065/ses-1/func-complex/sub-00065_ses-1_task-sleep_acq-20161027T0535_bold.nii.gz",
+        "size": 703410730,
+        "sha": "733aa946011e885316d77ee2439c8873c2685e59e4e7126dc103200f6b969363"
+      },
+      "volumes": 269,
+      "eligible": 69,
+      "adjacent": 68
+    },
+    {
+      "sub": "00065",
+      "code": "J",
+      "ses": "1",
+      "t": "20161027T0555",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00065/ses-1/sub-00065_ses-1_task-sleep_acq-20161027T0555.txt",
+        "size": 1085,
+        "sha": "9b1b900941e33d2f363e53d4332050991bc38b1686936f518893ab36b3440067"
+      },
+      "image": {
+        "path": "sub-00065/ses-1/func-complex/sub-00065_ses-1_task-sleep_acq-20161027T0555_bold.nii.gz",
+        "size": 2172668526,
+        "sha": "d7e5600f1d904774bdf73509a6f5fbecadc34f0f4b436de58680b860d1c8c40c"
+      },
+      "volumes": 831,
+      "eligible": 498,
+      "adjacent": 496
+    },
+    {
+      "sub": "00065",
+      "code": "J",
+      "ses": "2",
+      "t": "20161027T2230",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00065/ses-2/sub-00065_ses-2_task-sleep_acq-20161027T2230.txt",
+        "size": 677,
+        "sha": "0f4ac4b25aa7df7bfdaca6209e6c7744cc0681e8274e3ced263bc3c018c3d3aa"
+      },
+      "image": {
+        "path": "sub-00065/ses-2/func-complex/sub-00065_ses-2_task-sleep_acq-20161027T2230_bold.nii.gz",
+        "size": 1279089887,
+        "sha": "57da1c581c9c531f30bc27ef3530ad85e4beef81329dcda2b76464607fb9e1e6"
+      },
+      "volumes": 489,
+      "eligible": 389,
+      "adjacent": 388
+    },
+    {
+      "sub": "00065",
+      "code": "J",
+      "ses": "2",
+      "t": "20161027T2305",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00065/ses-2/sub-00065_ses-2_task-sleep_acq-20161027T2305.txt",
+        "size": 221,
+        "sha": "d04685743ab0070e802c12ab544d0edb5e5d9ef962c716f22923713cd4909326"
+      },
+      "image": {
+        "path": "sub-00065/ses-2/func-complex/sub-00065_ses-2_task-sleep_acq-20161027T2305_bold.nii.gz",
+        "size": 300804311,
+        "sha": "987aa89f41640bcf035f5a3618de36f9268c98189cbd182ceb966726c969c0f1"
+      },
+      "volumes": 115,
+      "eligible": 0,
+      "adjacent": 0
+    },
+    {
+      "sub": "00065",
+      "code": "J",
+      "ses": "2",
+      "t": "20161027T2330",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00065/ses-2/sub-00065_ses-2_task-sleep_acq-20161027T2330.txt",
+        "size": 929,
+        "sha": "c2d37ed21b92c20d472c06c1a9cd10d295d421d8138d144fac3d0f8cf51dc74d"
+      },
+      "image": {
+        "path": "sub-00065/ses-2/func-complex/sub-00065_ses-2_task-sleep_acq-20161027T2330_bold.nii.gz",
+        "size": 1809802741,
+        "sha": "be71ed9b80baa3e26d8f61da7fb749202dca50c52d4d0e519764429c17d47bc2"
+      },
+      "volumes": 691,
+      "eligible": 569,
+      "adjacent": 568
+    },
+    {
+      "sub": "00065",
+      "code": "J",
+      "ses": "2",
+      "t": "20161028T0012",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00065/ses-2/sub-00065_ses-2_task-sleep_acq-20161028T0012.txt",
+        "size": 941,
+        "sha": "b4b7695f83459b958e8c02e79406080e79ce7d6059569841a76e31ec79fe5d53"
+      },
+      "image": {
+        "path": "sub-00065/ses-2/func-complex/sub-00065_ses-2_task-sleep_acq-20161028T0012_bold.nii.gz",
+        "size": 1896292766,
+        "sha": "3f166408387b0a77747615ad8b315038b06e5f5e141e2241d0d2fb9fbc05b775"
+      },
+      "volumes": 724,
+      "eligible": 598,
+      "adjacent": 596
+    },
+    {
+      "sub": "00065",
+      "code": "J",
+      "ses": "2",
+      "t": "20161028T0053",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00065/ses-2/sub-00065_ses-2_task-sleep_acq-20161028T0053.txt",
+        "size": 941,
+        "sha": "09dd697190ef23ee6ab0ce54223449527b733cfb27e9a780c9d2e61a6df7babf"
+      },
+      "image": {
+        "path": "sub-00065/ses-2/func-complex/sub-00065_ses-2_task-sleep_acq-20161028T0053_bold.nii.gz",
+        "size": 1854317088,
+        "sha": "6a0230567c22eb72273a515129de33b780f3399b2a8fdb7d0ee9704a1ef755d1"
+      },
+      "volumes": 709,
+      "eligible": 285,
+      "adjacent": 280
+    },
+    {
+      "sub": "00065",
+      "code": "J",
+      "ses": "2",
+      "t": "20161028T0137",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00065/ses-2/sub-00065_ses-2_task-sleep_acq-20161028T0137.txt",
+        "size": 905,
+        "sha": "2e3a1cfb81a8b17dee6b86ea23023f725011fb72a100b55b9fcca110f983307c"
+      },
+      "image": {
+        "path": "sub-00065/ses-2/func-complex/sub-00065_ses-2_task-sleep_acq-20161028T0137_bold.nii.gz",
+        "size": 1788981652,
+        "sha": "b8c733cda0cf5cd95e0a4682d4ff61a4665d88070af43b4e4bbb86cce4851c69"
+      },
+      "volumes": 684,
+      "eligible": 546,
+      "adjacent": 542
+    },
+    {
+      "sub": "00065",
+      "code": "J",
+      "ses": "2",
+      "t": "20161028T0220",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00065/ses-2/sub-00065_ses-2_task-sleep_acq-20161028T0220.txt",
+        "size": 785,
+        "sha": "6abe56ddbf143c2dfa087c2693b7a9d20ec7bb6c6cb6e6dab599d45e59627675"
+      },
+      "image": {
+        "path": "sub-00065/ses-2/func-complex/sub-00065_ses-2_task-sleep_acq-20161028T0220_bold.nii.gz",
+        "size": 1561594772,
+        "sha": "39fb739e0c31f266ef4a83ed184f2a0d8717f434312f8650bbd39fb18b47b366"
+      },
+      "volumes": 597,
+      "eligible": 0,
+      "adjacent": 0
+    },
+    {
+      "sub": "00065",
+      "code": "J",
+      "ses": "2",
+      "t": "20161028T0313",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00065/ses-2/sub-00065_ses-2_task-sleep_acq-20161028T0313.txt",
+        "size": 1193,
+        "sha": "bec0dc19b4baf7011d73749f04120e95945c104e50b6368c6cb6595b005510cf"
+      },
+      "image": {
+        "path": "sub-00065/ses-2/func-complex/sub-00065_ses-2_task-sleep_acq-20161028T0313_bold.nii.gz",
+        "size": 2333078709,
+        "sha": "4d96198d1ef53f4842194fc698aa9a937a2cae3074cb94123a1e4b84c0dbe8d8"
+      },
+      "volumes": 892,
+      "eligible": 796,
+      "adjacent": 792
+    },
+    {
+      "sub": "00065",
+      "code": "J",
+      "ses": "2",
+      "t": "20161028T0406",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00065/ses-2/sub-00065_ses-2_task-sleep_acq-20161028T0406.txt",
+        "size": 2309,
+        "sha": "813aea0a146707430c2106bc4bc0843a7b2081099d7619c1dbf01202d02f0b64"
+      },
+      "image": {
+        "path": "sub-00065/ses-2/func-complex/sub-00065_ses-2_task-sleep_acq-20161028T0406_bold.nii.gz",
+        "size": 4916386384,
+        "sha": "7463a77a67f3afbdb72e7822b3f90e227e9f15a5af38f0783ade89bc5a9a89e4"
+      },
+      "volumes": 1880,
+      "eligible": 1001,
+      "adjacent": 992
+    },
+    {
+      "sub": "00065",
+      "code": "J",
+      "ses": "2",
+      "t": "20161028T0545",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00065/ses-2/sub-00065_ses-2_task-sleep_acq-20161028T0545.txt",
+        "size": 409,
+        "sha": "c80cff00246dc13a9b06171c3e292c3147bf722fb7de50a267f5328f437f3af2"
+      },
+      "image": {
+        "path": "sub-00065/ses-2/func-complex/sub-00065_ses-2_task-sleep_acq-20161028T0545_bold.nii.gz",
+        "size": 810568161,
+        "sha": "81d6b172ae8b697ac9b995b7f95b055bc4c3fd5b1c93ffa1d6e00d18f4e537dd"
+      },
+      "rejected": "score coverage"
+    },
+    {
+      "sub": "00065",
+      "code": "J",
+      "ses": "2",
+      "t": "20161028T0630",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00065/ses-2/sub-00065_ses-2_task-sleep_acq-20161028T0630.txt",
+        "size": 713,
+        "sha": "d89db3450c873ad3db474c633a7a945100ad5fa718564f576063229d892acb12"
+      },
+      "image": {
+        "path": "sub-00065/ses-2/func-complex/sub-00065_ses-2_task-sleep_acq-20161028T0630_bold.nii.gz",
+        "size": 1352250960,
+        "sha": "74403716353797af8c2dfdd0927a55ec14897e276bc9c8eed708a8776e622ba1"
+      },
+      "volumes": 517,
+      "eligible": 357,
+      "adjacent": 354
+    },
+    {
+      "sub": "00078",
+      "code": "K",
+      "ses": "1",
+      "t": "20170307T2338",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00078/ses-1/sub-00078_ses-1_task-sleep_acq-20170307T2338.txt",
+        "size": 461,
+        "sha": "8d07f3b5fafa8b931bfc5ad0421f8da8e6e1c57a8aa4d1f6245dca8864d30b6e"
+      },
+      "image": {
+        "path": "sub-00078/ses-1/func-complex/sub-00078_ses-1_task-sleep_acq-20170307T2338_bold.nii.gz",
+        "size": 795014745,
+        "sha": "ce56cf8983083b5240590201e7b32f17b28db1631d3a9e64b3f2f52cb4a9f695"
+      },
+      "volumes": 304,
+      "eligible": 209,
+      "adjacent": 208
+    },
+    {
+      "sub": "00078",
+      "code": "K",
+      "ses": "1",
+      "t": "20170307T2358",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00078/ses-1/sub-00078_ses-1_task-sleep_acq-20170307T2358.txt",
+        "size": 329,
+        "sha": "50df7ba86e5a9625830ed5c0c80664c182118cfd3ca61e48c04ea4cc7ee9ab11"
+      },
+      "image": {
+        "path": "sub-00078/ses-1/func-complex/sub-00078_ses-1_task-sleep_acq-20170307T2358_bold.nii.gz",
+        "size": 596261699,
+        "sha": "f56c366f8e9bd2e6c87a3425a845a50514e74b81239d751620ebaeedef226e48"
+      },
+      "volumes": 228,
+      "eligible": 179,
+      "adjacent": 178
+    },
+    {
+      "sub": "00078",
+      "code": "K",
+      "ses": "1",
+      "t": "20170308T0015",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00078/ses-1/sub-00078_ses-1_task-sleep_acq-20170308T0015.txt",
+        "size": 473,
+        "sha": "bf1a58979cb2d687b65a83ae3e61eaf02f4324834c7a3094729c19d5c3665c5c"
+      },
+      "image": {
+        "path": "sub-00078/ses-1/func-complex/sub-00078_ses-1_task-sleep_acq-20170308T0015_bold.nii.gz",
+        "size": 881341453,
+        "sha": "2397bdc0b5ecef40ce0fd0a49e7bb15abf7219c97c62653094b7ab085383c36e"
+      },
+      "volumes": 337,
+      "eligible": 299,
+      "adjacent": 298
+    },
+    {
+      "sub": "00078",
+      "code": "K",
+      "ses": "1",
+      "t": "20170308T0037",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00078/ses-1/sub-00078_ses-1_task-sleep_acq-20170308T0037.txt",
+        "size": 1301,
+        "sha": "4e914e31ffcdcd83cc07e942a7d5e241082686efb5bcd38164be05a6e504afcd"
+      },
+      "image": {
+        "path": "sub-00078/ses-1/func-complex/sub-00078_ses-1_task-sleep_acq-20170308T0037_bold.nii.gz",
+        "size": 2588834336,
+        "sha": "5cb5997bc959666b32d23302e51bfb07f9625830b22c2a05f8545d29a7791630"
+      },
+      "volumes": 990,
+      "eligible": 653,
+      "adjacent": 646
+    },
+    {
+      "sub": "00078",
+      "code": "K",
+      "ses": "1",
+      "t": "20170308T0137",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00078/ses-1/sub-00078_ses-1_task-sleep_acq-20170308T0137.txt",
+        "size": 929,
+        "sha": "6343c26f3adefbf6e96e4957987123f51ee35a7d95ad012bdec76272a8404ff4"
+      },
+      "image": {
+        "path": "sub-00078/ses-1/func-complex/sub-00078_ses-1_task-sleep_acq-20170308T0137_bold.nii.gz",
+        "size": 1849131228,
+        "sha": "f7639d06043323c09deb607d5a7d837fefd0e2b45cc6e7180f488548baad5a0c"
+      },
+      "volumes": 707,
+      "eligible": 589,
+      "adjacent": 588
+    },
+    {
+      "sub": "00078",
+      "code": "K",
+      "ses": "1",
+      "t": "20170308T0217",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00078/ses-1/sub-00078_ses-1_task-sleep_acq-20170308T0217.txt",
+        "size": 1613,
+        "sha": "700ae800627563908c8816adb52bb943f492eaa0baa0e6adccc1ed8a1a675513"
+      },
+      "image": {
+        "path": "sub-00078/ses-1/func-complex/sub-00078_ses-1_task-sleep_acq-20170308T0217_bold.nii.gz",
+        "size": 3368770970,
+        "sha": "7459e59af67002ddc657044cc2b227867e158403650b09a14f3fd20c765a1b9e"
+      },
+      "volumes": 1288,
+      "eligible": 1197,
+      "adjacent": 1194
+    },
+    {
+      "sub": "00078",
+      "code": "K",
+      "ses": "1",
+      "t": "20170308T0326",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00078/ses-1/sub-00078_ses-1_task-sleep_acq-20170308T0326.txt",
+        "size": 329,
+        "sha": "43e3ece60ca0d61fe2a121b0490bb8101a904be07c40d19041fcd5f2a8bd2a71"
+      },
+      "image": {
+        "path": "sub-00078/ses-1/func-complex/sub-00078_ses-1_task-sleep_acq-20170308T0326_bold.nii.gz",
+        "size": 544033023,
+        "sha": "84e96ab66c639bda652826d3dba1eb50d78005a7bbe8e0060d33674912c0b93d"
+      },
+      "volumes": 208,
+      "eligible": 0,
+      "adjacent": 0
+    },
+    {
+      "sub": "00078",
+      "code": "K",
+      "ses": "1",
+      "t": "20170308T0358",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00078/ses-1/sub-00078_ses-1_task-sleep_acq-20170308T0358.txt",
+        "size": 4637,
+        "sha": "06565e81224ed447aad59a2b6091f534852d2da506a4fd04c19209180b3a5953"
+      },
+      "image": {
+        "path": "sub-00078/ses-1/func-complex/sub-00078_ses-1_task-sleep_acq-20170308T0358_bold.nii.gz",
+        "size": 9892378444,
+        "sha": "c8dd066239df98d1439ab3d3eb0f14a55e48dce31bd7ef46ebd764ba3141da15"
+      },
+      "volumes": 3782,
+      "eligible": 2611,
+      "adjacent": 2602
+    },
+    {
+      "sub": "00078",
+      "code": "K",
+      "ses": "2",
+      "t": "20170308T2255",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00078/ses-2/sub-00078_ses-2_task-sleep_acq-20170308T2255.txt",
+        "size": 857,
+        "sha": "c992efe7b830ba07cb32718b9ea7f703814d3dd53258952dd49f5bc7ded5b455"
+      },
+      "image": {
+        "path": "sub-00078/ses-2/func-complex/sub-00078_ses-2_task-sleep_acq-20170308T2255_bold.nii.gz",
+        "size": 1647986776,
+        "sha": "c6776bb362a113b49257292840753c6365931917a93412e50fa947774e132474"
+      },
+      "volumes": 630,
+      "eligible": 425,
+      "adjacent": 420
+    },
+    {
+      "sub": "00078",
+      "code": "K",
+      "ses": "2",
+      "t": "20170308T2336",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00078/ses-2/sub-00078_ses-2_task-sleep_acq-20170308T2336.txt",
+        "size": 207,
+        "sha": "9022152a954ab87009563d529a985eeaa38dd2b4ef78c7f6160a35a442fb60ed"
+      },
+      "image": {
+        "path": "sub-00078/ses-2/func-complex/sub-00078_ses-2_task-sleep_acq-20170308T2336_bold.nii.gz",
+        "size": 329656284,
+        "sha": "294014425377808eb3c45955915307fe2799dbf21f9cce1f74a194427080c3b5"
+      },
+      "volumes": 126,
+      "eligible": 18,
+      "adjacent": 16
+    },
+    {
+      "sub": "00078",
+      "code": "K",
+      "ses": "2",
+      "t": "20170308T2349",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00078/ses-2/sub-00078_ses-2_task-sleep_acq-20170308T2349.txt",
+        "size": 809,
+        "sha": "70484d1a70c9b3fe846e5f39c380ffb8221610471c0488c08d533b4c2383126d"
+      },
+      "image": {
+        "path": "sub-00078/ses-2/func-complex/sub-00078_ses-2_task-sleep_acq-20170308T2349_bold.nii.gz",
+        "size": 1629745845,
+        "sha": "7a203a9b7ef4f9beee67deff97eec65a97e3b7c642a6236a483937128db07018"
+      },
+      "volumes": 623,
+      "eligible": 440,
+      "adjacent": 436
+    },
+    {
+      "sub": "00078",
+      "code": "K",
+      "ses": "2",
+      "t": "20170309T0027",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00078/ses-2/sub-00078_ses-2_task-sleep_acq-20170309T0027.txt",
+        "size": 533,
+        "sha": "d947122bfdb256a3e602a6281ab071ed1583ef9d1e16bf0c4821c0a0a418494e"
+      },
+      "image": {
+        "path": "sub-00078/ses-2/func-complex/sub-00078_ses-2_task-sleep_acq-20170309T0027_bold.nii.gz",
+        "size": 936541550,
+        "sha": "9845188733c82d6df8d0ddc08bbd3c41ced892178b140fdc17a25f2a32b429dc"
+      },
+      "volumes": 358,
+      "eligible": 318,
+      "adjacent": 316
+    },
+    {
+      "sub": "00078",
+      "code": "K",
+      "ses": "2",
+      "t": "20170309T0051",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00078/ses-2/sub-00078_ses-2_task-sleep_acq-20170309T0051.txt",
+        "size": 1025,
+        "sha": "09d0217aad16691a8001644f7ffa893aada7649e678d68c9603ff4bff28e7f38"
+      },
+      "image": {
+        "path": "sub-00078/ses-2/func-complex/sub-00078_ses-2_task-sleep_acq-20170309T0051_bold.nii.gz",
+        "size": 2084875097,
+        "sha": "eff4a5704675cdae390c6070cf997c7e602b1589288363c3989ac2f273cf19ea"
+      },
+      "volumes": 797,
+      "eligible": 582,
+      "adjacent": 574
+    },
+    {
+      "sub": "00078",
+      "code": "K",
+      "ses": "2",
+      "t": "20170309T0153",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00078/ses-2/sub-00078_ses-2_task-sleep_acq-20170309T0153.txt",
+        "size": 3245,
+        "sha": "1ae130f582f8d6bee507be583a60814f0b0874e98ef7f7032da149e83fda41cf"
+      },
+      "image": {
+        "path": "sub-00078/ses-2/func-complex/sub-00078_ses-2_task-sleep_acq-20170309T0153_bold.nii.gz",
+        "size": 6861361687,
+        "sha": "d56225e2ea77b39ae818663b745633b586345310336d305864b5be073013b463"
+      },
+      "volumes": 2624,
+      "eligible": 1920,
+      "adjacent": 1910
+    },
+    {
+      "sub": "00078",
+      "code": "K",
+      "ses": "2",
+      "t": "20170309T0414",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00078/ses-2/sub-00078_ses-2_task-sleep_acq-20170309T0414.txt",
+        "size": 1661,
+        "sha": "d31895c4df45383fde83417c3ad8b1225ede7f1d2c3efcf9f45920ad25395a64"
+      },
+      "image": {
+        "path": "sub-00078/ses-2/func-complex/sub-00078_ses-2_task-sleep_acq-20170309T0414_bold.nii.gz",
+        "size": 3447841612,
+        "sha": "4931a36f696317159f9b49940041dbd4a7e4556f44d623fda42d0d3f6249a6d1"
+      },
+      "volumes": 1318,
+      "eligible": 921,
+      "adjacent": 912
+    },
+    {
+      "sub": "00078",
+      "code": "K",
+      "ses": "2",
+      "t": "20170309T0525",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00078/ses-2/sub-00078_ses-2_task-sleep_acq-20170309T0525.txt",
+        "size": 2165,
+        "sha": "7324bde78c36fe77e325b66196e554c9bcb9d2c78051b781d4085efb02aa8cac"
+      },
+      "image": {
+        "path": "sub-00078/ses-2/func-complex/sub-00078_ses-2_task-sleep_acq-20170309T0525_bold.nii.gz",
+        "size": 4556947239,
+        "sha": "587dd2bdfb66114615dcf36c4e7d2511782662ca1218340f548b48a281e223f0"
+      },
+      "volumes": 1742,
+      "eligible": 1213,
+      "adjacent": 1206
+    },
+    {
+      "sub": "00105",
+      "code": "L",
+      "ses": "1",
+      "t": "20170411T2255",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00105/ses-1/sub-00105_ses-1_task-sleep_acq-20170411T2255.txt",
+        "size": 605,
+        "sha": "685e5b41894b6b1c85375ae62a577e1363be37d5de6d486a55f89b7476001dee"
+      },
+      "image": {
+        "path": "sub-00105/ses-1/func-complex/sub-00105_ses-1_task-sleep_acq-20170411T2255_bold.nii.gz",
+        "size": 1148837542,
+        "sha": "5db1129a1c5653439e568b9f45dc3571e77128bd71a8f878c4a22a72e7ea1231"
+      },
+      "volumes": 439,
+      "eligible": 137,
+      "adjacent": 134
+    },
+    {
+      "sub": "00105",
+      "code": "L",
+      "ses": "1",
+      "t": "20170411T2325",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00105/ses-1/sub-00105_ses-1_task-sleep_acq-20170411T2325.txt",
+        "size": 701,
+        "sha": "b6ae5bd6de74dd7079fcadc3c08757e1197543792c0379c83f3a4d92f059d93e"
+      },
+      "image": {
+        "path": "sub-00105/ses-1/func-complex/sub-00105_ses-1_task-sleep_acq-20170411T2325_bold.nii.gz",
+        "size": 1360830562,
+        "sha": "fddea31d8d044e1965616a0803a1ea47215c2407083915db1ec72e5a4f81ff29"
+      },
+      "volumes": 520,
+      "eligible": 385,
+      "adjacent": 380
+    },
+    {
+      "sub": "00105",
+      "code": "L",
+      "ses": "1",
+      "t": "20170412T0010",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00105/ses-1/sub-00105_ses-1_task-sleep_acq-20170412T0010.txt",
+        "size": 749,
+        "sha": "e89a65ff29458f890498bea066ceaeb0c26b2c5d481559c9ef66476ad2de8d04"
+      },
+      "image": {
+        "path": "sub-00105/ses-1/func-complex/sub-00105_ses-1_task-sleep_acq-20170412T0010_bold.nii.gz",
+        "size": 1462811035,
+        "sha": "d15b3be99561d257a8c7a46b9e6e1de70edf08d0155c1ded945a8b9924ddbadd"
+      },
+      "volumes": 559,
+      "eligible": 496,
+      "adjacent": 493
+    },
+    {
+      "sub": "00105",
+      "code": "L",
+      "ses": "1",
+      "t": "20170412T0045",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00105/ses-1/sub-00105_ses-1_task-sleep_acq-20170412T0045.txt",
+        "size": 1973,
+        "sha": "2cbe55e5e0c6a409e2f3065d0fc8475bbd42210b74a7d14584312488286078d5"
+      },
+      "image": {
+        "path": "sub-00105/ses-1/func-complex/sub-00105_ses-1_task-sleep_acq-20170412T0045_bold.nii.gz",
+        "size": 4129474374,
+        "sha": "2b1c6d5668a384225cbe59ef26c3cd096994e5675840545bdd70116c0c33d46f"
+      },
+      "volumes": 1578,
+      "eligible": 777,
+      "adjacent": 764
+    },
+    {
+      "sub": "00105",
+      "code": "L",
+      "ses": "1",
+      "t": "20170412T0215",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00105/ses-1/sub-00105_ses-1_task-sleep_acq-20170412T0215.txt",
+        "size": 1709,
+        "sha": "4a511cfd5446b7afc1016c1e83c835cb540d63ceaad63235568b68fe767f271b"
+      },
+      "image": {
+        "path": "sub-00105/ses-1/func-complex/sub-00105_ses-1_task-sleep_acq-20170412T0215_bold.nii.gz",
+        "size": 3535310890,
+        "sha": "f3662262d274a1321625cbde03363ac24dbdc56451bfdd4d4951fc8fcb8d012e"
+      },
+      "volumes": 1351,
+      "eligible": 682,
+      "adjacent": 674
+    },
+    {
+      "sub": "00105",
+      "code": "L",
+      "ses": "1",
+      "t": "20170412T0350",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00105/ses-1/sub-00105_ses-1_task-sleep_acq-20170412T0350.txt",
+        "size": 2969,
+        "sha": "a0bae3c6477e994cae0dbc9658c63dec515426542e07cdc15a30fed014c588b6"
+      },
+      "image": {
+        "path": "sub-00105/ses-1/func-complex/sub-00105_ses-1_task-sleep_acq-20170412T0350_bold.nii.gz",
+        "size": 6140765763,
+        "sha": "5195ac34e6df4667d39110cdba26213a9bbf3779898e647c29dc83b66511ad7f"
+      },
+      "volumes": 2347,
+      "eligible": 685,
+      "adjacent": 680
+    },
+    {
+      "sub": "00105",
+      "code": "L",
+      "ses": "1",
+      "t": "20170412T0555",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00105/ses-1/sub-00105_ses-1_task-sleep_acq-20170412T0555.txt",
+        "size": 293,
+        "sha": "7d331d2da04f84c6228083bfad31d2afba35d3f436f53de21885b09e3e1c5154"
+      },
+      "image": {
+        "path": "sub-00105/ses-1/func-complex/sub-00105_ses-1_task-sleep_acq-20170412T0555_bold.nii.gz",
+        "size": 502294772,
+        "sha": "a50b02fe2176519024256a7c518227025cd10dcfaaffb2d9579f4a2ba020625a"
+      },
+      "volumes": 192,
+      "eligible": 29,
+      "adjacent": 28
+    },
+    {
+      "sub": "00105",
+      "code": "L",
+      "ses": "1",
+      "t": "20170412T0613",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00105/ses-1/sub-00105_ses-1_task-sleep_acq-20170412T0613.txt",
+        "size": 857,
+        "sha": "986e4cee995b6143905900cf3290e9810de0df6e859e8c205a579fcbdf37b5ce"
+      },
+      "image": {
+        "path": "sub-00105/ses-1/func-complex/sub-00105_ses-1_task-sleep_acq-20170412T0613_bold.nii.gz",
+        "size": 1718687537,
+        "sha": "fb5b7e21d8c4036b12cb5fd7525f74d73c68054ef7d029d11e2fec992563f237"
+      },
+      "volumes": 657,
+      "eligible": 175,
+      "adjacent": 170
+    },
+    {
+      "sub": "00105",
+      "code": "L",
+      "ses": "2",
+      "t": "20170412T2304",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00105/ses-2/sub-00105_ses-2_task-sleep_acq-20170412T2304.txt",
+        "size": 1721,
+        "sha": "04fa003a0b1151a33073e464a10460e8f78f6c68b5ca1ebd26f4c91d42e15d75"
+      },
+      "image": {
+        "path": "sub-00105/ses-2/func-complex/sub-00105_ses-2_task-sleep_acq-20170412T2304_bold.nii.gz",
+        "size": 3587220680,
+        "sha": "c4e2a627e09161ebc60f39aed5aa7ab185117f23536ecee317cdb6b48acf6d3d"
+      },
+      "volumes": 1371,
+      "eligible": 428,
+      "adjacent": 426
+    },
+    {
+      "sub": "00105",
+      "code": "L",
+      "ses": "2",
+      "t": "20170413T0112",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00105/ses-2/sub-00105_ses-2_task-sleep_acq-20170413T0112.txt",
+        "size": 2525,
+        "sha": "542ae63ff435a8e0f8f9eb92a46ee3131bfe1ff07f27d6591afa666972a58d84"
+      },
+      "image": {
+        "path": "sub-00105/ses-2/func-complex/sub-00105_ses-2_task-sleep_acq-20170413T0112_bold.nii.gz",
+        "size": 5316920064,
+        "sha": "dccbd9b2135b26bb8aab6543b0791c55564c52b9de9e45cffa0343d533cc167e"
+      },
+      "volumes": 2032,
+      "eligible": 1045,
+      "adjacent": 1040
+    },
+    {
+      "sub": "00105",
+      "code": "L",
+      "ses": "2",
+      "t": "20170413T0303",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00105/ses-2/sub-00105_ses-2_task-sleep_acq-20170413T0303.txt",
+        "size": 1433,
+        "sha": "aaec8fe26c2435804b30a578e7a57395da6c525a296f14244c51bcdde05e2735"
+      },
+      "image": {
+        "path": "sub-00105/ses-2/func-complex/sub-00105_ses-2_task-sleep_acq-20170413T0303_bold.nii.gz",
+        "size": 2993144101,
+        "sha": "44441070110d0acd36c99e8cd80e1368a568945e52ab05b2720236d5854475d0"
+      },
+      "volumes": 1143,
+      "eligible": 702,
+      "adjacent": 694
+    },
+    {
+      "sub": "00105",
+      "code": "L",
+      "ses": "2",
+      "t": "20170413T0406",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00105/ses-2/sub-00105_ses-2_task-sleep_acq-20170413T0406.txt",
+        "size": 1997,
+        "sha": "418f3bdf7dbd1970de3ead3c51241fbfb5ac8b05921d1116dec4c92358689e0f"
+      },
+      "image": {
+        "path": "sub-00105/ses-2/func-complex/sub-00105_ses-2_task-sleep_acq-20170413T0406_bold.nii.gz",
+        "size": 4123822623,
+        "sha": "7a24cc13af4fd191f1ec9439bda8447030fe6dd8e7ba607a1a0025824bc12299"
+      },
+      "volumes": 1576,
+      "eligible": 289,
+      "adjacent": 288
+    },
+    {
+      "sub": "00105",
+      "code": "L",
+      "ses": "2",
+      "t": "20170413T0535",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00105/ses-2/sub-00105_ses-2_task-sleep_acq-20170413T0535.txt",
+        "size": 1805,
+        "sha": "8bbbad01902169fa4d37e8578909ad2356968ea4c7d70e527875fd78c8daf24b"
+      },
+      "image": {
+        "path": "sub-00105/ses-2/func-complex/sub-00105_ses-2_task-sleep_acq-20170413T0535_bold.nii.gz",
+        "size": 3773257125,
+        "sha": "8f4def36d2ea955fe0c9462363d62c47baa68ef919cbd474776d968c37ded97e"
+      },
+      "volumes": 1442,
+      "eligible": 665,
+      "adjacent": 660
+    }
+  ],
+  "selected": {
+    "G1": {
+      "sub": "00053",
+      "code": "G",
+      "ses": "1",
+      "t": "20160907T0455",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00053/ses-1/sub-00053_ses-1_task-sleep_acq-20160907T0455.txt",
+        "size": 389,
+        "sha": "ec2e0de5515fa013c28fef36b3c543e045a25a2a18fe449d95b833057735304c"
+      },
+      "image": {
+        "path": "sub-00053/ses-1/func-complex/sub-00053_ses-1_task-sleep_acq-20160907T0455_bold.nii.gz",
+        "size": 641126983,
+        "sha": "f25bb3e449f214f67f900f0cb11bd6edd44a0f2bae2d7d6d0c3ba5373317af8d"
+      },
+      "volumes": 245,
+      "eligible": 87,
+      "adjacent": 84
+    },
+    "G2": {
+      "sub": "00053",
+      "code": "G",
+      "ses": "2",
+      "t": "20160908T0115",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00053/ses-2/sub-00053_ses-2_task-sleep_acq-20160908T0115.txt",
+        "size": 389,
+        "sha": "b917cfd5b929d5633f7800c37f2d8d4eb963993109c7eea64f2af570963e019e"
+      },
+      "image": {
+        "path": "sub-00053/ses-2/func-complex/sub-00053_ses-2_task-sleep_acq-20160908T0115_bold.nii.gz",
+        "size": 711655856,
+        "sha": "239ac09bcd0e2164aaf376ab6ad208e10e463ac340e80bce2fd83bb91514fb0f"
+      },
+      "volumes": 272,
+      "eligible": 198,
+      "adjacent": 196
+    },
+    "H1": {
+      "sub": "00060",
+      "code": "H",
+      "ses": "1",
+      "t": "20160803T0315",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00060/ses-1/sub-00060_ses-1_task-sleep_acq-20160803T0315.txt",
+        "size": 701,
+        "sha": "d218dd46ea1468c0476d8e5b11e304f52e023cf9196b6a4635d3e56a991b75ba"
+      },
+      "image": {
+        "path": "sub-00060/ses-1/func-complex/sub-00060_ses-1_task-sleep_acq-20160803T0315_bold.nii.gz",
+        "size": 1397019289,
+        "sha": "d27bbb757631fa3eaa2fddfb05443a00c0e4b80b12529a41cf0dcdadec77c0b0"
+      },
+      "volumes": 534,
+      "eligible": 456,
+      "adjacent": 452
+    },
+    "H2": {
+      "sub": "00060",
+      "code": "H",
+      "ses": "2",
+      "t": "20160804T0110",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00060/ses-2/sub-00060_ses-2_task-sleep_acq-20160804T0110.txt",
+        "size": 569,
+        "sha": "82c6bc260eeb99b13a1552fe9c2f03257ecbf26f2863f68dab8bde1b20d8cc43"
+      },
+      "image": {
+        "path": "sub-00060/ses-2/func-complex/sub-00060_ses-2_task-sleep_acq-20160804T0110_bold.nii.gz",
+        "size": 1090751946,
+        "sha": "98e9cb30d821741e44b4e76881082d8c13ee0b054b4bc8ad040e6fc97f1064c9"
+      },
+      "volumes": 417,
+      "eligible": 349,
+      "adjacent": 348
+    },
+    "I1": {
+      "sub": "00063",
+      "code": "I",
+      "ses": "1",
+      "t": "20170222T0030",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00063/ses-1/sub-00063_ses-1_task-sleep_acq-20170222T0030.txt",
+        "size": 521,
+        "sha": "82a01a2178e854faf83d2c4fad81875468215df1ef394df4e78bb12f9bdadcde"
+      },
+      "image": {
+        "path": "sub-00063/ses-1/func-complex/sub-00063_ses-1_task-sleep_acq-20170222T0030_bold.nii.gz",
+        "size": 937051014,
+        "sha": "865855490335a3e3200ebb681c575f7fa38549d843066d7b88ca3fc7d72fed7a"
+      },
+      "volumes": 358,
+      "eligible": 329,
+      "adjacent": 328
+    },
+    "I2": {
+      "sub": "00063",
+      "code": "I",
+      "ses": "2",
+      "t": "20170222T2323",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00063/ses-2/sub-00063_ses-2_task-sleep_acq-20170222T2323.txt",
+        "size": 581,
+        "sha": "f936a191c9edaf12666351ca22ae1bc970dc8244f810d6d338d45f247574ab37"
+      },
+      "image": {
+        "path": "sub-00063/ses-2/func-complex/sub-00063_ses-2_task-sleep_acq-20170222T2323_bold.nii.gz",
+        "size": 1156725831,
+        "sha": "a8efea252db6d9fcf9fa59d57104ae2364e076202f1b9c39afacf8ed4a278038"
+      },
+      "volumes": 442,
+      "eligible": 369,
+      "adjacent": 368
+    },
+    "J1": {
+      "sub": "00065",
+      "code": "J",
+      "ses": "1",
+      "t": "20161027T0214",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00065/ses-1/sub-00065_ses-1_task-sleep_acq-20161027T0214.txt",
+        "size": 437,
+        "sha": "310edf04fb289e723d2ca63c3968a44bd09bcc87bf92f4755904082ed09586f0"
+      },
+      "image": {
+        "path": "sub-00065/ses-1/func-complex/sub-00065_ses-1_task-sleep_acq-20161027T0214_bold.nii.gz",
+        "size": 779407435,
+        "sha": "87a6007c6611e8824a2e52646962340f9377a1914f90400b224cbe0d8881615a"
+      },
+      "volumes": 298,
+      "eligible": 170,
+      "adjacent": 169
+    },
+    "J2": {
+      "sub": "00065",
+      "code": "J",
+      "ses": "2",
+      "t": "20161027T2230",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00065/ses-2/sub-00065_ses-2_task-sleep_acq-20161027T2230.txt",
+        "size": 677,
+        "sha": "0f4ac4b25aa7df7bfdaca6209e6c7744cc0681e8274e3ced263bc3c018c3d3aa"
+      },
+      "image": {
+        "path": "sub-00065/ses-2/func-complex/sub-00065_ses-2_task-sleep_acq-20161027T2230_bold.nii.gz",
+        "size": 1279089887,
+        "sha": "57da1c581c9c531f30bc27ef3530ad85e4beef81329dcda2b76464607fb9e1e6"
+      },
+      "volumes": 489,
+      "eligible": 389,
+      "adjacent": 388
+    },
+    "K1": {
+      "sub": "00078",
+      "code": "K",
+      "ses": "1",
+      "t": "20170307T2358",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00078/ses-1/sub-00078_ses-1_task-sleep_acq-20170307T2358.txt",
+        "size": 329,
+        "sha": "50df7ba86e5a9625830ed5c0c80664c182118cfd3ca61e48c04ea4cc7ee9ab11"
+      },
+      "image": {
+        "path": "sub-00078/ses-1/func-complex/sub-00078_ses-1_task-sleep_acq-20170307T2358_bold.nii.gz",
+        "size": 596261699,
+        "sha": "f56c366f8e9bd2e6c87a3425a845a50514e74b81239d751620ebaeedef226e48"
+      },
+      "volumes": 228,
+      "eligible": 179,
+      "adjacent": 178
+    },
+    "K2": {
+      "sub": "00078",
+      "code": "K",
+      "ses": "2",
+      "t": "20170309T0027",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00078/ses-2/sub-00078_ses-2_task-sleep_acq-20170309T0027.txt",
+        "size": 533,
+        "sha": "d947122bfdb256a3e602a6281ab071ed1583ef9d1e16bf0c4821c0a0a418494e"
+      },
+      "image": {
+        "path": "sub-00078/ses-2/func-complex/sub-00078_ses-2_task-sleep_acq-20170309T0027_bold.nii.gz",
+        "size": 936541550,
+        "sha": "9845188733c82d6df8d0ddc08bbd3c41ced892178b140fdc17a25f2a32b429dc"
+      },
+      "volumes": 358,
+      "eligible": 318,
+      "adjacent": 316
+    },
+    "L1": {
+      "sub": "00105",
+      "code": "L",
+      "ses": "1",
+      "t": "20170411T2255",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00105/ses-1/sub-00105_ses-1_task-sleep_acq-20170411T2255.txt",
+        "size": 605,
+        "sha": "685e5b41894b6b1c85375ae62a577e1363be37d5de6d486a55f89b7476001dee"
+      },
+      "image": {
+        "path": "sub-00105/ses-1/func-complex/sub-00105_ses-1_task-sleep_acq-20170411T2255_bold.nii.gz",
+        "size": 1148837542,
+        "sha": "5db1129a1c5653439e568b9f45dc3571e77128bd71a8f878c4a22a72e7ea1231"
+      },
+      "volumes": 439,
+      "eligible": 137,
+      "adjacent": 134
+    },
+    "L2": {
+      "sub": "00105",
+      "code": "L",
+      "ses": "2",
+      "t": "20170413T0303",
+      "stage": {
+        "path": "derivatives/sleep_scoring_mr/sub-00105/ses-2/sub-00105_ses-2_task-sleep_acq-20170413T0303.txt",
+        "size": 1433,
+        "sha": "aaec8fe26c2435804b30a578e7a57395da6c525a296f14244c51bcdde05e2735"
+      },
+      "image": {
+        "path": "sub-00105/ses-2/func-complex/sub-00105_ses-2_task-sleep_acq-20170413T0303_bold.nii.gz",
+        "size": 2993144101,
+        "sha": "44441070110d0acd36c99e8cd80e1368a568945e52ab05b2720236d5854475d0"
+      },
+      "volumes": 1143,
+      "eligible": 702,
+      "adjacent": 694
+    }
+  }
+}

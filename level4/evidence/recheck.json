@@ -1,0 +1,917 @@
+{
+  "utc": "2026-12-18T10:12:34.420506+00:00",
+  "code": "4b41a947d2d905c96b848f215642f5359236517fe3a011a325cbe21069b96639",
+  "pete": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+  "rows": {
+    "0_sin_delta": {
+      "accounting": [],
+      "after_hash": "bccff25cb84e21a6be8165594403d53360e42956cfed2e9c25c640218404f6d6",
+      "applied_events": [
+        {
+          "kind": "replace",
+          "law": "sse@1",
+          "provenance": "WORLD",
+          "target": "data",
+          "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no new acquisition\",\"empirical summaries\",\"uncontrolled scanner and anatomy\"],\"mode\":\"sin_delta\",\"obs\":{\"key\":\"0from1_sin_delta_source\",\"margin\":0.051009471771616216,\"skill\":[0.16208419940201169,0.12254536007106043,0.05918207971590839,0.08990740823823595,0.2260045723540719,0.1849129962135777]}}"
+        }
+      ],
+      "before_hash": "81a3a9ec8161691d0e1f7e94019999c76d3d7e424b85653b11992a0135bf965c",
+      "domain": "phase_increment",
+      "dt": 1.0,
+      "emitted_observation": {
+        "actor": "alice",
+        "channel": "signal",
+        "delivered_revision": 1,
+        "frame": "conditional transfer/target 0",
+        "provenance": "counterfactual",
+        "readings_json": "{\"key\":\"0from1_sin_delta_source\",\"margin\":0.051009471771616216,\"skill\":[0.16208419940201169,0.12254536007106043,0.05918207971590839,0.08990740823823595,0.2260045723540719,0.1849129962135777]}",
+        "sampled_revision": 1,
+        "uncertainty": "uncalibrated",
+        "virtual_time": 1.0
+      },
+      "exogenous_events": [],
+      "intent": {
+        "actor": "alice",
+        "expected_revision": null,
+        "kind": "measure",
+        "params_json": "{\"mode\":\"sin_delta\"}"
+      },
+      "law_versions": [
+        [
+          "sse",
+          "1"
+        ]
+      ],
+      "previous_receipt_hash": "0ed79ca48837373b851fa88545554815b4ff807d17cbf8ae1b705de9275d9ca5",
+      "receipt_hash": "2f46fb44eaa0c127d59276007ad00108b862f04a1e29a7ea131b8c0478f4ea98",
+      "seed": 233,
+      "sequence": 1,
+      "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+      "uncertainty": [
+        "no new acquisition",
+        "empirical summaries",
+        "uncontrolled scanner and anatomy"
+      ],
+      "validation": {
+        "accepted": true,
+        "reason": "accepted"
+      },
+      "verifier": {
+        "checks": [
+          "identity",
+          "clock",
+          "resource bounds",
+          "accounting"
+        ],
+        "ok": true
+      },
+      "virtual_time": 1.0,
+      "wall_time": "2026-12-18T10:12:34.256383+00:00"
+    },
+    "0_delta_sin": {
+      "accounting": [],
+      "after_hash": "07039796f3f5710d2582521c5891a62cf7fe1362dce7aeba5eac93fd815d4abf",
+      "applied_events": [
+        {
+          "kind": "replace",
+          "law": "sse@1",
+          "provenance": "WORLD",
+          "target": "data",
+          "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no new acquisition\",\"empirical summaries\",\"uncontrolled scanner and anatomy\"],\"mode\":\"delta_sin\",\"obs\":{\"key\":\"0from1_delta_sin_source\",\"margin\":-0.013095192599243521,\"skill\":[0.008923348204718407,0.04174585939412878,0.07533468771238994,0.013062610444416034,-0.4530985252598676,0.17317759590935156]}}"
+        }
+      ],
+      "before_hash": "81a3a9ec8161691d0e1f7e94019999c76d3d7e424b85653b11992a0135bf965c",
+      "domain": "phase_increment",
+      "dt": 1.0,
+      "emitted_observation": {
+        "actor": "alice",
+        "channel": "signal",
+        "delivered_revision": 1,
+        "frame": "conditional transfer/target 0",
+        "provenance": "counterfactual",
+        "readings_json": "{\"key\":\"0from1_delta_sin_source\",\"margin\":-0.013095192599243521,\"skill\":[0.008923348204718407,0.04174585939412878,0.07533468771238994,0.013062610444416034,-0.4530985252598676,0.17317759590935156]}",
+        "sampled_revision": 1,
+        "uncertainty": "uncalibrated",
+        "virtual_time": 1.0
+      },
+      "exogenous_events": [],
+      "intent": {
+        "actor": "alice",
+        "expected_revision": null,
+        "kind": "measure",
+        "params_json": "{\"mode\":\"delta_sin\"}"
+      },
+      "law_versions": [
+        [
+          "sse",
+          "1"
+        ]
+      ],
+      "previous_receipt_hash": "0ed79ca48837373b851fa88545554815b4ff807d17cbf8ae1b705de9275d9ca5",
+      "receipt_hash": "b378b0c52a49adcc8ae5b9e64007305c866c7e8749284fe1bf69d83b372c432d",
+      "seed": 233,
+      "sequence": 1,
+      "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+      "uncertainty": [
+        "no new acquisition",
+        "empirical summaries",
+        "uncontrolled scanner and anatomy"
+      ],
+      "validation": {
+        "accepted": true,
+        "reason": "accepted"
+      },
+      "verifier": {
+        "checks": [
+          "identity",
+          "clock",
+          "resource bounds",
+          "accounting"
+        ],
+        "ok": true
+      },
+      "virtual_time": 1.0,
+      "wall_time": "2026-12-18T10:12:34.268029+00:00"
+    },
+    "0_principal": {
+      "accounting": [],
+      "after_hash": "e7b3020c4e96923fb31f85066f2540d8d9ffb13d7489b3544822350a8fe2dbaa",
+      "applied_events": [
+        {
+          "kind": "replace",
+          "law": "sse@1",
+          "provenance": "WORLD",
+          "target": "data",
+          "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no new acquisition\",\"empirical summaries\",\"uncontrolled scanner and anatomy\"],\"mode\":\"principal\",\"obs\":{\"key\":\"0from1_principal_source\",\"margin\":0.07514174831354774,\"skill\":[0.16220652729400453,0.11868430164554056,0.059422810132571224,0.09021192738533612,0.1881873326681066,0.19085602657487666]}}"
+        }
+      ],
+      "before_hash": "81a3a9ec8161691d0e1f7e94019999c76d3d7e424b85653b11992a0135bf965c",
+      "domain": "phase_increment",
+      "dt": 1.0,
+      "emitted_observation": {
+        "actor": "alice",
+        "channel": "signal",
+        "delivered_revision": 1,
+        "frame": "conditional transfer/target 0",
+        "provenance": "counterfactual",
+        "readings_json": "{\"key\":\"0from1_principal_source\",\"margin\":0.07514174831354774,\"skill\":[0.16220652729400453,0.11868430164554056,0.059422810132571224,0.09021192738533612,0.1881873326681066,0.19085602657487666]}",
+        "sampled_revision": 1,
+        "uncertainty": "uncalibrated",
+        "virtual_time": 1.0
+      },
+      "exogenous_events": [],
+      "intent": {
+        "actor": "alice",
+        "expected_revision": null,
+        "kind": "measure",
+        "params_json": "{\"mode\":\"principal\"}"
+      },
+      "law_versions": [
+        [
+          "sse",
+          "1"
+        ]
+      ],
+      "previous_receipt_hash": "0ed79ca48837373b851fa88545554815b4ff807d17cbf8ae1b705de9275d9ca5",
+      "receipt_hash": "39496923f4d6868b4baa6a65982892c3a472711c879c5ca66d9e1a1710dd7f9e",
+      "seed": 233,
+      "sequence": 1,
+      "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+      "uncertainty": [
+        "no new acquisition",
+        "empirical summaries",
+        "uncontrolled scanner and anatomy"
+      ],
+      "validation": {
+        "accepted": true,
+        "reason": "accepted"
+      },
+      "verifier": {
+        "checks": [
+          "identity",
+          "clock",
+          "resource bounds",
+          "accounting"
+        ],
+        "ok": true
+      },
+      "virtual_time": 1.0,
+      "wall_time": "2026-12-18T10:12:34.279465+00:00"
+    },
+    "0_chord": {
+      "accounting": [],
+      "after_hash": "86d74222a91141195ef0cc0fb5ff450ec9f5c97e9d7d04693fc77640eb22a4a5",
+      "applied_events": [
+        {
+          "kind": "replace",
+          "law": "sse@1",
+          "provenance": "WORLD",
+          "target": "data",
+          "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no new acquisition\",\"empirical summaries\",\"uncontrolled scanner and anatomy\"],\"mode\":\"chord\",\"obs\":{\"key\":\"0from1_chord_source\",\"margin\":0.0675284234578926,\"skill\":[0.1621764959916734,0.12321586577263643,0.05936418602980342,0.09021446832252333,0.2055224250206359,0.1895076153761157]}}"
+        }
+      ],
+      "before_hash": "81a3a9ec8161691d0e1f7e94019999c76d3d7e424b85653b11992a0135bf965c",
+      "domain": "phase_increment",
+      "dt": 1.0,
+      "emitted_observation": {
+        "actor": "alice",
+        "channel": "signal",
+        "delivered_revision": 1,
+        "frame": "conditional transfer/target 0",
+        "provenance": "counterfactual",
+        "readings_json": "{\"key\":\"0from1_chord_source\",\"margin\":0.0675284234578926,\"skill\":[0.1621764959916734,0.12321586577263643,0.05936418602980342,0.09021446832252333,0.2055224250206359,0.1895076153761157]}",
+        "sampled_revision": 1,
+        "uncertainty": "uncalibrated",
+        "virtual_time": 1.0
+      },
+      "exogenous_events": [],
+      "intent": {
+        "actor": "alice",
+        "expected_revision": null,
+        "kind": "measure",
+        "params_json": "{\"mode\":\"chord\"}"
+      },
+      "law_versions": [
+        [
+          "sse",
+          "1"
+        ]
+      ],
+      "previous_receipt_hash": "0ed79ca48837373b851fa88545554815b4ff807d17cbf8ae1b705de9275d9ca5",
+      "receipt_hash": "1e220dbfb5c798c062e0cf5a0f88282fb996d8c12dc742de8209191dcaf330d5",
+      "seed": 233,
+      "sequence": 1,
+      "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+      "uncertainty": [
+        "no new acquisition",
+        "empirical summaries",
+        "uncontrolled scanner and anatomy"
+      ],
+      "validation": {
+        "accepted": true,
+        "reason": "accepted"
+      },
+      "verifier": {
+        "checks": [
+          "identity",
+          "clock",
+          "resource bounds",
+          "accounting"
+        ],
+        "ok": true
+      },
+      "virtual_time": 1.0,
+      "wall_time": "2026-12-18T10:12:34.294572+00:00"
+    },
+    "0_shape_only": {
+      "accounting": [],
+      "after_hash": "1cbdadf1988c80bf5e4b933dadd36353f5d35933642c5706f9057aa3d1f6c255",
+      "applied_events": [
+        {
+          "kind": "replace",
+          "law": "sse@1",
+          "provenance": "WORLD",
+          "target": "data",
+          "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no new acquisition\",\"empirical summaries\",\"uncontrolled scanner and anatomy\"],\"mode\":\"shape_only\",\"obs\":{\"key\":\"0from1_sin_delta_shape_only\",\"margin\":0.06724526831945178,\"skill\":[0.16208419940201169,0.12254536007106043,0.05918207971590839,0.08990740823823595,0.2260045723540719,0.1849129962135777]}}"
+        }
+      ],
+      "before_hash": "81a3a9ec8161691d0e1f7e94019999c76d3d7e424b85653b11992a0135bf965c",
+      "domain": "phase_increment",
+      "dt": 1.0,
+      "emitted_observation": {
+        "actor": "alice",
+        "channel": "signal",
+        "delivered_revision": 1,
+        "frame": "conditional transfer/target 0",
+        "provenance": "counterfactual",
+        "readings_json": "{\"key\":\"0from1_sin_delta_shape_only\",\"margin\":0.06724526831945178,\"skill\":[0.16208419940201169,0.12254536007106043,0.05918207971590839,0.08990740823823595,0.2260045723540719,0.1849129962135777]}",
+        "sampled_revision": 1,
+        "uncertainty": "uncalibrated",
+        "virtual_time": 1.0
+      },
+      "exogenous_events": [],
+      "intent": {
+        "actor": "alice",
+        "expected_revision": null,
+        "kind": "measure",
+        "params_json": "{\"mode\":\"shape_only\"}"
+      },
+      "law_versions": [
+        [
+          "sse",
+          "1"
+        ]
+      ],
+      "previous_receipt_hash": "0ed79ca48837373b851fa88545554815b4ff807d17cbf8ae1b705de9275d9ca5",
+      "receipt_hash": "454bfd6caebedc99f48b333d76628283d572985b48ed4d3b446b5abb69e6dfb8",
+      "seed": 233,
+      "sequence": 1,
+      "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+      "uncertainty": [
+        "no new acquisition",
+        "empirical summaries",
+        "uncontrolled scanner and anatomy"
+      ],
+      "validation": {
+        "accepted": true,
+        "reason": "accepted"
+      },
+      "verifier": {
+        "checks": [
+          "identity",
+          "clock",
+          "resource bounds",
+          "accounting"
+        ],
+        "ok": true
+      },
+      "virtual_time": 1.0,
+      "wall_time": "2026-12-18T10:12:34.306123+00:00"
+    },
+    "0_gain_only": {
+      "accounting": [],
+      "after_hash": "83cd834437e65906294bdc4461ed55ecd81fea14cb3af35bb37fd6662c612eb3",
+      "applied_events": [
+        {
+          "kind": "replace",
+          "law": "sse@1",
+          "provenance": "WORLD",
+          "target": "data",
+          "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no new acquisition\",\"empirical summaries\",\"uncontrolled scanner and anatomy\"],\"mode\":\"gain_only\",\"obs\":{\"key\":\"0from1_sin_delta_gain_only\",\"margin\":0.0018093395067846397,\"skill\":[0.16208419940201169,0.12254536007106043,0.05918207971590839,0.08990740823823595,0.2260045723540719,0.1849129962135777]}}"
+        }
+      ],
+      "before_hash": "81a3a9ec8161691d0e1f7e94019999c76d3d7e424b85653b11992a0135bf965c",
+      "domain": "phase_increment",
+      "dt": 1.0,
+      "emitted_observation": {
+        "actor": "alice",
+        "channel": "signal",
+        "delivered_revision": 1,
+        "frame": "conditional transfer/target 0",
+        "provenance": "counterfactual",
+        "readings_json": "{\"key\":\"0from1_sin_delta_gain_only\",\"margin\":0.0018093395067846397,\"skill\":[0.16208419940201169,0.12254536007106043,0.05918207971590839,0.08990740823823595,0.2260045723540719,0.1849129962135777]}",
+        "sampled_revision": 1,
+        "uncertainty": "uncalibrated",
+        "virtual_time": 1.0
+      },
+      "exogenous_events": [],
+      "intent": {
+        "actor": "alice",
+        "expected_revision": null,
+        "kind": "measure",
+        "params_json": "{\"mode\":\"gain_only\"}"
+      },
+      "law_versions": [
+        [
+          "sse",
+          "1"
+        ]
+      ],
+      "previous_receipt_hash": "0ed79ca48837373b851fa88545554815b4ff807d17cbf8ae1b705de9275d9ca5",
+      "receipt_hash": "db2aa863c2e0543cfa8f95157496cb6aa779f69a615350e2bd28ca235ffbc1af",
+      "seed": 233,
+      "sequence": 1,
+      "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+      "uncertainty": [
+        "no new acquisition",
+        "empirical summaries",
+        "uncontrolled scanner and anatomy"
+      ],
+      "validation": {
+        "accepted": true,
+        "reason": "accepted"
+      },
+      "verifier": {
+        "checks": [
+          "identity",
+          "clock",
+          "resource bounds",
+          "accounting"
+        ],
+        "ok": true
+      },
+      "virtual_time": 1.0,
+      "wall_time": "2026-12-18T10:12:34.319365+00:00"
+    },
+    "0_shift": {
+      "accounting": [],
+      "after_hash": "45c13af3a8a0c0043086281797307f3d79c01480089bd3a1de09f9971c58deb8",
+      "applied_events": [
+        {
+          "kind": "replace",
+          "law": "sse@1",
+          "provenance": "WORLD",
+          "target": "data",
+          "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no new acquisition\",\"empirical summaries\",\"uncontrolled scanner and anatomy\"],\"mode\":\"shift\",\"obs\":{\"key\":\"0from1_sin_delta_shift\",\"margin\":0.01129963399708052,\"skill\":[-0.08848272759423614,-0.13452688736521545,-0.33825302949042246,-0.11713303406830144,-0.15791946708147342,-0.09102227888575354]}}"
+        }
+      ],
+      "before_hash": "81a3a9ec8161691d0e1f7e94019999c76d3d7e424b85653b11992a0135bf965c",
+      "domain": "phase_increment",
+      "dt": 1.0,
+      "emitted_observation": {
+        "actor": "alice",
+        "channel": "signal",
+        "delivered_revision": 1,
+        "frame": "conditional transfer/target 0",
+        "provenance": "counterfactual",
+        "readings_json": "{\"key\":\"0from1_sin_delta_shift\",\"margin\":0.01129963399708052,\"skill\":[-0.08848272759423614,-0.13452688736521545,-0.33825302949042246,-0.11713303406830144,-0.15791946708147342,-0.09102227888575354]}",
+        "sampled_revision": 1,
+        "uncertainty": "uncalibrated",
+        "virtual_time": 1.0
+      },
+      "exogenous_events": [],
+      "intent": {
+        "actor": "alice",
+        "expected_revision": null,
+        "kind": "measure",
+        "params_json": "{\"mode\":\"shift\"}"
+      },
+      "law_versions": [
+        [
+          "sse",
+          "1"
+        ]
+      ],
+      "previous_receipt_hash": "0ed79ca48837373b851fa88545554815b4ff807d17cbf8ae1b705de9275d9ca5",
+      "receipt_hash": "296ceaacde3295c6b86a892735d87c0e0761d644861d314e9c703f532e770424",
+      "seed": 233,
+      "sequence": 1,
+      "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+      "uncertainty": [
+        "no new acquisition",
+        "empirical summaries",
+        "uncontrolled scanner and anatomy"
+      ],
+      "validation": {
+        "accepted": true,
+        "reason": "accepted"
+      },
+      "verifier": {
+        "checks": [
+          "identity",
+          "clock",
+          "resource bounds",
+          "accounting"
+        ],
+        "ok": true
+      },
+      "virtual_time": 1.0,
+      "wall_time": "2026-12-18T10:12:34.329950+00:00"
+    },
+    "1_sin_delta": {
+      "accounting": [],
+      "after_hash": "1f8e68d12dda99dfcfe82187028b0a65278f7684bc5c3d0a4abad67b81b3add6",
+      "applied_events": [
+        {
+          "kind": "replace",
+          "law": "sse@1",
+          "provenance": "WORLD",
+          "target": "data",
+          "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no new acquisition\",\"empirical summaries\",\"uncontrolled scanner and anatomy\"],\"mode\":\"sin_delta\",\"obs\":{\"key\":\"1from0_sin_delta_source\",\"margin\":0.0685960733853032,\"skill\":[0.049859319314636275,0.18345633643528014,0.05104403755998321,0.07923714568065332,0.34089996062564354,0.08936957079774976]}}"
+        }
+      ],
+      "before_hash": "ff21e95e3bb1361d5231f2a9ddf7f6ab2028ced98ffffa69343b8898fb39fe00",
+      "domain": "phase_increment",
+      "dt": 1.0,
+      "emitted_observation": {
+        "actor": "alice",
+        "channel": "signal",
+        "delivered_revision": 1,
+        "frame": "conditional transfer/target 1",
+        "provenance": "counterfactual",
+        "readings_json": "{\"key\":\"1from0_sin_delta_source\",\"margin\":0.0685960733853032,\"skill\":[0.049859319314636275,0.18345633643528014,0.05104403755998321,0.07923714568065332,0.34089996062564354,0.08936957079774976]}",
+        "sampled_revision": 1,
+        "uncertainty": "uncalibrated",
+        "virtual_time": 1.0
+      },
+      "exogenous_events": [],
+      "intent": {
+        "actor": "alice",
+        "expected_revision": null,
+        "kind": "measure",
+        "params_json": "{\"mode\":\"sin_delta\"}"
+      },
+      "law_versions": [
+        [
+          "sse",
+          "1"
+        ]
+      ],
+      "previous_receipt_hash": "e17500963743d2b5917a79826638c30cf08b19a033f775c5b2eb83a114f866d1",
+      "receipt_hash": "0797ad9fd71d1c6215262059a28e51dca566ae4534ca656978df841680241ebf",
+      "seed": 233,
+      "sequence": 1,
+      "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+      "uncertainty": [
+        "no new acquisition",
+        "empirical summaries",
+        "uncontrolled scanner and anatomy"
+      ],
+      "validation": {
+        "accepted": true,
+        "reason": "accepted"
+      },
+      "verifier": {
+        "checks": [
+          "identity",
+          "clock",
+          "resource bounds",
+          "accounting"
+        ],
+        "ok": true
+      },
+      "virtual_time": 1.0,
+      "wall_time": "2026-12-18T10:12:34.343617+00:00"
+    },
+    "1_delta_sin": {
+      "accounting": [],
+      "after_hash": "19bc0079a2fe79c7f786e40c0a0c6fad5785b37c29626e0fdb2d93ef2f402b52",
+      "applied_events": [
+        {
+          "kind": "replace",
+          "law": "sse@1",
+          "provenance": "WORLD",
+          "target": "data",
+          "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no new acquisition\",\"empirical summaries\",\"uncontrolled scanner and anatomy\"],\"mode\":\"delta_sin\",\"obs\":{\"key\":\"1from0_delta_sin_source\",\"margin\":-0.040292913757787374,\"skill\":[0.05095679086761207,0.00415555467834372,0.00486915644197039,-0.00018460389400054567,-0.6140885529690854,0.09062031675488613]}}"
+        }
+      ],
+      "before_hash": "ff21e95e3bb1361d5231f2a9ddf7f6ab2028ced98ffffa69343b8898fb39fe00",
+      "domain": "phase_increment",
+      "dt": 1.0,
+      "emitted_observation": {
+        "actor": "alice",
+        "channel": "signal",
+        "delivered_revision": 1,
+        "frame": "conditional transfer/target 1",
+        "provenance": "counterfactual",
+        "readings_json": "{\"key\":\"1from0_delta_sin_source\",\"margin\":-0.040292913757787374,\"skill\":[0.05095679086761207,0.00415555467834372,0.00486915644197039,-0.00018460389400054567,-0.6140885529690854,0.09062031675488613]}",
+        "sampled_revision": 1,
+        "uncertainty": "uncalibrated",
+        "virtual_time": 1.0
+      },
+      "exogenous_events": [],
+      "intent": {
+        "actor": "alice",
+        "expected_revision": null,
+        "kind": "measure",
+        "params_json": "{\"mode\":\"delta_sin\"}"
+      },
+      "law_versions": [
+        [
+          "sse",
+          "1"
+        ]
+      ],
+      "previous_receipt_hash": "e17500963743d2b5917a79826638c30cf08b19a033f775c5b2eb83a114f866d1",
+      "receipt_hash": "b5004b1e1dfe1fa70b4ec4eb3a5d45425a588d22b5498b101642595a73232020",
+      "seed": 233,
+      "sequence": 1,
+      "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+      "uncertainty": [
+        "no new acquisition",
+        "empirical summaries",
+        "uncontrolled scanner and anatomy"
+      ],
+      "validation": {
+        "accepted": true,
+        "reason": "accepted"
+      },
+      "verifier": {
+        "checks": [
+          "identity",
+          "clock",
+          "resource bounds",
+          "accounting"
+        ],
+        "ok": true
+      },
+      "virtual_time": 1.0,
+      "wall_time": "2026-12-18T10:12:34.355427+00:00"
+    },
+    "1_principal": {
+      "accounting": [],
+      "after_hash": "3baf4e7b4d8e5bc875983056abb107fa98e102e8f72e7a3c0c980bd3b5bea29a",
+      "applied_events": [
+        {
+          "kind": "replace",
+          "law": "sse@1",
+          "provenance": "WORLD",
+          "target": "data",
+          "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no new acquisition\",\"empirical summaries\",\"uncontrolled scanner and anatomy\"],\"mode\":\"principal\",\"obs\":{\"key\":\"1from0_principal_source\",\"margin\":0.06985653889379408,\"skill\":[0.049619413466889806,0.168610394776728,0.050670014857870926,0.07974966590103583,0.3641743851939223,0.08315523480419817]}}"
+        }
+      ],
+      "before_hash": "ff21e95e3bb1361d5231f2a9ddf7f6ab2028ced98ffffa69343b8898fb39fe00",
+      "domain": "phase_increment",
+      "dt": 1.0,
+      "emitted_observation": {
+        "actor": "alice",
+        "channel": "signal",
+        "delivered_revision": 1,
+        "frame": "conditional transfer/target 1",
+        "provenance": "counterfactual",
+        "readings_json": "{\"key\":\"1from0_principal_source\",\"margin\":0.06985653889379408,\"skill\":[0.049619413466889806,0.168610394776728,0.050670014857870926,0.07974966590103583,0.3641743851939223,0.08315523480419817]}",
+        "sampled_revision": 1,
+        "uncertainty": "uncalibrated",
+        "virtual_time": 1.0
+      },
+      "exogenous_events": [],
+      "intent": {
+        "actor": "alice",
+        "expected_revision": null,
+        "kind": "measure",
+        "params_json": "{\"mode\":\"principal\"}"
+      },
+      "law_versions": [
+        [
+          "sse",
+          "1"
+        ]
+      ],
+      "previous_receipt_hash": "e17500963743d2b5917a79826638c30cf08b19a033f775c5b2eb83a114f866d1",
+      "receipt_hash": "cd2ac43eaa727e04d5b15fc0947e1c06865970cf78f95a1b031217a89904f38c",
+      "seed": 233,
+      "sequence": 1,
+      "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+      "uncertainty": [
+        "no new acquisition",
+        "empirical summaries",
+        "uncontrolled scanner and anatomy"
+      ],
+      "validation": {
+        "accepted": true,
+        "reason": "accepted"
+      },
+      "verifier": {
+        "checks": [
+          "identity",
+          "clock",
+          "resource bounds",
+          "accounting"
+        ],
+        "ok": true
+      },
+      "virtual_time": 1.0,
+      "wall_time": "2026-12-18T10:12:34.367041+00:00"
+    },
+    "1_chord": {
+      "accounting": [],
+      "after_hash": "9c200e560da39e0dc0627e21fb62100313fff459e8aab06fdb87444f2cfb8406",
+      "applied_events": [
+        {
+          "kind": "replace",
+          "law": "sse@1",
+          "provenance": "WORLD",
+          "target": "data",
+          "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no new acquisition\",\"empirical summaries\",\"uncontrolled scanner and anatomy\"],\"mode\":\"chord\",\"obs\":{\"key\":\"1from0_chord_source\",\"margin\":0.07039092267190832,\"skill\":[0.049679852185877005,0.1787437322091706,0.050765143003665414,0.0797922356482147,0.36735487311742343,0.0851388797650654]}}"
+        }
+      ],
+      "before_hash": "ff21e95e3bb1361d5231f2a9ddf7f6ab2028ced98ffffa69343b8898fb39fe00",
+      "domain": "phase_increment",
+      "dt": 1.0,
+      "emitted_observation": {
+        "actor": "alice",
+        "channel": "signal",
+        "delivered_revision": 1,
+        "frame": "conditional transfer/target 1",
+        "provenance": "counterfactual",
+        "readings_json": "{\"key\":\"1from0_chord_source\",\"margin\":0.07039092267190832,\"skill\":[0.049679852185877005,0.1787437322091706,0.050765143003665414,0.0797922356482147,0.36735487311742343,0.0851388797650654]}",
+        "sampled_revision": 1,
+        "uncertainty": "uncalibrated",
+        "virtual_time": 1.0
+      },
+      "exogenous_events": [],
+      "intent": {
+        "actor": "alice",
+        "expected_revision": null,
+        "kind": "measure",
+        "params_json": "{\"mode\":\"chord\"}"
+      },
+      "law_versions": [
+        [
+          "sse",
+          "1"
+        ]
+      ],
+      "previous_receipt_hash": "e17500963743d2b5917a79826638c30cf08b19a033f775c5b2eb83a114f866d1",
+      "receipt_hash": "03378d63aecbf1c5259d0df87c386bf613c1d74b33e7d118d50eaec49c6ea105",
+      "seed": 233,
+      "sequence": 1,
+      "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+      "uncertainty": [
+        "no new acquisition",
+        "empirical summaries",
+        "uncontrolled scanner and anatomy"
+      ],
+      "validation": {
+        "accepted": true,
+        "reason": "accepted"
+      },
+      "verifier": {
+        "checks": [
+          "identity",
+          "clock",
+          "resource bounds",
+          "accounting"
+        ],
+        "ok": true
+      },
+      "virtual_time": 1.0,
+      "wall_time": "2026-12-18T10:12:34.377467+00:00"
+    },
+    "1_shape_only": {
+      "accounting": [],
+      "after_hash": "ba7ae11957d91fce1f5fdf810f0558ae0a3a6e03e134be7ccf47d52400a5784a",
+      "applied_events": [
+        {
+          "kind": "replace",
+          "law": "sse@1",
+          "provenance": "WORLD",
+          "target": "data",
+          "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no new acquisition\",\"empirical summaries\",\"uncontrolled scanner and anatomy\"],\"mode\":\"shape_only\",\"obs\":{\"key\":\"1from0_sin_delta_shape_only\",\"margin\":0.0744455106612605,\"skill\":[0.049859319314636275,0.18345633643528014,0.05104403755998321,0.07923714568065332,0.34089996062564354,0.08936957079774976]}}"
+        }
+      ],
+      "before_hash": "ff21e95e3bb1361d5231f2a9ddf7f6ab2028ced98ffffa69343b8898fb39fe00",
+      "domain": "phase_increment",
+      "dt": 1.0,
+      "emitted_observation": {
+        "actor": "alice",
+        "channel": "signal",
+        "delivered_revision": 1,
+        "frame": "conditional transfer/target 1",
+        "provenance": "counterfactual",
+        "readings_json": "{\"key\":\"1from0_sin_delta_shape_only\",\"margin\":0.0744455106612605,\"skill\":[0.049859319314636275,0.18345633643528014,0.05104403755998321,0.07923714568065332,0.34089996062564354,0.08936957079774976]}",
+        "sampled_revision": 1,
+        "uncertainty": "uncalibrated",
+        "virtual_time": 1.0
+      },
+      "exogenous_events": [],
+      "intent": {
+        "actor": "alice",
+        "expected_revision": null,
+        "kind": "measure",
+        "params_json": "{\"mode\":\"shape_only\"}"
+      },
+      "law_versions": [
+        [
+          "sse",
+          "1"
+        ]
+      ],
+      "previous_receipt_hash": "e17500963743d2b5917a79826638c30cf08b19a033f775c5b2eb83a114f866d1",
+      "receipt_hash": "1a14de5959f106a36039f1e6a6399dbe4c375ff1b7965b9293c88d76eeec32fc",
+      "seed": 233,
+      "sequence": 1,
+      "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+      "uncertainty": [
+        "no new acquisition",
+        "empirical summaries",
+        "uncontrolled scanner and anatomy"
+      ],
+      "validation": {
+        "accepted": true,
+        "reason": "accepted"
+      },
+      "verifier": {
+        "checks": [
+          "identity",
+          "clock",
+          "resource bounds",
+          "accounting"
+        ],
+        "ok": true
+      },
+      "virtual_time": 1.0,
+      "wall_time": "2026-12-18T10:12:34.389362+00:00"
+    },
+    "1_gain_only": {
+      "accounting": [],
+      "after_hash": "eff9e7e024917e99d89ace97bfc8afa222d6a1a17ed1778102f178129cf50e41",
+      "applied_events": [
+        {
+          "kind": "replace",
+          "law": "sse@1",
+          "provenance": "WORLD",
+          "target": "data",
+          "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no new acquisition\",\"empirical summaries\",\"uncontrolled scanner and anatomy\"],\"mode\":\"gain_only\",\"obs\":{\"key\":\"1from0_sin_delta_gain_only\",\"margin\":0.007951151521813474,\"skill\":[0.049859319314636275,0.18345633643528014,0.05104403755998321,0.07923714568065332,0.34089996062564354,0.08936957079774976]}}"
+        }
+      ],
+      "before_hash": "ff21e95e3bb1361d5231f2a9ddf7f6ab2028ced98ffffa69343b8898fb39fe00",
+      "domain": "phase_increment",
+      "dt": 1.0,
+      "emitted_observation": {
+        "actor": "alice",
+        "channel": "signal",
+        "delivered_revision": 1,
+        "frame": "conditional transfer/target 1",
+        "provenance": "counterfactual",
+        "readings_json": "{\"key\":\"1from0_sin_delta_gain_only\",\"margin\":0.007951151521813474,\"skill\":[0.049859319314636275,0.18345633643528014,0.05104403755998321,0.07923714568065332,0.34089996062564354,0.08936957079774976]}",
+        "sampled_revision": 1,
+        "uncertainty": "uncalibrated",
+        "virtual_time": 1.0
+      },
+      "exogenous_events": [],
+      "intent": {
+        "actor": "alice",
+        "expected_revision": null,
+        "kind": "measure",
+        "params_json": "{\"mode\":\"gain_only\"}"
+      },
+      "law_versions": [
+        [
+          "sse",
+          "1"
+        ]
+      ],
+      "previous_receipt_hash": "e17500963743d2b5917a79826638c30cf08b19a033f775c5b2eb83a114f866d1",
+      "receipt_hash": "a10093325bec7103a84087f8ed4764be69784bd990fb161085cc866766404ed4",
+      "seed": 233,
+      "sequence": 1,
+      "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+      "uncertainty": [
+        "no new acquisition",
+        "empirical summaries",
+        "uncontrolled scanner and anatomy"
+      ],
+      "validation": {
+        "accepted": true,
+        "reason": "accepted"
+      },
+      "verifier": {
+        "checks": [
+          "identity",
+          "clock",
+          "resource bounds",
+          "accounting"
+        ],
+        "ok": true
+      },
+      "virtual_time": 1.0,
+      "wall_time": "2026-12-18T10:12:34.400506+00:00"
+    },
+    "1_shift": {
+      "accounting": [],
+      "after_hash": "b6708b656696569602e4bf5e09f7635179f409fa679d24025d17d46d3588bc8e",
+      "applied_events": [
+        {
+          "kind": "replace",
+          "law": "sse@1",
+          "provenance": "WORLD",
+          "target": "data",
+          "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"no new acquisition\",\"empirical summaries\",\"uncontrolled scanner and anatomy\"],\"mode\":\"shift\",\"obs\":{\"key\":\"1from0_sin_delta_shift\",\"margin\":-0.00936034515283827,\"skill\":[-0.14475321331037105,-0.11723320976277196,-0.13219914273187494,-0.09709453362190934,-0.3824660486643465,-0.17248349282924158]}}"
+        }
+      ],
+      "before_hash": "ff21e95e3bb1361d5231f2a9ddf7f6ab2028ced98ffffa69343b8898fb39fe00",
+      "domain": "phase_increment",
+      "dt": 1.0,
+      "emitted_observation": {
+        "actor": "alice",
+        "channel": "signal",
+        "delivered_revision": 1,
+        "frame": "conditional transfer/target 1",
+        "provenance": "counterfactual",
+        "readings_json": "{\"key\":\"1from0_sin_delta_shift\",\"margin\":-0.00936034515283827,\"skill\":[-0.14475321331037105,-0.11723320976277196,-0.13219914273187494,-0.09709453362190934,-0.3824660486643465,-0.17248349282924158]}",
+        "sampled_revision": 1,
+        "uncertainty": "uncalibrated",
+        "virtual_time": 1.0
+      },
+      "exogenous_events": [],
+      "intent": {
+        "actor": "alice",
+        "expected_revision": null,
+        "kind": "measure",
+        "params_json": "{\"mode\":\"shift\"}"
+      },
+      "law_versions": [
+        [
+          "sse",
+          "1"
+        ]
+      ],
+      "previous_receipt_hash": "e17500963743d2b5917a79826638c30cf08b19a033f775c5b2eb83a114f866d1",
+      "receipt_hash": "ae40d76234f64036139a5e834597882e37e247b0a981048871c83e5e3fd28410",
+      "seed": 233,
+      "sequence": 1,
+      "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+      "uncertainty": [
+        "no new acquisition",
+        "empirical summaries",
+        "uncontrolled scanner and anatomy"
+      ],
+      "validation": {
+        "accepted": true,
+        "reason": "accepted"
+      },
+      "verifier": {
+        "checks": [
+          "identity",
+          "clock",
+          "resource bounds",
+          "accounting"
+        ],
+        "ok": true
+      },
+      "virtual_time": 1.0,
+      "wall_time": "2026-12-18T10:12:34.413158+00:00"
+    }
+  }
+}

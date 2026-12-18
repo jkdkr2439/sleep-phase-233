@@ -1,0 +1,386 @@
+{
+  "neural": {
+    "accounting": [],
+    "after_hash": "5274271ce221c26ce73bdd02ba533fa2f7081c84bc67eef4079b185ca61a049b",
+    "applied_events": [
+      {
+        "kind": "replace",
+        "law": "complex_projection@1",
+        "provenance": "WORLD",
+        "target": "data",
+        "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"toy spatial projection\",\"no physiological calibration\"],\"branch\":\"neural\",\"complex_hash\":\"6e7ee6e80a74133dbd53e886a8d717aa8412cd0149225e0ebef942b80cb43330\",\"obs\":{\"magnitude_r\":-0.033936499101818535,\"max_lag_samples\":0,\"slope\":0.6600514949082057,\"swap_slope\":-0.09650539873681804}}"
+      }
+    ],
+    "before_hash": "0eafd96a17420d5a079b3c0bd2a89e76d154471b6bb23d05f5e922c8428845ac",
+    "domain": "sleep233",
+    "dt": 1.0,
+    "emitted_observation": {
+      "actor": "alice",
+      "channel": "signal",
+      "delivered_revision": 1,
+      "frame": "simulated/scanner",
+      "provenance": "counterfactual",
+      "readings_json": "{\"magnitude_r\":-0.033936499101818535,\"max_lag_samples\":0,\"slope\":0.6600514949082057,\"swap_slope\":-0.09650539873681804}",
+      "sampled_revision": 1,
+      "uncertainty": "uncalibrated",
+      "virtual_time": 1.0
+    },
+    "exogenous_events": [],
+    "intent": {
+      "actor": "alice",
+      "expected_revision": null,
+      "kind": "measure",
+      "params_json": "{\"case\":\"neural\"}"
+    },
+    "law_versions": [
+      [
+        "complex_projection",
+        "1"
+      ]
+    ],
+    "previous_receipt_hash": "1a6d78f668237edb058977b8fa9352c3a9b39bcd0109e10f238851180f2386de",
+    "receipt_hash": "8b06ec14f04c4e7502c8926544734b8aa8e36d190099c5525769033f40594b8e",
+    "seed": 233,
+    "sequence": 1,
+    "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+    "uncertainty": [
+      "toy spatial projection",
+      "no physiological calibration"
+    ],
+    "validation": {
+      "accepted": true,
+      "reason": "accepted"
+    },
+    "verifier": {
+      "checks": [
+        "identity",
+        "clock",
+        "resource bounds",
+        "accounting"
+      ],
+      "ok": true
+    },
+    "virtual_time": 1.0,
+    "wall_time": "2026-12-18T07:44:24.471795+00:00"
+  },
+  "artifact": {
+    "accounting": [],
+    "after_hash": "9f070cb5fb46a54946a0c2b51d6250c89d8ca530db6df975e29f3d4a9d0573f0",
+    "applied_events": [
+      {
+        "kind": "replace",
+        "law": "complex_projection@1",
+        "provenance": "WORLD",
+        "target": "data",
+        "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"toy spatial projection\",\"no physiological calibration\"],\"branch\":\"artifact\",\"complex_hash\":\"6e7ee6e80a74133dbd53e886a8d717aa8412cd0149225e0ebef942b80cb43330\",\"obs\":{\"magnitude_r\":-0.033936499101818535,\"max_lag_samples\":0,\"slope\":0.6600514949082057,\"swap_slope\":-0.09650539873681804}}"
+      }
+    ],
+    "before_hash": "0eafd96a17420d5a079b3c0bd2a89e76d154471b6bb23d05f5e922c8428845ac",
+    "domain": "sleep233",
+    "dt": 1.0,
+    "emitted_observation": {
+      "actor": "alice",
+      "channel": "signal",
+      "delivered_revision": 1,
+      "frame": "simulated/scanner",
+      "provenance": "counterfactual",
+      "readings_json": "{\"magnitude_r\":-0.033936499101818535,\"max_lag_samples\":0,\"slope\":0.6600514949082057,\"swap_slope\":-0.09650539873681804}",
+      "sampled_revision": 1,
+      "uncertainty": "uncalibrated",
+      "virtual_time": 1.0
+    },
+    "exogenous_events": [],
+    "intent": {
+      "actor": "alice",
+      "expected_revision": null,
+      "kind": "measure",
+      "params_json": "{\"case\":\"artifact\"}"
+    },
+    "law_versions": [
+      [
+        "complex_projection",
+        "1"
+      ]
+    ],
+    "previous_receipt_hash": "1a6d78f668237edb058977b8fa9352c3a9b39bcd0109e10f238851180f2386de",
+    "receipt_hash": "cee7317ef5837da984623565d6567b6bf0818207238647eae5a0574b1f491e93",
+    "seed": 233,
+    "sequence": 1,
+    "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+    "uncertainty": [
+      "toy spatial projection",
+      "no physiological calibration"
+    ],
+    "validation": {
+      "accepted": true,
+      "reason": "accepted"
+    },
+    "verifier": {
+      "checks": [
+        "identity",
+        "clock",
+        "resource bounds",
+        "accounting"
+      ],
+      "ok": true
+    },
+    "virtual_time": 1.0,
+    "wall_time": "2026-12-18T07:44:24.493126+00:00"
+  },
+  "mixed": {
+    "accounting": [],
+    "after_hash": "badee474486d743944c6d2d9d60206f637f537c118a4d90586c755a7b91f7afd",
+    "applied_events": [
+      {
+        "kind": "replace",
+        "law": "complex_projection@1",
+        "provenance": "WORLD",
+        "target": "data",
+        "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"toy spatial projection\",\"no physiological calibration\"],\"branch\":\"mixed\",\"complex_hash\":\"94b00b4a4c1c85881a97570f8827819efd1fcfc755f4faf8f9b38f993ef3c114\",\"obs\":{\"magnitude_r\":-0.033936499101818535,\"max_lag_samples\":0,\"slope\":0.6600514949082057,\"swap_slope\":-0.09650539873681804}}"
+      }
+    ],
+    "before_hash": "0eafd96a17420d5a079b3c0bd2a89e76d154471b6bb23d05f5e922c8428845ac",
+    "domain": "sleep233",
+    "dt": 1.0,
+    "emitted_observation": {
+      "actor": "alice",
+      "channel": "signal",
+      "delivered_revision": 1,
+      "frame": "simulated/scanner",
+      "provenance": "counterfactual",
+      "readings_json": "{\"magnitude_r\":-0.033936499101818535,\"max_lag_samples\":0,\"slope\":0.6600514949082057,\"swap_slope\":-0.09650539873681804}",
+      "sampled_revision": 1,
+      "uncertainty": "uncalibrated",
+      "virtual_time": 1.0
+    },
+    "exogenous_events": [],
+    "intent": {
+      "actor": "alice",
+      "expected_revision": null,
+      "kind": "measure",
+      "params_json": "{\"case\":\"mixed\"}"
+    },
+    "law_versions": [
+      [
+        "complex_projection",
+        "1"
+      ]
+    ],
+    "previous_receipt_hash": "1a6d78f668237edb058977b8fa9352c3a9b39bcd0109e10f238851180f2386de",
+    "receipt_hash": "b325fa9e5360262bd1adba55ce8024cd1c276f63fbeb3e3a97758694d23c656d",
+    "seed": 233,
+    "sequence": 1,
+    "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+    "uncertainty": [
+      "toy spatial projection",
+      "no physiological calibration"
+    ],
+    "validation": {
+      "accepted": true,
+      "reason": "accepted"
+    },
+    "verifier": {
+      "checks": [
+        "identity",
+        "clock",
+        "resource bounds",
+        "accounting"
+      ],
+      "ok": true
+    },
+    "virtual_time": 1.0,
+    "wall_time": "2026-12-18T07:44:24.524166+00:00"
+  },
+  "partial": {
+    "accounting": [],
+    "after_hash": "6e71b49407f313681fb8fe9c147a5067f3a4b156c270c9b4a31991e83d187b46",
+    "applied_events": [
+      {
+        "kind": "replace",
+        "law": "complex_projection@1",
+        "provenance": "WORLD",
+        "target": "data",
+        "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"toy spatial projection\",\"no physiological calibration\"],\"branch\":\"partial\",\"complex_hash\":\"bf228d3b26e744e758aeb334b53f2057932f46e051201fd10f2580d8d168dc1a\",\"obs\":{\"magnitude_r\":-0.03393649910181836,\"max_lag_samples\":0,\"slope\":0.3768300033163493,\"swap_slope\":-0.15631738250812435}}"
+      }
+    ],
+    "before_hash": "0eafd96a17420d5a079b3c0bd2a89e76d154471b6bb23d05f5e922c8428845ac",
+    "domain": "sleep233",
+    "dt": 1.0,
+    "emitted_observation": {
+      "actor": "alice",
+      "channel": "signal",
+      "delivered_revision": 1,
+      "frame": "simulated/scanner",
+      "provenance": "counterfactual",
+      "readings_json": "{\"magnitude_r\":-0.03393649910181836,\"max_lag_samples\":0,\"slope\":0.3768300033163493,\"swap_slope\":-0.15631738250812435}",
+      "sampled_revision": 1,
+      "uncertainty": "uncalibrated",
+      "virtual_time": 1.0
+    },
+    "exogenous_events": [],
+    "intent": {
+      "actor": "alice",
+      "expected_revision": null,
+      "kind": "measure",
+      "params_json": "{\"case\":\"partial\"}"
+    },
+    "law_versions": [
+      [
+        "complex_projection",
+        "1"
+      ]
+    ],
+    "previous_receipt_hash": "1a6d78f668237edb058977b8fa9352c3a9b39bcd0109e10f238851180f2386de",
+    "receipt_hash": "cd5b6d17a116f32ecbea514ccf3df61f7fe222d8877d9a1faa10a9029feef678",
+    "seed": 233,
+    "sequence": 1,
+    "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+    "uncertainty": [
+      "toy spatial projection",
+      "no physiological calibration"
+    ],
+    "validation": {
+      "accepted": true,
+      "reason": "accepted"
+    },
+    "verifier": {
+      "checks": [
+        "identity",
+        "clock",
+        "resource bounds",
+        "accounting"
+      ],
+      "ok": true
+    },
+    "virtual_time": 1.0,
+    "wall_time": "2026-12-18T07:44:24.548142+00:00"
+  },
+  "independent": {
+    "accounting": [],
+    "after_hash": "de56b2aab1321a75da510d91cea247d5ec717b35df46a16ee9478cad0e833617",
+    "applied_events": [
+      {
+        "kind": "replace",
+        "law": "complex_projection@1",
+        "provenance": "WORLD",
+        "target": "data",
+        "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"toy spatial projection\",\"no physiological calibration\"],\"branch\":\"independent\",\"complex_hash\":\"d5adac5f3076e48f1e709a418e8e9f9dc41420a8c760eb502a823af97abf7668\",\"obs\":{\"magnitude_r\":-0.03393649910181894,\"max_lag_samples\":4,\"slope\":-0.028975369581614854,\"swap_slope\":-0.18323197063164684}}"
+      }
+    ],
+    "before_hash": "0eafd96a17420d5a079b3c0bd2a89e76d154471b6bb23d05f5e922c8428845ac",
+    "domain": "sleep233",
+    "dt": 1.0,
+    "emitted_observation": {
+      "actor": "alice",
+      "channel": "signal",
+      "delivered_revision": 1,
+      "frame": "simulated/scanner",
+      "provenance": "counterfactual",
+      "readings_json": "{\"magnitude_r\":-0.03393649910181894,\"max_lag_samples\":4,\"slope\":-0.028975369581614854,\"swap_slope\":-0.18323197063164684}",
+      "sampled_revision": 1,
+      "uncertainty": "uncalibrated",
+      "virtual_time": 1.0
+    },
+    "exogenous_events": [],
+    "intent": {
+      "actor": "alice",
+      "expected_revision": null,
+      "kind": "measure",
+      "params_json": "{\"case\":\"independent\"}"
+    },
+    "law_versions": [
+      [
+        "complex_projection",
+        "1"
+      ]
+    ],
+    "previous_receipt_hash": "1a6d78f668237edb058977b8fa9352c3a9b39bcd0109e10f238851180f2386de",
+    "receipt_hash": "df9cd56491a309617ee768fa1f5cef71a1bd1990705d805e81a907899a465832",
+    "seed": 233,
+    "sequence": 1,
+    "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+    "uncertainty": [
+      "toy spatial projection",
+      "no physiological calibration"
+    ],
+    "validation": {
+      "accepted": true,
+      "reason": "accepted"
+    },
+    "verifier": {
+      "checks": [
+        "identity",
+        "clock",
+        "resource bounds",
+        "accounting"
+      ],
+      "ok": true
+    },
+    "virtual_time": 1.0,
+    "wall_time": "2026-12-18T07:44:24.580134+00:00"
+  },
+  "off": {
+    "accounting": [],
+    "after_hash": "17e78641bda4ba0ad432168aa93e6cb7ad9cfdb7fc6bad147e0e74e50e161707",
+    "applied_events": [
+      {
+        "kind": "replace",
+        "law": "complex_projection@1",
+        "provenance": "WORLD",
+        "target": "data",
+        "value_json": "{\"H\":[\"domain law 1.0.0\"],\"V\":[\"state\",\"body position\"],\"X\":[\"toy spatial projection\",\"no physiological calibration\"],\"branch\":\"off\",\"complex_hash\":\"774451aaac7592ebd5b9959a819735ff6dfda4d82b1f9c055f42b909b62064c0\",\"obs\":{\"magnitude_r\":-0.03393649910181824,\"max_lag_samples\":-5,\"slope\":-0.009948505091794521,\"swap_slope\":-0.1204285830982099}}"
+      }
+    ],
+    "before_hash": "0eafd96a17420d5a079b3c0bd2a89e76d154471b6bb23d05f5e922c8428845ac",
+    "domain": "sleep233",
+    "dt": 1.0,
+    "emitted_observation": {
+      "actor": "alice",
+      "channel": "signal",
+      "delivered_revision": 1,
+      "frame": "simulated/scanner",
+      "provenance": "counterfactual",
+      "readings_json": "{\"magnitude_r\":-0.03393649910181824,\"max_lag_samples\":-5,\"slope\":-0.009948505091794521,\"swap_slope\":-0.1204285830982099}",
+      "sampled_revision": 1,
+      "uncertainty": "uncalibrated",
+      "virtual_time": 1.0
+    },
+    "exogenous_events": [],
+    "intent": {
+      "actor": "alice",
+      "expected_revision": null,
+      "kind": "measure",
+      "params_json": "{\"case\":\"off\"}"
+    },
+    "law_versions": [
+      [
+        "complex_projection",
+        "1"
+      ]
+    ],
+    "previous_receipt_hash": "1a6d78f668237edb058977b8fa9352c3a9b39bcd0109e10f238851180f2386de",
+    "receipt_hash": "15c688199b4796bb6a4dc01ed1dba7f4475e371befe6f5d1d8d6eb6a80c5fac3",
+    "seed": 233,
+    "sequence": 1,
+    "source_hash": "f1d9a0414935b7016828925cb2c89eae6f3fdcf67edb4538d0f05de5daf49006",
+    "uncertainty": [
+      "toy spatial projection",
+      "no physiological calibration"
+    ],
+    "validation": {
+      "accepted": true,
+      "reason": "accepted"
+    },
+    "verifier": {
+      "checks": [
+        "identity",
+        "clock",
+        "resource bounds",
+        "accounting"
+      ],
+      "ok": true
+    },
+    "virtual_time": 1.0,
+    "wall_time": "2026-12-18T07:44:24.610414+00:00"
+  }
+}

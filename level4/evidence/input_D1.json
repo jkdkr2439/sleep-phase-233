@@ -1,0 +1,40 @@
+{
+  "aff": [
+    [
+      -0.0,
+      -2.5,
+      -0.0,
+      90.0
+    ],
+    [
+      -2.5,
+      -0.0,
+      -0.0,
+      75.37049102783203
+    ],
+    [
+      0.0,
+      0.0,
+      2.4000000953674316,
+      -52.146202087402344
+    ]
+  ],
+  "ref_sha": "0e8157b1d5cbe3b8265515b01ee38fa7e114054595773ffecc0fca82a3df9c42",
+  "frames": 846,
+  "mask_cells": 66050,
+  "obs_sha": "02ed807532fab22588ef252e029b98920913254bd52f31d1fd66bec9bc38339a",
+  "cells": 22886,
+  "eligible": 685,
+  "run": "D1",
+  "start": "2026-12-18T09:59:27.868248+00:00",
+  "end": "2026-12-18T10:01:59.023574+00:00",
+  "bytes": 2212427634,
+  "sha256": "a0d05d4d0d6563e5d1dc336317408166fddf79d2c2469d144177d719fab4da7c",
+  "whole": true,
+  "original": {
+    "path": "sub-00029/ses-1/func-complex/sub-00029_ses-1_task-sleep_acq-20160518T0255_bold.nii.gz",
+    "size": 2212427634,
+    "sha": "a0d05d4d0d6563e5d1dc336317408166fddf79d2c2469d144177d719fab4da7c"
+  },
+  "code": "aa558db69b611e0f221419bab06e22a6b92bea1e5ffcaac3c91de269b3159b2d"
+}

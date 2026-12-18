@@ -1,0 +1,22 @@
+# C0 · Can the measurements distinguish the source?
+Local prospective pilot decision record, 18 December 2026. No external registration. Source summary and metadata including stage counts for subject 03 seen before lock. No signal association examined. Author of experimental choices is the assistant.
+
+Parent goal G is to test the evidence for a neuronal contribution to human sleep MRI phase. G0 (public claim and source) enables G1 (usable inputs) and G2 (non-uniqueness). G1 enables G3 (paired proxy) and G2 + G3 enable G4 (limited inference). A successful G3 is a pilot, never closure of G. Reopen G on a calibrated spatial forward model, independently timed motion/flow or new measurements. Each step preserves provenance and the null case.
+
+|Goal|Current input → target output and acceptance|Reopen / return path|
+|---|---|---|
+|G0|[Claim 233](https://conjectures.claude.com/genome-gazing/233) → distinguish association, effect scale and causal attribution|new method or source version|
+|G1|[ds005127](https://doi.org/10.18112/openneuro.ds005127.v2.0.3) → match corrected EEG R128 triggers to complex volumes, score and motion, reject unexplained mismatches|bad timing or missing channels → review raw metadata|
+|G2|Two proposed paths → check identical observations under different direct effects, then perturb conditions and estimate failure modes|unrealistic exact match → test partial overlap, control for power|
+|G3|Matched acquisition → frontal slow EEG vs signed MRI phase projection, magnitude and motion sensitivity on N2/N3|negative or unstable control → audit timing and report ambiguity|
+|G4|G2 and G3 → scope conclusions in report, preserve outcomes and successor requirements|never promote simulation to empirical evidence|
+
+## Fixed choices before association
+- CC0 public data only. A = first FAQ-recommended run for 03. B = first recommended run for 06 with at least 20 full N2/N3 epochs, usable markers and practical size (under 2.5 GB complex). If none, apply rule in dataset order. No choosing by observed correlations. B tests transfer within one scanner. Two people cannot support population inference.
+- Frontal F3/F4/Fz average, 0.5–2 Hz, no optimizing EEG sign or lag. Compare to signed left-right phase contrast in anterior, high-magnitude voxels in central slices, chosen geometrically. A simple tangential anterior-posterior current would give antisymmetric through-plane field. This is a proxy, with no calibrated current, anatomy or sign. Use phase against a temporal reference, compare same-voxel magnitude. Also test removal of estimated head motion and smooth image-wide phase gradients. Preserve both raw and adjusted estimates.
+- Primary score per acquisition is signed standardized association at nominal slice times, pooled within slice after centering and scaling. Two-sided circular shifts of EEG by whole volumes within contiguous N2/N3 intervals preserve slice dependence. Report descriptive ranks, no confirmatory p-values. Check possible timing error by changing slice order and testing lags. No selecting the maximum as evidence. Check synthetic injection and null. Timing and nuisance choices are conditional approximations.
+- For simulation test whether a correlated artifact with zero direct field can give a positive phase slope, zero-lag maximum, small magnitude association and weak swapped-EEG association. Contrast matched, partially overlapping and independent sources. Simulated values and units must be labeled. No claim about the magnitude of actual artifacts without empirical calibration.
+- The original method includes EEG-to-field prediction, signed spatial controls, lateralization and other experiments. No claim to replicate these with this reduced statistic.
+
+## Process and context
+Proposed I_TO_O paths in the scanner frame: slow wave → scalp voltage, slow wave → neuronal field → phase, slow wave → movement/flow → phase, scanner disturbance → EEG and phase, other source open. In reverse the phase alone cannot pick one input. Fixed elements are acquisition identity, units, stage rules and controls. Variable elements include movement, source topology, reference and time. Gap after reviewing Pete and Grounded Domain Lab is a complex MRI observation operator and a synchronized reader. Keep those adapters here. Use Pete for controlled branch execution and receipts. Save decisions before comparing outcomes, raw data separately from code.

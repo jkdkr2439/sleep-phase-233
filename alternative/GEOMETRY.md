@@ -1,0 +1,5 @@
+# C41 · Close the distance and linearization gaps
+
+After C40. The fixed 60 mm separation is approximate (49–81 mm centroids across runs). Reuse all six masks and the C38 angle coefficient, interpolate the filtered peripheral trace at sub-sample times with a cubic spline, integrate both gradient lobes and average the resulting unit phasors at every actual left/right location. Test transport to the real anterior contrast and report the best in-sample scalar gain as an optimistic diagnostic only. Compare 8 and 16 quadrature points. No changes to the chosen axes, constants, phase convention or EEG estimator. Recompute first and all schedule ratios with this phase and the existing C40 slow-band EEG. No new model fitted.
+
+Repeat the exact joint-phase example with finite angles, full voltage and integrated gradient at ±30 mm. Enumerate every fixed-point-free permutation of the four windows. Report this separately from scanner data. A deterministic matched example establishes possibility only.

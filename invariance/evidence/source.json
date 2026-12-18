@@ -1,0 +1,119 @@
+{
+  "checked_utc": "2026-12-18T08:27:55.937195+00:00",
+  "page_url": "https://conjectures.claude.com/genome-gazing/233",
+  "manifest_url": "https://conjectures.claude.com/data/c/233/v2/page.json",
+  "manifest_sha256": "d72772e959dc53f9f17ae0858596dd18e4cc29f4902d8f5514b246baf6e4dec8",
+  "index_url": "https://conjectures.claude.com/data/index.json",
+  "index_sha256": "70cc15ae2d36791b09e17a02d3c5513d4643038a4e321ed6c2f38825b16d24ef",
+  "index_revision": 1797526935,
+  "indexed_versions": [
+    2,
+    2
+  ],
+  "released": "2026-12-17T16:21:23Z",
+  "status": "conjecture",
+  "attachments": [
+    {
+      "file": "233-pub-0.png",
+      "url": "https://conjectures.claude.com/data/c/233/v2/files/35fd1a04cac4a752424c8eb95d08e00690cddc212b33abd6ac328dc25f6a3e34-50330/share.png",
+      "sha256": "35fd1a04cac4a752424c8eb95d08e00690cddc212b33abd6ac328dc25f6a3e34",
+      "size": 50330,
+      "text_hits": null
+    },
+    {
+      "file": "233-pub-1.svg",
+      "url": "https://conjectures.claude.com/data/c/233/v2/files/4e025463cac6085c5b86c633609c72cf271b9f49778c4e147183544c0120b6a4-21674/figures/ev-replication-chart.svg",
+      "sha256": "4e025463cac6085c5b86c633609c72cf271b9f49778c4e147183544c0120b6a4",
+      "size": 21674,
+      "text_hits": []
+    },
+    {
+      "file": "233-pub-2.svg",
+      "url": "https://conjectures.claude.com/data/c/233/v2/files/71cf5050f93f7f23717e83cbd177ddc651e78cbfea01bbbf28cad2c1729f93ab-44177/figure.svg",
+      "sha256": "71cf5050f93f7f23717e83cbd177ddc651e78cbfea01bbbf28cad2c1729f93ab",
+      "size": 44177,
+      "text_hits": []
+    },
+    {
+      "file": "233-pub-3.svg",
+      "url": "https://conjectures.claude.com/data/c/233/v2/files/a25f2c53b360b138a076bce5d0370b741551776d6784019106d9b8e110f001af-15461/figures/ev-networks-chart.svg",
+      "sha256": "a25f2c53b360b138a076bce5d0370b741551776d6784019106d9b8e110f001af",
+      "size": 15461,
+      "text_hits": []
+    },
+    {
+      "file": "233-pub-4.svg",
+      "url": "https://conjectures.claude.com/data/c/233/v2/files/a6566a33b9923afd5f1d0c9495fdfa4a2d2830e78412b2f9ab31f156ff4324f4-14042/figures/ev-phase-chart.svg",
+      "sha256": "a6566a33b9923afd5f1d0c9495fdfa4a2d2830e78412b2f9ab31f156ff4324f4",
+      "size": 14042,
+      "text_hits": []
+    },
+    {
+      "file": "233-pub-5.svg",
+      "url": "https://conjectures.claude.com/data/c/233/v2/files/f804e77b6c7d99bbdcfe49b9ce800358e7c0b63ec76294593b2169f71b0c42c7-23605/figures/ev-specificity-chart.svg",
+      "sha256": "f804e77b6c7d99bbdcfe49b9ce800358e7c0b63ec76294593b2169f71b0c42c7",
+      "size": 23605,
+      "text_hits": []
+    }
+  ],
+  "blocks": [
+    "sig",
+    "sum",
+    "fig",
+    "ev-phase",
+    "ev-replication",
+    "ev-specificity",
+    "ev-x3",
+    "questions",
+    "refs",
+    "dat1",
+    "dat2",
+    "dat3",
+    "dat4",
+    "dat5"
+  ],
+  "search_terms": [
+    "unwrap",
+    "conjugate",
+    "circular",
+    "atan2",
+    "phase difference",
+    "branch cut",
+    "complex ratio",
+    "github.com"
+  ],
+  "markdown_hits": {
+    "sig": [],
+    "sum": [],
+    "fig": [],
+    "ev-phase": [],
+    "ev-replication": [],
+    "ev-specificity": [],
+    "ev-x3": [],
+    "questions": [],
+    "refs": [],
+    "dat1": [],
+    "dat2": [],
+    "dat3": [],
+    "dat4": [],
+    "dat5": []
+  },
+  "urls_in_markdown": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9918955/",
+    "https://doi.org/10.1109/access.2021.3120711",
+    "https://doi.org/10.1002/mrm.22561",
+    "https://doi.org/10.1016/j.mri.2004.10.012",
+    "https://doi.org/10.1016/j.neuroimage.2007.04.034",
+    "https://doi.org/10.1126/science.aax5440",
+    "https://doi.org/10.1016/j.neuroimage.2005.12.041",
+    "https://doi.org/10.1073/pnas.0807010105",
+    "https://doi.org/10.1038/35084005",
+    "https://doi.org/10.1523/jneurosci.1318-04.2004",
+    "https://doi.org/10.1073/pnas.0807933106",
+    "https://doi.org/10.1016/j.neuroimage.2016.01.059",
+    "https://openneuro.org/datasets/ds005127",
+    "https://openneuro.org/datasets/ds005127",
+    "https://openneuro.org/datasets/ds008792"
+  ],
+  "limits": "Search aids only. SVG text nodes, not image OCR. Digests match this manifest, not a signature. No callable extractor identified in these materials."
+}

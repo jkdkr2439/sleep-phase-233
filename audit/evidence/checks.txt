@@ -1,0 +1,12 @@
+test_branch (__main__.Verification.test_branch) ... ok
+test_component_sum (__main__.Verification.test_component_sum) ... ok
+test_held (__main__.Verification.test_held) ... ok
+test_pairing (__main__.Verification.test_pairing) ... ok
+test_receipts (__main__.Verification.test_receipts) ... ok
+test_replay (__main__.Verification.test_replay) ... ok
+test_timing (__main__.Verification.test_timing) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.522s
+
+OK

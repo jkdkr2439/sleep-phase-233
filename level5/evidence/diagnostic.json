@@ -1,0 +1,20 @@
+{
+  "utc": "2026-12-18T10:44:28.703120+00:00",
+  "code": "ed67ca26929842f91d0e22bdbe0c2a1ca76bba521a915074b1280d1fd9def72a",
+  "locked_verdict": "85269e9688bd0244c05b632cecf5d650ed5520919ac9b955687cfe1cb2859d03",
+  "summary": {
+    "1to2": {
+      "mean_change": 0.057199800859696864,
+      "without_L": 0.008699027902968105,
+      "contribution_L": 0.04995061094055678,
+      "shares": 0.8732654692815918
+    },
+    "2to1": {
+      "mean_change": 0.0020858365713866535,
+      "without_L": -0.0007198675604463189,
+      "contribution_L": 0.002685726205091919,
+      "shares": 1.287601455422973
+    }
+  },
+  "scope": "uses target labels post hoc, only for single through-origin gain conditional on the fixed predictor, not a held-out score"
+}

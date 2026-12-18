@@ -1,0 +1,152 @@
+{
+  "start": "2026-12-18T11:17:10.838274+00:00",
+  "end": "2026-12-18T11:17:17.712418+00:00",
+  "code": "f61cbdbad6a7f2ba9683140e25aee6570973857b62c67586f453b6122f1b9cbe",
+  "base": "521bf6ba365b5fcc648270c217d6e800848c234d69d47768ff5aa8a3fc80a095",
+  "rows": [
+    {
+      "person": "A",
+      "returns": "one",
+      "blocked": 0,
+      "min_spare": 58,
+      "old_error": 0.7650356628186398,
+      "free_used": 75,
+      "unseen_norm_ratio": 7.168245232886627,
+      "unseen_peak_ratio": 30.44370017584569,
+      "transverse_over_observed": 2.8369573049583536,
+      "div_over_peak": 6.31498518783249e-15
+    },
+    {
+      "person": "A",
+      "returns": "all",
+      "blocked": 0,
+      "min_spare": 58,
+      "old_error": 0.7650356628186398,
+      "free_used": 10453,
+      "unseen_norm_ratio": 0.7574305056412506,
+      "unseen_peak_ratio": 0.475752811211637,
+      "transverse_over_observed": 1.4196866667566683,
+      "div_over_peak": 5.147370739040545e-15
+    },
+    {
+      "person": "B",
+      "returns": "one",
+      "blocked": 0,
+      "min_spare": 72,
+      "old_error": 0.7443525679790394,
+      "free_used": 73,
+      "unseen_norm_ratio": 7.18465987567822,
+      "unseen_peak_ratio": 33.219713549439476,
+      "transverse_over_observed": 3.124586320317002,
+      "div_over_peak": 9.644152612018295e-15
+    },
+    {
+      "person": "B",
+      "returns": "all",
+      "blocked": 0,
+      "min_spare": 72,
+      "old_error": 0.7443525679790394,
+      "free_used": 11891,
+      "unseen_norm_ratio": 0.6966820034656055,
+      "unseen_peak_ratio": 0.40511845791999357,
+      "transverse_over_observed": 1.4457386551219897,
+      "div_over_peak": 3.70266573497131e-15
+    },
+    {
+      "person": "C",
+      "returns": "one",
+      "blocked": 0,
+      "min_spare": 63,
+      "old_error": 0.7410674778046733,
+      "free_used": 78,
+      "unseen_norm_ratio": 6.867428640966023,
+      "unseen_peak_ratio": 29.370008416751766,
+      "transverse_over_observed": 2.77561203537932,
+      "div_over_peak": 7.917497440621353e-15
+    },
+    {
+      "person": "C",
+      "returns": "all",
+      "blocked": 0,
+      "min_spare": 63,
+      "old_error": 0.7410674778046733,
+      "free_used": 11145,
+      "unseen_norm_ratio": 0.7062498348528974,
+      "unseen_peak_ratio": 0.3917579215246482,
+      "transverse_over_observed": 1.4361069287576647,
+      "div_over_peak": 5.234924294621355e-15
+    },
+    {
+      "person": "D",
+      "returns": "one",
+      "blocked": 0,
+      "min_spare": 42,
+      "old_error": 0.7791040162379701,
+      "free_used": 76,
+      "unseen_norm_ratio": 6.877905552376399,
+      "unseen_peak_ratio": 26.98343463455312,
+      "transverse_over_observed": 3.0389107087535123,
+      "div_over_peak": 7.658975865354433e-15
+    },
+    {
+      "person": "D",
+      "returns": "all",
+      "blocked": 0,
+      "min_spare": 42,
+      "old_error": 0.7791040162379701,
+      "free_used": 8864,
+      "unseen_norm_ratio": 0.8089721581973596,
+      "unseen_peak_ratio": 0.5537273831514254,
+      "transverse_over_observed": 1.5930863165787852,
+      "div_over_peak": 5.748477451047619e-15
+    },
+    {
+      "person": "E",
+      "returns": "one",
+      "blocked": 0,
+      "min_spare": 60,
+      "old_error": 0.6956602643963843,
+      "free_used": 79,
+      "unseen_norm_ratio": 6.498417877035353,
+      "unseen_peak_ratio": 30.35891847676674,
+      "transverse_over_observed": 2.694006605633511,
+      "div_over_peak": 6.935776454161025e-15
+    },
+    {
+      "person": "E",
+      "returns": "all",
+      "blocked": 0,
+      "min_spare": 60,
+      "old_error": 0.6956602643963843,
+      "free_used": 12669,
+      "unseen_norm_ratio": 0.6683910375294254,
+      "unseen_peak_ratio": 0.48161364524699096,
+      "transverse_over_observed": 1.5969243601291365,
+      "div_over_peak": 7.678895359963992e-15
+    },
+    {
+      "person": "F",
+      "returns": "one",
+      "blocked": 0,
+      "min_spare": 66,
+      "old_error": 0.7636391666142854,
+      "free_used": 76,
+      "unseen_norm_ratio": 7.170258560617438,
+      "unseen_peak_ratio": 32.24116948057476,
+      "transverse_over_observed": 2.470168093416256,
+      "div_over_peak": 8.847075232806247e-15
+    },
+    {
+      "person": "F",
+      "returns": "all",
+      "blocked": 0,
+      "min_spare": 66,
+      "old_error": 0.7636391666142854,
+      "free_used": 10574,
+      "unseen_norm_ratio": 0.7544860858676024,
+      "unseen_peak_ratio": 0.4540904564962512,
+      "transverse_over_observed": 1.3879554289197436,
+      "div_over_peak": 4.561773166915722e-15
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "start_utc": "2026-12-18T08:11:47.437015+00:00",
+  "python": "3.12.10",
+  "scipy": "1.17.1",
+  "numpy": "2.4.6",
+  "baseline": "aba5d24c22c22ed7528cb47a0c01030de5b3a69b",
+  "scripts": {
+    "acquire.py": "c3340bc4c6a027d619c043ad230d02c4511105aa",
+    "extract.py": "21b1eecdac386752361c24365661d9facd668dcf",
+    "pilot.py": "0af080e9b1206d3a758ee334e109c77eb9f57674",
+    "transfer.py": "b81948ef21fcbcf7846c71e27e1cb0747aeb43f4",
+    "stress.py": "3bcfca7f08bfb670d6c7863afff5aa1d709e1b36",
+    "circular.py": "18f60b41e9b072cc6ce42d09cb9d8e3643720b9a",
+    "worlds.py": "f99a63bf440ab84fd84d68e5615855d72cac4173"
+  },
+  "steps": [
+    {
+      "script": "extract.py",
+      "start_utc": "2026-12-18T08:11:55.532572+00:00",
+      "end_utc": "2026-12-18T08:12:32.627209+00:00",
+      "exit_code": 0,
+      "stdout": [
+        "{'run': 'A', 'stamp': '20160713T2255', 'volumes': 446, 'triggers': 447, 'ignored_tail_triggers': 1, 'eeg_samples': 425860, 'TR_s': 3, 'TE_s': 0.036, 'trigger_spacing_samples': 750, 'affine': [[-0.08474667370319366, -2.4964771270751953, -0.09800238162279129, 83.0374984741211], [-2.494652032852173, 0.09024917334318161, -0.13080094754695892, 69.45840454101562], [-0.13974452018737793, -0.0972491055727005, 2.3944284915924072, -60.538204193115234]], 'slices': [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37], 'min_voxels_each_side': 190, 'near_wrap_fraction': 0.0014465728293037593, 'n2': 199, 'n3': 200, 'slice_timing': 'estimated from code 5 and uniform 60 ms spacing, duration field zero'}",
+        "{'run': 'B', 'stamp': '20160901T2310', 'volumes': 414, 'triggers': 415, 'ignored_tail_triggers': 1, 'eeg_samples': 344340, 'TR_s': 3, 'TE_s': 0.036, 'trigger_spacing_samples': 750, 'affine': [[-0.038500163704156876, -2.4997000694274902, -0.0023826591204851866, 84.97640228271484], [-2.489260673522949, 0.038249239325523376, 0.21918338537216187, 66.34410095214844], [0.22825099527835846, -0.005999880842864513, 2.3899693489074707, -73.53960418701172]], 'slices': [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37], 'min_voxels_each_side': 174, 'near_wrap_fraction': 0.0047357007184832085, 'n2': 189, 'n3': 79, 'slice_timing': 'estimated from code 5 and uniform 60 ms spacing, duration field zero'}",
+        "{'run': 'C', 'stamp': '20170119T0025', 'volumes': 504, 'triggers': 505, 'ignored_tail_triggers': 1, 'eeg_samples': 413030, 'TR_s': 3, 'TE_s': 0.036, 'trigger_spacing_samples': 750, 'affine': [[0.16349998116493225, -2.4921436309814453, -0.10735399276018143, 94.11399841308594], [-2.492499828338623, -0.15849322080612183, -0.10650303214788437, 100.9380111694336], [-0.10349999368190765, -0.11874492466449738, 2.395231008529663, -52.73390197753906]], 'slices': [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37], 'min_voxels_each_side': 335, 'near_wrap_fraction': 0.0005172214330229209, 'n2': 235, 'n3': 10, 'slice_timing': 'estimated from code 5 and uniform 60 ms spacing, duration field zero'}",
+        "{'run': 'D', 'stamp': '20160518T2336', 'volumes': 436, 'triggers': 437, 'ignored_tail_triggers': 1, 'eeg_samples': 433840, 'TR_s': 3, 'TE_s': 0.036, 'trigger_spacing_samples': 750, 'affine': [[-0.0, -2.5, -0.0, 90.0], [-2.5, -0.0, -0.0, 99.54480743408203], [0.0, 0.0, 2.4000000953674316, -59.584503173828125]], 'slices': [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37], 'min_voxels_each_side': 262, 'near_wrap_fraction': 0.06303562850211968, 'n2': 210, 'n3': 69, 'slice_timing': 'estimated from code 5 and uniform 60 ms spacing, duration field zero'}"
+      ],
+      "stderr": []
+    },
+    {
+      "script": "pilot.py",
+      "start_utc": "2026-12-18T08:12:32.628728+00:00",
+      "end_utc": "2026-12-18T08:12:35.255235+00:00",
+      "exit_code": 0,
+      "stdout": [
+        "A 399 [399]",
+        "phase 0.01234 0.1579 0.0178",
+        "magnitude -0.02384 0.0276 0.02053",
+        "motion_removed 0.00511 0.7118 0.0318",
+        "plane_removed 0.00546 0.599 0.02335",
+        "both_removed 0.00481 0.7744 0.02925",
+        "mag_both_removed -0.01704 0.1353 0.02139",
+        "injections [('-0.1', -0.0872, 0.003), ('0.0', 0.0123, 0.158), ('0.01', 0.0223, 0.018), ('0.03', 0.0423, 0.003), ('0.1', 0.1115, 0.003)]",
+        "B 268 [29, 239]",
+        "phase 0.01133 0.2594 0.01865",
+        "magnitude 0.01105 0.3034 0.01971",
+        "motion_removed 0.0173 0.352 0.0353",
+        "plane_removed 0.03305 0.001 0.02085",
+        "both_removed 0.0301 0.0448 0.02941",
+        "mag_both_removed 0.00861 0.5682 0.02847",
+        "injections [('-0.1', -0.0881, 0.002), ('0.0', 0.0113, 0.259), ('0.01', 0.0213, 0.027), ('0.03', 0.0412, 0.001), ('0.1', 0.1104, 0.0)]",
+        "C 245 [69, 9, 79, 49, 39]",
+        "phase -0.0212 0.1078 0.02629",
+        "magnitude -0.00484 0.684 0.0217",
+        "motion_removed -0.02704 0.1912 0.04046",
+        "plane_removed -0.01702 0.136 0.02304",
+        "both_removed -0.0182 0.367 0.03859",
+        "mag_both_removed 0.02235 0.2216 0.03592",
+        "injections [('-0.1', -0.1201, 0.0), ('0.0', -0.0212, 0.108), ('0.01', -0.0112, 0.381), ('0.03', 0.0087, 0.501), ('0.1', 0.0783, 0.0)]",
+        "D 279 [279]",
+        "phase -0.04972 0.0036 0.01521",
+        "magnitude -0.0147 0.1219 0.01791",
+        "motion_removed -0.09555 0.0036 0.03176",
+        "plane_removed -0.02163 0.0287 0.01924",
+        "both_removed -0.03031 0.0323 0.0263",
+        "mag_both_removed 0.00202 0.853 0.02803",
+        "injections [('-0.1', -0.1477, 0.004), ('0.0', -0.0497, 0.004), ('0.01', -0.0398, 0.004), ('0.03', -0.0199, 0.018), ('0.1', 0.0497, 0.004)]"
+      ],
+      "stderr": []
+    },
+    {
+      "script": "transfer.py",
+      "start_utc": "2026-12-18T08:12:35.256762+00:00",
+      "end_utc": "2026-12-18T08:12:37.263888+00:00",
+      "exit_code": 0,
+      "stdout": [
+        "A {'delta': 0.006387051229520632, 'upper_tail': 0.2506265664160401, 'draws': 399, 'exact': True, 'passes': False} both {'delta': 0.02395042050419607, 'upper_tail': 0.06766917293233082, 'draws': 399, 'exact': True, 'passes': False}",
+        "B {'delta': 0.012785495340020185, 'upper_tail': 0.1422, 'draws': 9999, 'exact': False, 'passes': False} both {'delta': -0.0006629669609754825, 'upper_tail': 0.5275, 'draws': 9999, 'exact': False, 'passes': False}",
+        "C {'delta': 0.01695941441628521, 'upper_tail': 0.1207, 'draws': 9999, 'exact': False, 'passes': False} both {'delta': 0.000808539895728898, 'upper_tail': 0.4684, 'draws': 9999, 'exact': False, 'passes': False}",
+        "D {'delta': 0.00963535837189776, 'upper_tail': 0.0967741935483871, 'draws': 279, 'exact': True, 'passes': False} both {'delta': 0.022527891129103143, 'upper_tail': 0.035842293906810034, 'draws': 279, 'exact': True, 'passes': True}"
+      ],
+      "stderr": []
+    },
+    {
+      "script": "stress.py",
+      "start_utc": "2026-12-18T08:12:37.265412+00:00",
+      "end_utc": "2026-12-18T08:12:40.311339+00:00",
+      "exit_code": 0,
+      "stdout": [
+        "A 40.79 [(-1.0, -0.011, 0.0055), (0.0, 0.0123, 0.0055), (0.1, 0.0147, 0.0055), (1.0, 0.0356, 0.0055), (5.0, 0.1276, 0.0055)]",
+        "B 49.52 [(-1.0, -0.011, 0.0331), (0.0, 0.0113, 0.0331), (0.1, 0.0136, 0.0331), (1.0, 0.0337, 0.0331), (5.0, 0.122, 0.0331)]",
+        "C 61.91 [(-1.0, -0.0435, -0.017), (0.0, -0.0212, -0.017), (0.1, -0.019, -0.017), (1.0, 0.0012, -0.017), (5.0, 0.0899, -0.017)]",
+        "D 117.6 [(-1.0, -0.061, -0.0216), (0.0, -0.0497, -0.0216), (0.1, -0.0486, -0.0216), (1.0, -0.0384, -0.0216), (5.0, 0.0068, -0.0216)]"
+      ],
+      "stderr": []
+    },
+    {
+      "script": "circular.py",
+      "start_utc": "2026-12-18T08:12:40.312859+00:00",
+      "end_utc": "2026-12-18T08:13:12.311903+00:00",
+      "exit_code": 0,
+      "stdout": [
+        "D {'circular': -0.02977, 'unwrapped': -0.0309, 'min_resultant': 0.50198, 'near_wrap': 0.08447, 'increments': -0.04836, 'plane_removed_increments': -0.07015}",
+        "A {'circular': 0.00148, 'unwrapped': -1e-05, 'min_resultant': 0.61871, 'near_wrap': 0.00132, 'increments': -0.02735, 'plane_removed_increments': -0.02854}",
+        "B {'circular': 0.02195, 'unwrapped': 0.02888, 'min_resultant': 0.6934, 'near_wrap': 0.00668, 'increments': 0.01235, 'plane_removed_increments': 0.04023}",
+        "C {'circular': -0.02223, 'unwrapped': -0.02038, 'min_resultant': 0.80581, 'near_wrap': 1e-05, 'increments': -0.03689, 'plane_removed_increments': -0.03333}"
+      ],
+      "stderr": []
+    },
+    {
+      "script": "worlds.py",
+      "start_utc": "2026-12-18T08:13:12.311903+00:00",
+      "end_utc": "2026-12-18T08:13:19.220903+00:00",
+      "exit_code": 0,
+      "stdout": [
+        "neural 0.669 283 / 300",
+        "artifact 0.669 283 / 300",
+        "mixed 0.669 283 / 300",
+        "partial 0.4007 267 / 300",
+        "independent -0.0013 1 / 300",
+        "off -0.001 1 / 300",
+        "max paired difference 0.0 domain lab UNKNOWN {'sensor': 'artifact_channel', 'separated_pairs': 3, 'cost': 1, 'resolution': 0.05, 'span': 0.67}"
+      ],
+      "stderr": []
+    }
+  ],
+  "same_results": {
+    "branch_receipts.json": true,
+    "circular.json": true,
+    "counterexample.json": true,
+    "pilot_A.json": true,
+    "pilot_B.json": true,
+    "pilot_C.json": true,
+    "pilot_D.json": true,
+    "qc_A.json": true,
+    "qc_B.json": true,
+    "qc_C.json": true,
+    "qc_D.json": true,
+    "ramp.json": true,
+    "transfer.json": true
+  },
+  "same_arrays": {
+    "A": {
+      "roi": true,
+      "x": true,
+      "r": true,
+      "lab": true,
+      "motion": true,
+      "circle": true
+    },
+    "B": {
+      "roi": true,
+      "x": true,
+      "r": true,
+      "lab": true,
+      "motion": true,
+      "circle": true
+    },
+    "C": {
+      "roi": true,
+      "x": true,
+      "r": true,
+      "lab": true,
+      "motion": true,
+      "circle": true
+    },
+    "D": {
+      "roi": true,
+      "x": true,
+      "r": true,
+      "lab": true,
+      "motion": true,
+      "circle": true
+    }
+  },
+  "receipt_fields_compared": [
+    "accounting",
+    "after_hash",
+    "applied_events",
+    "before_hash",
+    "domain",
+    "dt",
+    "emitted_observation",
+    "exogenous_events",
+    "intent",
+    "law_versions",
+    "previous_receipt_hash",
+    "seed",
+    "sequence",
+    "source_hash",
+    "uncertainty",
+    "validation",
+    "verifier",
+    "virtual_time"
+  ],
+  "end_utc": "2026-12-18T08:13:20.039403+00:00",
+  "all_equal": true
+}

@@ -1,0 +1,204 @@
+{
+  "checked_utc": "2026-12-18T08:07:31.493255+00:00",
+  "git_commit": "d2514e77f6aec06b912ec366536d9bc08a62dc92",
+  "entries": [
+    {
+      "file": "E.dat",
+      "group": "held_E",
+      "source_path": "derivatives/eeg_gac_cbc/sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0000_eeg.dat",
+      "method": "annex_sha256",
+      "remote_bytes": 134994600,
+      "remote_sha256": "94e449d3a1a91be37bcb1da820881341d585edc4c27837940ac4b1f761284a15",
+      "local_bytes": 134994600,
+      "local_sha256": "94e449d3a1a91be37bcb1da820881341d585edc4c27837940ac4b1f761284a15",
+      "full_match": true
+    },
+    {
+      "file": "E.vhdr",
+      "group": "held_E",
+      "source_path": "derivatives/eeg_gac_cbc/sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0000_eeg.vhdr",
+      "method": "annex_sha256",
+      "remote_bytes": 3929,
+      "remote_sha256": "bdc14b984dd8a8141d01870934cfde226c9a89adb5214f3d99f079d0930822a5",
+      "local_bytes": 3929,
+      "local_sha256": "bdc14b984dd8a8141d01870934cfde226c9a89adb5214f3d99f079d0930822a5",
+      "full_match": true
+    },
+    {
+      "file": "E.vmrk",
+      "group": "held_E",
+      "source_path": "derivatives/eeg_gac_cbc/sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0000_eeg.vmrk",
+      "method": "annex_sha256",
+      "remote_bytes": 284706,
+      "remote_sha256": "befa0f56692a091622c0238fd18be833c399703f549c88004022894369df7224",
+      "local_bytes": 284706,
+      "local_sha256": "befa0f56692a091622c0238fd18be833c399703f549c88004022894369df7224",
+      "full_match": true
+    },
+    {
+      "file": "E.1D",
+      "group": "held_E",
+      "source_path": "derivatives/afni_proc_motionpars/sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0000.1D",
+      "method": "annex_sha256",
+      "remote_bytes": 29052,
+      "remote_sha256": "c2115961af041e2a42d835f714bcf1e117864c4160c3b5956984497e86175297",
+      "local_bytes": 29052,
+      "local_sha256": "c2115961af041e2a42d835f714bcf1e117864c4160c3b5956984497e86175297",
+      "full_match": true
+    },
+    {
+      "file": "20160630T0000.txt",
+      "group": "held_E",
+      "source_path": "derivatives/sleep_scoring_mr/sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0000.txt",
+      "method": "annex_sha256",
+      "remote_bytes": 857,
+      "remote_sha256": "411f87422d2e51d51287cbf65630bcc1cb186697b57665e2e99106919d0c0fca",
+      "local_bytes": 857,
+      "local_sha256": "411f87422d2e51d51287cbf65630bcc1cb186697b57665e2e99106919d0c0fca",
+      "full_match": true
+    },
+    {
+      "file": "E.json",
+      "group": "held_E",
+      "source_path": "sub-00047/ses-2/func-complex/sub-00047_ses-2_task-sleep_acq-20160630T0000_bold.json",
+      "method": "git_blob_bytes",
+      "remote_bytes": 1704,
+      "remote_sha256": "8fcc0668622d9d94fc4222c4c8ca58238c5b0367a6132c5b4a1c00b9d5040c6b",
+      "local_bytes": 1704,
+      "local_sha256": "8fcc0668622d9d94fc4222c4c8ca58238c5b0367a6132c5b4a1c00b9d5040c6b",
+      "full_match": true
+    },
+    {
+      "file": "E.nii.gz",
+      "group": "held_E",
+      "source_path": "sub-00047/ses-2/func-complex/sub-00047_ses-2_task-sleep_acq-20160630T0000_bold.nii.gz",
+      "method": "annex_sha256",
+      "remote_bytes": 1407359993,
+      "remote_sha256": "bab533c1bdb2a85bc1c705d5f7dc852da298c8744cb3e055e0dc3e163be92c01",
+      "local_bytes": 1407359993,
+      "local_sha256": "bab533c1bdb2a85bc1c705d5f7dc852da298c8744cb3e055e0dc3e163be92c01",
+      "full_match": true
+    },
+    {
+      "file": "E.svd",
+      "group": "held_E",
+      "source_path": "sub-00047/ses-2/biopac/sub-00047_ses-2_task-sleep_acq-20160630T0000.svd",
+      "method": "annex_sha256",
+      "remote_bytes": 57765181,
+      "remote_sha256": "456cdb8333beca3a15852a332e697203624a8b075c39f2d93176344ca564b178",
+      "local_bytes": 57765181,
+      "local_sha256": "456cdb8333beca3a15852a332e697203624a8b075c39f2d93176344ca564b178",
+      "full_match": true
+    },
+    {
+      "file": "E.mag.gz",
+      "group": "held_E",
+      "source_path": "sub-00047/ses-2/func/sub-00047_ses-2_task-sleep_acq-20160630T0000_bold.nii.gz",
+      "method": "annex_sha256",
+      "remote_bytes": 181681415,
+      "remote_sha256": "9bc77d508fc1a4e8e4fbaf3738ce436d252a4a9b52b5047fe3b6269deab55532",
+      "local_bytes": 181681415,
+      "local_sha256": "9bc77d508fc1a4e8e4fbaf3738ce436d252a4a9b52b5047fe3b6269deab55532",
+      "full_match": true
+    },
+    {
+      "file": "F.dat",
+      "group": "held_F",
+      "source_path": "derivatives/eeg_gac_cbc/sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160922T0015_eeg.dat",
+      "method": "annex_sha256",
+      "remote_bytes": 65855400,
+      "remote_sha256": "6b0a3d22756ce4ef906a87d1226661326f478aa57de6a180da6fcb24e8cb0a7f",
+      "local_bytes": 65855400,
+      "local_sha256": "6b0a3d22756ce4ef906a87d1226661326f478aa57de6a180da6fcb24e8cb0a7f",
+      "full_match": true
+    },
+    {
+      "file": "F.vhdr",
+      "group": "held_F",
+      "source_path": "derivatives/eeg_gac_cbc/sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160922T0015_eeg.vhdr",
+      "method": "annex_sha256",
+      "remote_bytes": 3934,
+      "remote_sha256": "eb81cb9baeeac9045f4c7f413e80f9f05c7af4f9c09f3a878b2a228ec17e7922",
+      "local_bytes": 3934,
+      "local_sha256": "eb81cb9baeeac9045f4c7f413e80f9f05c7af4f9c09f3a878b2a228ec17e7922",
+      "full_match": true
+    },
+    {
+      "file": "F.vmrk",
+      "group": "held_F",
+      "source_path": "derivatives/eeg_gac_cbc/sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160922T0015_eeg.vmrk",
+      "method": "annex_sha256",
+      "remote_bytes": 131320,
+      "remote_sha256": "8f277a1ab86f993f279bbe709d4b0d704463f9c39cc06f35fc314c290edf77ef",
+      "local_bytes": 131320,
+      "local_sha256": "8f277a1ab86f993f279bbe709d4b0d704463f9c39cc06f35fc314c290edf77ef",
+      "full_match": true
+    },
+    {
+      "file": "F.1D",
+      "group": "held_F",
+      "source_path": "derivatives/afni_proc_motionpars/sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160922T0015.1D",
+      "method": "annex_sha256",
+      "remote_bytes": 15390,
+      "remote_sha256": "7537337c793f7e677dbe2729974c85df6e431089593f9142f8854b12e2c75375",
+      "local_bytes": 15390,
+      "local_sha256": "7537337c793f7e677dbe2729974c85df6e431089593f9142f8854b12e2c75375",
+      "full_match": true
+    },
+    {
+      "file": "20160922T0015.txt",
+      "group": "held_F",
+      "source_path": "derivatives/sleep_scoring_mr/sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160922T0015.txt",
+      "method": "annex_sha256",
+      "remote_bytes": 425,
+      "remote_sha256": "3e557340b5f727f481501d056dfa2d22cb294cb65f2e4c7796d0fb58ff26840d",
+      "local_bytes": 425,
+      "local_sha256": "3e557340b5f727f481501d056dfa2d22cb294cb65f2e4c7796d0fb58ff26840d",
+      "full_match": true
+    },
+    {
+      "file": "F.json",
+      "group": "held_F",
+      "source_path": "sub-00056/ses-2/func-complex/sub-00056_ses-2_task-sleep_acq-20160922T0015_bold.json",
+      "method": "git_blob_bytes",
+      "remote_bytes": 1702,
+      "remote_sha256": "085cca3b813273dfa45d365c3691ed9126cb011ce330eb06686c915b1568ecdb",
+      "local_bytes": 1702,
+      "local_sha256": "085cca3b813273dfa45d365c3691ed9126cb011ce330eb06686c915b1568ecdb",
+      "full_match": true
+    },
+    {
+      "file": "F.nii.gz",
+      "group": "held_F",
+      "source_path": "sub-00056/ses-2/func-complex/sub-00056_ses-2_task-sleep_acq-20160922T0015_bold.nii.gz",
+      "method": "annex_sha256",
+      "remote_bytes": 745676496,
+      "remote_sha256": "3962d7b3a6db3c325914b3eaea985ac8d323462d69aa23c61c109595a21c7a39",
+      "local_bytes": 745676496,
+      "local_sha256": "3962d7b3a6db3c325914b3eaea985ac8d323462d69aa23c61c109595a21c7a39",
+      "full_match": true
+    },
+    {
+      "file": "F.svd",
+      "group": "held_F",
+      "source_path": "sub-00056/ses-2/biopac/sub-00056_ses-2_task-sleep_acq-20160922T0015.svd",
+      "method": "annex_sha256",
+      "remote_bytes": 28323937,
+      "remote_sha256": "89df5f53e2fc97c9ead3acaa71daa41e5de2227105ae6f44ecf55e518758e88e",
+      "local_bytes": 28323937,
+      "local_sha256": "89df5f53e2fc97c9ead3acaa71daa41e5de2227105ae6f44ecf55e518758e88e",
+      "full_match": true
+    },
+    {
+      "file": "F.mag.gz",
+      "group": "held_F",
+      "source_path": "sub-00056/ses-2/func/sub-00056_ses-2_task-sleep_acq-20160922T0015_bold.nii.gz",
+      "method": "annex_sha256",
+      "remote_bytes": 96021412,
+      "remote_sha256": "cd06dd1aac563a9451bde9ac1d4fc645c3edfeab181bcb984da00fd4bb7845c2",
+      "local_bytes": 96021412,
+      "local_sha256": "cd06dd1aac563a9451bde9ac1d4fc645c3edfeab181bcb984da00fd4bb7845c2",
+      "full_match": true
+    }
+  ]
+}

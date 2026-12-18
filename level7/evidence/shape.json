@@ -1,0 +1,879 @@
+{
+  "start": "2026-12-18T11:27:53.463169+00:00",
+  "end": "2026-12-18T11:28:07.966006+00:00",
+  "code": "b8283649abeb35740f088145fa5b9d8aedd78030671e33716ed527fea5ed1d2f",
+  "inputs": [
+    {
+      "person": "A",
+      "struct": "0a9aff2fe3a6795f61b3a2be774c724b66fd21ef0a248c3e759a4f315592f188",
+      "registration": "3a18c473d974bf135965c92623591f0adb2bbfda293b0f16e5adf3cd0a055de6",
+      "ref": "10a27719eedcef9d20964f66042d0511b8b594a45b6ececa771acba51fce8f1e",
+      "metadata": "8fcc0668622d9d94fc4222c4c8ca58238c5b0367a6132c5b4a1c00b9d5040c6b",
+      "te": 0.036,
+      "grid": [
+        24,
+        42,
+        24
+      ],
+      "cells": 5027,
+      "missing": 0,
+      "pairs": 398,
+      "observed_beta": 3.705542513084645e-05,
+      "rms": 9.499672482662303,
+      "peak": 43.94724606607602,
+      "axis_cos": 0.9976784380464412,
+      "support_sha": "095c9aa111fa83c32cd7cf1dfc054aef3ef478f5daba474a21df78ac9f923734",
+      "eeg": {
+        "A.dat": "ae488c7b8c16328fa66ca3d7235c41bcacd972c9f9284c627a73e093a96df108",
+        "A.vmrk": "c88590d0e02fcc3db021b9e970ec6ad0d11204eff27572d6131889c3e23ba7f4",
+        "A.vhdr": "4acaeccd8a71dc34c858dc9e5b257059db04f7e575c85e8203f3b16eeb3ff935",
+        "20160713T2255.txt": "cf40f587a2a083eb8e2401cc0f3e8beed2b0c7ed8482e1e7bc73ab0ac2e1b419"
+      }
+    },
+    {
+      "person": "B",
+      "struct": "27213cbde06b27fadf7b0f76b90b3eaeed28a5aecf812154d2fd8cc157d3ff8b",
+      "registration": "870f97d7e114d2b7ffc94dff2470c70c65ecd66c5ad469e59841972fe94c6f1f",
+      "ref": "03fa38b2e28bd0261bddd615ac7c1afe5309c9d1e4286316b26f01894149fbb6",
+      "metadata": "8fcc0668622d9d94fc4222c4c8ca58238c5b0367a6132c5b4a1c00b9d5040c6b",
+      "te": 0.036,
+      "grid": [
+        24,
+        42,
+        27
+      ],
+      "cells": 4997,
+      "missing": 0,
+      "pairs": 266,
+      "observed_beta": -0.00038485040080125417,
+      "rms": 9.955512034947553,
+      "peak": 60.23709410615925,
+      "axis_cos": 0.9958205169039525,
+      "support_sha": "a213f4904dcf2c1c9ef4b3917bc9b519431986f217d356f74347bfd83c76f944",
+      "eeg": {
+        "B.dat": "2e0fdd5b4efd8de389e50d505fb790631bd144f3befc507461b13c25b600c8c0",
+        "B.vmrk": "bf2d24b49324b694fb8ebcf90b3f71485dc1e2fa3769eca566ba2009f1fa1155",
+        "B.vhdr": "e3ee039183aea729afe328d41a5b921329cc3b691f8f5c4ef1d1ac6138aa8369",
+        "20160901T2310.txt": "fcca243e7b0d8290466824c6f21479f96d4e7f97b884e817f2bb7d157eeb96d7"
+      }
+    },
+    {
+      "person": "C",
+      "struct": "e0bd04993c5862f114f1e01607d63fab33842cda66ab62e09f344f8bf13a9ec2",
+      "registration": "e5808141ea6f515da256e6578e27eed93f9f8276f8697008888763c22d54ebb1",
+      "ref": "41b8953dad50d1825b35873055f5eb7359aacc204cdb82cdbe9473030f022dcd",
+      "metadata": "8fcc0668622d9d94fc4222c4c8ca58238c5b0367a6132c5b4a1c00b9d5040c6b",
+      "te": 0.036,
+      "grid": [
+        24,
+        41,
+        24
+      ],
+      "cells": 4802,
+      "missing": 0,
+      "pairs": 240,
+      "observed_beta": 0.00015897123445514418,
+      "rms": 9.169234432974054,
+      "peak": 57.80054766977183,
+      "axis_cos": 0.9980129756796974,
+      "support_sha": "b4ae15581dd072ec94f6e6e998710790d6db3ac2fc40700610dc021cc3482ec1",
+      "eeg": {
+        "C.dat": "aa09d106d12ade9fb9431bbaba86ef08fef1929c615b33ea6ce396e37451294e",
+        "C.vmrk": "c717cc12580ea4d851a735ff1e71a6ed08fe9a83a9fef179a02c279f453f165f",
+        "C.vhdr": "5a88646fe927f87a4c5d5efc1932ce88d23b0135e73336b7dc5166e36ae2b64c",
+        "20170119T0025.txt": "b82b2904def12c4229194b333ea251d2cec5149f0989bc30db59a13f763f1ad5"
+      }
+    },
+    {
+      "person": "D",
+      "struct": "378f22c01f02d206e9f8bd9055228b228bb3e4356c6aadfa878224f75ff4a33c",
+      "registration": "b1d00a48862882422e57c1f47edc195a6297114f9e22bc93b35302241fc82d8b",
+      "ref": "c85f1a6fd53d460f7ed9072ff0c9814b731fbe74960ca5f110c8a18ff70d15b0",
+      "metadata": "9f9c7371a2382a654339e94dad9405362e8e0187d821bc8fb6a895f63f0c06bc",
+      "te": 0.036,
+      "grid": [
+        24,
+        42,
+        23
+      ],
+      "cells": 5933,
+      "missing": 0,
+      "pairs": 278,
+      "observed_beta": 0.00010741082947600422,
+      "rms": 6.237900061097158,
+      "peak": 41.08352182191721,
+      "axis_cos": 1.0,
+      "support_sha": "5341e94fd06738cab733c033ed8281fd2bcd85ecfcd03c3695d46b969569fd36",
+      "eeg": {
+        "D.dat": "18c38e86a6a7153eac69b7d5c2be6e86fe26af927302da540eb983c775a33644",
+        "D.vmrk": "bc9538ee876fae0338558b6f74f616b63b59b7e3182814e5fd8a0a952f9164e5",
+        "D.vhdr": "5edfb2a7ea5a3bc0b6f231cc3afa5c03bda87894f1584014a297a0f5f3722777",
+        "20160518T2336.txt": "c120ee59f11bf250dd66cafb40303025a62a19e1ce4413eec5fb9292484655f2"
+      }
+    },
+    {
+      "person": "E",
+      "struct": "52293051bd03a8e2f6c46cc80d1dff585bb4c69c35bd274f00cf8661773a7cc0",
+      "registration": "819137b37cc2413d9615f2cdaf183478cfa7a9424e00cf2111a5da710fddb82f",
+      "ref": "2cef12759615811e709bddc4405792ea06678f4093b209b94cfb3aff87ac698c",
+      "metadata": "8fcc0668622d9d94fc4222c4c8ca58238c5b0367a6132c5b4a1c00b9d5040c6b",
+      "te": 0.036,
+      "grid": [
+        24,
+        42,
+        26
+      ],
+      "cells": 4393,
+      "missing": 0,
+      "pairs": 326,
+      "observed_beta": -0.00010441310368276881,
+      "rms": 11.632453246260095,
+      "peak": 55.75669213060421,
+      "axis_cos": 0.9996184648115796,
+      "support_sha": "b10d34c54588c902707633a403e454f558e6024a6ac64d032a00a7dfd69f29f7",
+      "eeg": {
+        "E.dat": "94e449d3a1a91be37bcb1da820881341d585edc4c27837940ac4b1f761284a15",
+        "E.vmrk": "befa0f56692a091622c0238fd18be833c399703f549c88004022894369df7224",
+        "E.vhdr": "bdc14b984dd8a8141d01870934cfde226c9a89adb5214f3d99f079d0930822a5",
+        "20160630T0000.txt": "411f87422d2e51d51287cbf65630bcc1cb186697b57665e2e99106919d0c0fca"
+      }
+    },
+    {
+      "person": "F",
+      "struct": "426971b4ebed865ef518cc43dbea69ead9a08a886b64e72f95df0ebf3f80ea04",
+      "registration": "45a1ac661878fb74304560d313f6622fd3a6bf45c114c682098005a31f55dcf2",
+      "ref": "347dc2542fe1fc0d96f61fd1bb06c0666cac68548b51c86a9fe59ca0eea10df2",
+      "metadata": "085cca3b813273dfa45d365c3691ed9126cb011ce330eb06686c915b1568ecdb",
+      "te": 0.036,
+      "grid": [
+        24,
+        41,
+        24
+      ],
+      "cells": 5082,
+      "missing": 0,
+      "pairs": 259,
+      "observed_beta": 0.0001636111961556506,
+      "rms": 10.811883232431093,
+      "peak": 40.902905817052954,
+      "axis_cos": 0.9997385292347334,
+      "support_sha": "1141173bbfa138f8e04990503b16d7825bd5c4ab470dd013313526eded888f64",
+      "eeg": {
+        "F.dat": "6b0a3d22756ce4ef906a87d1226661326f478aa57de6a180da6fcb24e8cb0a7f",
+        "F.vmrk": "8f277a1ab86f993f279bbe709d4b0d704463f9c39cc06f35fc314c290edf77ef",
+        "F.vhdr": "eb81cb9baeeac9045f4c7f413e80f9f05c7af4f9c09f3a878b2a228ec17e7922",
+        "20160922T0015.txt": "3e557340b5f727f481501d056dfa2d22cb294cb65f2e4c7796d0fb58ff26840d"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "person": "A",
+      "mode": "strict",
+      "active": 281,
+      "fraction": 0.05589814999005371,
+      "energy_kept": 0.017828834313861123,
+      "floor": 0.9908274276537039,
+      "excluded": true
+    },
+    {
+      "person": "A",
+      "mode": "positive",
+      "active": 926,
+      "fraction": 0.184205291426298,
+      "energy_kept": 0.12200546360546116,
+      "floor": 0.9344806139360308,
+      "excluded": true
+    },
+    {
+      "person": "A",
+      "mode": "valid",
+      "active": 5027,
+      "fraction": 1.0,
+      "energy_kept": 1.0000000000000002,
+      "floor": 0.0,
+      "excluded": false
+    },
+    {
+      "person": "A",
+      "mode": "all",
+      "active": 5027,
+      "fraction": 1.0,
+      "energy_kept": 1.0000000000000002,
+      "floor": 0.0,
+      "excluded": false
+    },
+    {
+      "person": "A",
+      "mode": "none",
+      "active": 0,
+      "fraction": 0.0,
+      "energy_kept": 0.0,
+      "floor": 1.0,
+      "excluded": true
+    },
+    {
+      "person": "A",
+      "mode": "dilate1",
+      "active": 2300,
+      "fraction": 0.45752934155559977,
+      "energy_kept": 0.3392200813145755,
+      "floor": 0.7914172032145084,
+      "excluded": true
+    },
+    {
+      "person": "A",
+      "mode": "dilate2",
+      "active": 3666,
+      "fraction": 0.7292619852794907,
+      "energy_kept": 0.6268458539407047,
+      "floor": 0.5352065388463203,
+      "excluded": true
+    },
+    {
+      "person": "A",
+      "mode": "axis0_-1",
+      "active": 945,
+      "fraction": 0.1879848816391486,
+      "energy_kept": 0.1332351734379895,
+      "floor": 0.9270365871334918,
+      "excluded": true
+    },
+    {
+      "person": "A",
+      "mode": "axis0_1",
+      "active": 938,
+      "fraction": 0.18659240103441416,
+      "energy_kept": 0.1147349503612887,
+      "floor": 0.9382888398829824,
+      "excluded": true
+    },
+    {
+      "person": "A",
+      "mode": "axis1_-1",
+      "active": 935,
+      "fraction": 0.18599562363238512,
+      "energy_kept": 0.13217892431321976,
+      "floor": 0.9286305141626292,
+      "excluded": true
+    },
+    {
+      "person": "A",
+      "mode": "axis1_1",
+      "active": 934,
+      "fraction": 0.18579669783170877,
+      "energy_kept": 0.11206596844767992,
+      "floor": 0.9396825533042743,
+      "excluded": true
+    },
+    {
+      "person": "A",
+      "mode": "axis2_-1",
+      "active": 890,
+      "fraction": 0.17704396260194946,
+      "energy_kept": 0.1027362235198401,
+      "floor": 0.9454142617273256,
+      "excluded": true
+    },
+    {
+      "person": "A",
+      "mode": "axis2_1",
+      "active": 967,
+      "fraction": 0.19236124925402825,
+      "energy_kept": 0.12561034132778082,
+      "floor": 0.9312352857057272,
+      "excluded": true
+    },
+    {
+      "person": "B",
+      "mode": "strict",
+      "active": 124,
+      "fraction": 0.024814888933360015,
+      "energy_kept": 0.009913076730470448,
+      "floor": 0.9948867126299269,
+      "excluded": true
+    },
+    {
+      "person": "B",
+      "mode": "positive",
+      "active": 911,
+      "fraction": 0.18230938563137883,
+      "energy_kept": 0.1330777611398622,
+      "floor": 0.9268207779095656,
+      "excluded": true
+    },
+    {
+      "person": "B",
+      "mode": "valid",
+      "active": 4997,
+      "fraction": 1.0,
+      "energy_kept": 1.0000000000000004,
+      "floor": 0.0,
+      "excluded": false
+    },
+    {
+      "person": "B",
+      "mode": "all",
+      "active": 4997,
+      "fraction": 1.0,
+      "energy_kept": 1.0000000000000004,
+      "floor": 0.0,
+      "excluded": false
+    },
+    {
+      "person": "B",
+      "mode": "none",
+      "active": 0,
+      "fraction": 0.0,
+      "energy_kept": 0.0,
+      "floor": 1.0000000000000002,
+      "excluded": true
+    },
+    {
+      "person": "B",
+      "mode": "dilate1",
+      "active": 2180,
+      "fraction": 0.43626175705423254,
+      "energy_kept": 0.33596901293523784,
+      "floor": 0.7903451575762878,
+      "excluded": true
+    },
+    {
+      "person": "B",
+      "mode": "dilate2",
+      "active": 3462,
+      "fraction": 0.6928156894136482,
+      "energy_kept": 0.588582477370362,
+      "floor": 0.5441410417903106,
+      "excluded": true
+    },
+    {
+      "person": "B",
+      "mode": "axis0_-1",
+      "active": 937,
+      "fraction": 0.1875125075045027,
+      "energy_kept": 0.13473920914163562,
+      "floor": 0.9265696083646218,
+      "excluded": true
+    },
+    {
+      "person": "B",
+      "mode": "axis0_1",
+      "active": 888,
+      "fraction": 0.17770662397438464,
+      "energy_kept": 0.12303176286638998,
+      "floor": 0.9327039430198054,
+      "excluded": true
+    },
+    {
+      "person": "B",
+      "mode": "axis1_-1",
+      "active": 925,
+      "fraction": 0.185111066639984,
+      "energy_kept": 0.13747093914417666,
+      "floor": 0.9250253960804552,
+      "excluded": true
+    },
+    {
+      "person": "B",
+      "mode": "axis1_1",
+      "active": 940,
+      "fraction": 0.18811286772063238,
+      "energy_kept": 0.14363985252071268,
+      "floor": 0.9189845895272933,
+      "excluded": true
+    },
+    {
+      "person": "B",
+      "mode": "axis2_-1",
+      "active": 895,
+      "fraction": 0.17910746447868722,
+      "energy_kept": 0.12532420041645229,
+      "floor": 0.9320122732964231,
+      "excluded": true
+    },
+    {
+      "person": "B",
+      "mode": "axis2_1",
+      "active": 925,
+      "fraction": 0.185111066639984,
+      "energy_kept": 0.1371722494121981,
+      "floor": 0.9244551343367917,
+      "excluded": true
+    },
+    {
+      "person": "C",
+      "mode": "strict",
+      "active": 126,
+      "fraction": 0.026239067055393587,
+      "energy_kept": 0.010317967049371487,
+      "floor": 0.9947619714925909,
+      "excluded": true
+    },
+    {
+      "person": "C",
+      "mode": "positive",
+      "active": 868,
+      "fraction": 0.18075801749271136,
+      "energy_kept": 0.1528851665721318,
+      "floor": 0.9173164215561072,
+      "excluded": true
+    },
+    {
+      "person": "C",
+      "mode": "valid",
+      "active": 4802,
+      "fraction": 1.0,
+      "energy_kept": 0.9999999999999998,
+      "floor": 0.0,
+      "excluded": false
+    },
+    {
+      "person": "C",
+      "mode": "all",
+      "active": 4802,
+      "fraction": 1.0,
+      "energy_kept": 0.9999999999999998,
+      "floor": 0.0,
+      "excluded": false
+    },
+    {
+      "person": "C",
+      "mode": "none",
+      "active": 0,
+      "fraction": 0.0,
+      "energy_kept": 0.0,
+      "floor": 1.0,
+      "excluded": true
+    },
+    {
+      "person": "C",
+      "mode": "dilate1",
+      "active": 2149,
+      "fraction": 0.44752186588921283,
+      "energy_kept": 0.40379632557682854,
+      "floor": 0.7529000781538491,
+      "excluded": true
+    },
+    {
+      "person": "C",
+      "mode": "dilate2",
+      "active": 3464,
+      "fraction": 0.721366097459392,
+      "energy_kept": 0.6965256383340473,
+      "floor": 0.5133899479682631,
+      "excluded": true
+    },
+    {
+      "person": "C",
+      "mode": "axis0_-1",
+      "active": 893,
+      "fraction": 0.18596418159100375,
+      "energy_kept": 0.1533798445771641,
+      "floor": 0.9168998055737723,
+      "excluded": true
+    },
+    {
+      "person": "C",
+      "mode": "axis0_1",
+      "active": 846,
+      "fraction": 0.17617659308621408,
+      "energy_kept": 0.15054764343917063,
+      "floor": 0.9183134127940409,
+      "excluded": true
+    },
+    {
+      "person": "C",
+      "mode": "axis1_-1",
+      "active": 858,
+      "fraction": 0.17867555185339443,
+      "energy_kept": 0.15545137337162784,
+      "floor": 0.9148200897346633,
+      "excluded": true
+    },
+    {
+      "person": "C",
+      "mode": "axis1_1",
+      "active": 884,
+      "fraction": 0.1840899625156185,
+      "energy_kept": 0.1575924348108965,
+      "floor": 0.9142962735584272,
+      "excluded": true
+    },
+    {
+      "person": "C",
+      "mode": "axis2_-1",
+      "active": 851,
+      "fraction": 0.17721782590587257,
+      "energy_kept": 0.12970732760338105,
+      "floor": 0.9295431777529185,
+      "excluded": true
+    },
+    {
+      "person": "C",
+      "mode": "axis2_1",
+      "active": 888,
+      "fraction": 0.18492294877134527,
+      "energy_kept": 0.15782231992432788,
+      "floor": 0.9141875820936781,
+      "excluded": true
+    },
+    {
+      "person": "D",
+      "mode": "strict",
+      "active": 101,
+      "fraction": 0.01702342828248778,
+      "energy_kept": 0.012138865440925886,
+      "floor": 0.9937989968503678,
+      "excluded": true
+    },
+    {
+      "person": "D",
+      "mode": "positive",
+      "active": 1063,
+      "fraction": 0.17916736895331198,
+      "energy_kept": 0.160278876954656,
+      "floor": 0.9139995512354377,
+      "excluded": true
+    },
+    {
+      "person": "D",
+      "mode": "valid",
+      "active": 5933,
+      "fraction": 1.0,
+      "energy_kept": 0.9999999999999999,
+      "floor": 0.0,
+      "excluded": false
+    },
+    {
+      "person": "D",
+      "mode": "all",
+      "active": 5933,
+      "fraction": 1.0,
+      "energy_kept": 0.9999999999999999,
+      "floor": 0.0,
+      "excluded": false
+    },
+    {
+      "person": "D",
+      "mode": "none",
+      "active": 0,
+      "fraction": 0.0,
+      "energy_kept": 0.0,
+      "floor": 0.9999999999999999,
+      "excluded": true
+    },
+    {
+      "person": "D",
+      "mode": "dilate1",
+      "active": 2706,
+      "fraction": 0.4560930389347716,
+      "energy_kept": 0.45290601465848185,
+      "floor": 0.7264441617970381,
+      "excluded": true
+    },
+    {
+      "person": "D",
+      "mode": "dilate2",
+      "active": 4348,
+      "fraction": 0.7328501601213552,
+      "energy_kept": 0.7648966494657351,
+      "floor": 0.44884188494083793,
+      "excluded": true
+    },
+    {
+      "person": "D",
+      "mode": "axis0_-1",
+      "active": 1087,
+      "fraction": 0.1832125400303388,
+      "energy_kept": 0.16747743957748065,
+      "floor": 0.9100189890304846,
+      "excluded": true
+    },
+    {
+      "person": "D",
+      "mode": "axis0_1",
+      "active": 1051,
+      "fraction": 0.17714478341479858,
+      "energy_kept": 0.14365073097506945,
+      "floor": 0.9223751136036807,
+      "excluded": true
+    },
+    {
+      "person": "D",
+      "mode": "axis1_-1",
+      "active": 1062,
+      "fraction": 0.17899882015843588,
+      "energy_kept": 0.16138776268495975,
+      "floor": 0.9131678649900616,
+      "excluded": true
+    },
+    {
+      "person": "D",
+      "mode": "axis1_1",
+      "active": 1077,
+      "fraction": 0.18152705208157763,
+      "energy_kept": 0.16625146088944218,
+      "floor": 0.9105921232894324,
+      "excluded": true
+    },
+    {
+      "person": "D",
+      "mode": "axis2_-1",
+      "active": 1031,
+      "fraction": 0.17377380751727625,
+      "energy_kept": 0.14783106054784914,
+      "floor": 0.9212423330862939,
+      "excluded": true
+    },
+    {
+      "person": "D",
+      "mode": "axis2_1",
+      "active": 1068,
+      "fraction": 0.18001011292769256,
+      "energy_kept": 0.16092608486388274,
+      "floor": 0.9131429775518181,
+      "excluded": true
+    },
+    {
+      "person": "E",
+      "mode": "strict",
+      "active": 182,
+      "fraction": 0.04142954700660141,
+      "energy_kept": 0.02032813416240551,
+      "floor": 0.9894422582368595,
+      "excluded": true
+    },
+    {
+      "person": "E",
+      "mode": "positive",
+      "active": 905,
+      "fraction": 0.20600956066469384,
+      "energy_kept": 0.14393995484164196,
+      "floor": 0.9193439888166238,
+      "excluded": true
+    },
+    {
+      "person": "E",
+      "mode": "valid",
+      "active": 4393,
+      "fraction": 1.0,
+      "energy_kept": 0.9999999999999998,
+      "floor": 0.0,
+      "excluded": false
+    },
+    {
+      "person": "E",
+      "mode": "all",
+      "active": 4393,
+      "fraction": 1.0,
+      "energy_kept": 0.9999999999999998,
+      "floor": 0.0,
+      "excluded": false
+    },
+    {
+      "person": "E",
+      "mode": "none",
+      "active": 0,
+      "fraction": 0.0,
+      "energy_kept": 0.0,
+      "floor": 1.0,
+      "excluded": true
+    },
+    {
+      "person": "E",
+      "mode": "dilate1",
+      "active": 2196,
+      "fraction": 0.4998861825631687,
+      "energy_kept": 0.39786591109029446,
+      "floor": 0.7421030078247767,
+      "excluded": true
+    },
+    {
+      "person": "E",
+      "mode": "dilate2",
+      "active": 3272,
+      "fraction": 0.7448213066241748,
+      "energy_kept": 0.6469176532323744,
+      "floor": 0.49134825859921505,
+      "excluded": true
+    },
+    {
+      "person": "E",
+      "mode": "axis0_-1",
+      "active": 911,
+      "fraction": 0.20737536990666972,
+      "energy_kept": 0.15023794132840404,
+      "floor": 0.9158864058796347,
+      "excluded": true
+    },
+    {
+      "person": "E",
+      "mode": "axis0_1",
+      "active": 933,
+      "fraction": 0.21238333712724788,
+      "energy_kept": 0.14965926102690366,
+      "floor": 0.9170016868111058,
+      "excluded": true
+    },
+    {
+      "person": "E",
+      "mode": "axis1_-1",
+      "active": 919,
+      "fraction": 0.20919644889597086,
+      "energy_kept": 0.1492010356622944,
+      "floor": 0.9171510526403622,
+      "excluded": true
+    },
+    {
+      "person": "E",
+      "mode": "axis1_1",
+      "active": 924,
+      "fraction": 0.2103346232642841,
+      "energy_kept": 0.15398329022629162,
+      "floor": 0.9134217507361432,
+      "excluded": true
+    },
+    {
+      "person": "E",
+      "mode": "axis2_-1",
+      "active": 920,
+      "fraction": 0.2094240837696335,
+      "energy_kept": 0.15898638212407049,
+      "floor": 0.9110836306374398,
+      "excluded": true
+    },
+    {
+      "person": "E",
+      "mode": "axis2_1",
+      "active": 921,
+      "fraction": 0.20965171864329615,
+      "energy_kept": 0.14777598719969498,
+      "floor": 0.9181846195600365,
+      "excluded": true
+    },
+    {
+      "person": "F",
+      "mode": "strict",
+      "active": 247,
+      "fraction": 0.048602912239275875,
+      "energy_kept": 0.01575202293806619,
+      "floor": 0.9918829986175648,
+      "excluded": true
+    },
+    {
+      "person": "F",
+      "mode": "positive",
+      "active": 1045,
+      "fraction": 0.20562770562770563,
+      "energy_kept": 0.14278287811818316,
+      "floor": 0.9205724691666203,
+      "excluded": true
+    },
+    {
+      "person": "F",
+      "mode": "valid",
+      "active": 5082,
+      "fraction": 1.0,
+      "energy_kept": 1.0,
+      "floor": 0.0,
+      "excluded": false
+    },
+    {
+      "person": "F",
+      "mode": "all",
+      "active": 5082,
+      "fraction": 1.0,
+      "energy_kept": 1.0,
+      "floor": 0.0,
+      "excluded": false
+    },
+    {
+      "person": "F",
+      "mode": "none",
+      "active": 0,
+      "fraction": 0.0,
+      "energy_kept": 0.0,
+      "floor": 0.9999999999999999,
+      "excluded": true
+    },
+    {
+      "person": "F",
+      "mode": "dilate1",
+      "active": 2480,
+      "fraction": 0.48799685163321527,
+      "energy_kept": 0.39295395602454025,
+      "floor": 0.7446913849726621,
+      "excluded": true
+    },
+    {
+      "person": "F",
+      "mode": "dilate2",
+      "active": 3805,
+      "fraction": 0.7487209759937032,
+      "energy_kept": 0.6698403365059693,
+      "floor": 0.4823720658580153,
+      "excluded": true
+    },
+    {
+      "person": "F",
+      "mode": "axis0_-1",
+      "active": 1047,
+      "fraction": 0.20602125147579692,
+      "energy_kept": 0.1436437502264589,
+      "floor": 0.9182116699633736,
+      "excluded": true
+    },
+    {
+      "person": "F",
+      "mode": "axis0_1",
+      "active": 1049,
+      "fraction": 0.20641479732388823,
+      "energy_kept": 0.1441651644928187,
+      "floor": 0.9206710741966331,
+      "excluded": true
+    },
+    {
+      "person": "F",
+      "mode": "axis1_-1",
+      "active": 1048,
+      "fraction": 0.20621802439984258,
+      "energy_kept": 0.1326159290298446,
+      "floor": 0.9268289619596464,
+      "excluded": true
+    },
+    {
+      "person": "F",
+      "mode": "axis1_1",
+      "active": 1072,
+      "fraction": 0.2109405745769382,
+      "energy_kept": 0.17084275129473933,
+      "floor": 0.9028339831572495,
+      "excluded": true
+    },
+    {
+      "person": "F",
+      "mode": "axis2_-1",
+      "active": 1035,
+      "fraction": 0.20365997638724911,
+      "energy_kept": 0.14545279738072056,
+      "floor": 0.9201773083102784,
+      "excluded": true
+    },
+    {
+      "person": "F",
+      "mode": "axis2_1",
+      "active": 1074,
+      "fraction": 0.21133412042502953,
+      "energy_kept": 0.14888017569037676,
+      "floor": 0.9150219590328609,
+      "excluded": true
+    }
+  ],
+  "upstream": {
+    "bridge": "1fc71dd32dc686eef33f13cabe00c6f61e14dd2f62d00b4c9bfabd47c10d83ed",
+    "boundary": "67d1ef7e5b0fd92c7d90942fe7491a462f9a946f8d815956e9d3551b6e62ea85",
+    "return": "c22bdf0949eb45be9ca19962422c9e06807a6c8ede9a9262793980d4dac9528f",
+    "model": "bc8ce01505c341865b493b78c905c06663addf07d7e8f0daf28437f28f0a732c"
+  }
+}

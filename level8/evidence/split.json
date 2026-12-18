@@ -1,0 +1,95 @@
+{
+  "utc": "2026-12-18T11:55:52.075106+00:00",
+  "source": "bff52e60336a04231a2ebad2873f7d3d08e81a99aa0d9adc87bc51fee1a27057",
+  "code": "a98161ecc16c935164e79f865e079c20c7a011edb2cc5d85668b65ba10ee90c8",
+  "exploratory": true,
+  "rows": [
+    {
+      "person": "N",
+      "beta": 0.00015276948719730824,
+      "motion": 0.00013319101458844862,
+      "transport": 7.931141482343741e-05,
+      "combined": 0.00021250242941188603,
+      "residual": 7.345807237387083e-05,
+      "left": -5.973294221457779e-05,
+      "measured_axis_energy_share": 1.4622193182022321e-05,
+      "extra": 2.80123389615472e-05,
+      "parallel": 1.145330100323208e-06,
+      "orthogonal": 2.6867008861223992e-05,
+      "plain_extra": 1.145328799671006e-06,
+      "transport_plus_plain_skill": 0.24541472190283017,
+      "transport_plus_plain_squared": 3.568026461584066e-09,
+      "sum_squared": 3.5680243856100898e-09,
+      "transport_squared": 5.3960883968848445e-09,
+      "motion_squared": 3.8331658969586646e-10
+    },
+    {
+      "person": "O",
+      "beta": 0.0002645796973816035,
+      "motion": 0.0001331910169439989,
+      "transport": 0.00021186825988312827,
+      "combined": 0.0003450592768271271,
+      "residual": 5.2711437498475236e-05,
+      "left": -8.047957944552357e-05,
+      "measured_axis_energy_share": 2.0356303405466884e-05,
+      "extra": 2.068947428846002e-05,
+      "parallel": -1.0754931289072267e-06,
+      "orthogonal": 2.1764967417367247e-05,
+      "plain_extra": -1.0754938320072269e-06,
+      "transport_plus_plain_skill": 0.39702383394461327,
+      "transport_plus_plain_squared": 6.4769651255887035e-09,
+      "sum_squared": 6.4769627077283406e-09,
+      "transport_squared": 2.7784956431556612e-09,
+      "motion_squared": 1.7262985347134985e-08
+    },
+    {
+      "person": "P",
+      "beta": 0.00041515193640513567,
+      "motion": 0.0001331910205969799,
+      "transport": 0.00015303472773227914,
+      "combined": 0.0002862257483292591,
+      "residual": 0.0002621172086728565,
+      "left": 0.00012892618807587656,
+      "measured_axis_energy_share": 0.0001304863566808412,
+      "extra": 5.1698704269242945e-05,
+      "parallel": 3.9432187741875775e-05,
+      "orthogonal": 1.226651652736717e-05,
+      "plain_extra": 3.943218996124141e-05,
+      "transport_plus_plain_skill": 0.17383412082829738,
+      "transport_plus_plain_squared": 1.6621959040357393e-08,
+      "sum_squared": 1.6621961971776296e-08,
+      "transport_squared": 6.870543108244981e-08,
+      "motion_squared": 7.95019580433739e-08
+    }
+  ],
+  "mean": {
+    "beta": 0.00027750037366134917,
+    "motion": 0.0001331910173764758,
+    "transport": 0.00014807146747961494,
+    "combined": 0.0002812624848560907,
+    "residual": 0.00012942890618173418,
+    "left": -3.7621111947416016e-06,
+    "measured_axis_energy_share": 5.515495108944346e-05,
+    "extra": 3.3466839173083386e-05,
+    "parallel": 1.3167341571097252e-05,
+    "orthogonal": 2.029949760198614e-05,
+    "plain_extra": 1.3167341642968396e-05,
+    "transport_plus_plain_skill": 0.27209089222524696,
+    "transport_plus_plain_squared": 8.888983542510055e-09,
+    "sum_squared": 8.888983021704909e-09,
+    "transport_squared": 2.5626671707496772e-08,
+    "motion_squared": 3.2382753326734916e-08
+  },
+  "bias": {
+    "residual": {
+      "squared_mean": 1.6751841755400148e-08,
+      "centered": 8.87482995209662e-09,
+      "mean_squared": 2.5626671707496772e-08
+    },
+    "left": {
+      "squared_mean": 1.4153480641600081e-11,
+      "centered": 8.874829541063309e-09,
+      "mean_squared": 8.888983021704909e-09
+    }
+  }
+}
